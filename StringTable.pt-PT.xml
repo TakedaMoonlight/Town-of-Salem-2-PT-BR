@@ -5359,8 +5359,8 @@ Cada Modificador ou Banimento extra adicionado tem metade da probabilidade de oc
 	<Entry key="GAME_327" style="bad_alert">Você não pode sussurrar no modo VIP.</Entry>
 	<Entry key="GAME_328" style="bad_alert">Você não pode conversar na Prisão no modo VIP.</Entry>
 	<Entry key="GAME_329" style="bad_alert">Você morreu por Salém ter matado o próprio VIP.</Entry>
-	<Entry key="GAME_330" style="good_alert">Há %number% dias restantes para encontrar o Traidor de Salém.</Entry>
-	<Entry key="GAME_331" style="good_alert">%name% é o Traidor de Salém.</Entry>
+	<Entry key="GAME_330" style="good_alert">Há %number% dias restantes para encontrar o [[:55]].</Entry>
+	<Entry key="GAME_331" style="good_alert">%name% é o [[:55]].</Entry>
 	<Entry key="GAME_332" style="good_alert">Uma sensação de calma tenta envolver você, mas sua determinação é muito forte. A [[#39]] não consegue controlar você.</Entry>
 	<Entry key="GAME_SHORT_332" style="good_alert">Sob [[:16]] mas imune</Entry>
 	<Entry key="GAME_333" style="good_alert">%name% não pôde ser controlado duas noites seguidas.</Entry>
@@ -5414,7 +5414,7 @@ Cada Modificador ou Banimento extra adicionado tem metade da probabilidade de oc
 	<Entry key="GAME_SHORT_370" style="lover_alert">[[:37]] é [[#102]]</Entry> <!--Obsession, Town Protective-->
 	<Entry key="GAME_371" style="lover_alert">Sua [[:37]] secreta é um [[#103]].</Entry> <!--Obsession, Town Killing-->
 	<Entry key="GAME_SHORT_371" style="lover_alert">[[:37]] é [[#103]]</Entry> <!--Obsession, Town Killing-->
-	<Entry key="GAME_372" style="good_alert">Você perdeu seus Alertas restantes enquanto é realizada a Caça ao Traidor de Salém.</Entry><!--Veteran-->
+	<Entry key="GAME_372" style="good_alert">Você perdeu seus Alertas restantes enquanto é realizada a Caça ao [[:55]].</Entry><!--Veteran-->
 	<Entry key="GAME_SHORT_372" style="good_alert">Sem Alertas devido à Caça ao Traidor</Entry><!--Veteran-->
 	<Entry key="GAME_373" style="good_alert">%name% não visitou ninguém na noite passada.</Entry>
 	<Entry key="GAME_SHORT_373" style="good_alert">%name% não visitou</Entry>
