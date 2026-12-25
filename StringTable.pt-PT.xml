@@ -110,7 +110,7 @@
     <!--Sir Gobbleston / Dom Gluglar-->
     <Entry key="ITEM_4_16_BLURB">Essa criatura emplumada roubou o chapéu que usa de um morador de uma pequena cidade.</Entry>
     <!--Iceberg-->
-    <Entry key="ITEM_4_17_BLURB">Pronto para deslisar.</Entry>
+    <Entry key="ITEM_4_17_BLURB">Pronto para deslizar.</Entry>
     <!--Shimmerscale / Reluzescama-->
     <Entry key="ITEM_4_18_BLURB">Com escamas que refletem luz e calor, sua verdadeira forma permanece desconhecida.</Entry>
     <!--Satrio / Sátrio-->
@@ -145,11 +145,11 @@
     <!--Archmage / Arquimaga-->
     <Entry key="ITEM_5_6_BLURB">Ao contemplar a lua de sangue, seus olhos transbordam de magia enlouquecida. A Arquimaga surge.</Entry>
     <!--Husky-->
-    <Entry key="ITEM_5_7_BLURB">Frequentemente confundido com um Yeti, a tundra ártica não é nada para o rei das nevascas.</Entry>
+    <Entry key="ITEM_5_7_BLURB">Frequentemente confundido com um Yeti, o rei das nevascas não teme a tundra ártica.</Entry>
     <!--Anubis / Anúbis-->
-    <Entry key="ITEM_5_8_BLURB">Coloque seu coração na balança dourada, ele pesa mais do que a Pena da Verdade?</Entry>
+    <Entry key="ITEM_5_8_BLURB">Coloque seu coração na balança dourada. Ele pesa mais do que a Pena da Verdade?</Entry>
     <!--Dusty Moth / Mariposa Empoeirada-->
-    <Entry key="ITEM_5_9_BLURB">Proteção, visão e morte foram jogadas ao vento. O que suas poções contém agora?</Entry>
+    <Entry key="ITEM_5_9_BLURB">Proteção, visão e morte foram jogadas ao vento. O que suas poções contêm agora?</Entry>
     <!--Lockwood / Lóquedo-->
     <Entry key="ITEM_5_10_BLURB">Vestes do crepúsculo, forradas de luar forjado. Dilacere seus inimigos com o mais novo estilo abissal.</Entry>
     <!--Shadowwolf / Lobo das Sombras-->
@@ -187,7 +187,7 @@
 	<!--Ivy / Hera-->
 	<Entry key="ITEM_5_57_BLURB">Hera tentou entrar para "O Coven" antes de perceber que não era uma banda.</Entry>
 	<!--Sun Wukong-->
-	<Entry key="ITEM_5_58_BLURB">Sun Wukong empunha o Ruyi Jingu Bang, que dizem seu peso é de mais de 8.000 kg.</Entry>
+	<Entry key="ITEM_5_58_BLURB">Sun Wukong empunha o Ruyi Jingu Bang, cujo peso dizem ser de mais de 8.000 kg.</Entry>
 	<!--Duchess / Duquesa-->
 	<Entry key="ITEM_5_59_BLURB">A Duquesa só veste ouro em ocasiões especiais!</Entry>
 	<!--McBrains / Cerebrino-->
@@ -280,7 +280,7 @@
 	<!--GARGOYLE LAWN DECORATION-->
 	<Entry key="ITEM_7_12_BLURB">Um guardião de pedra que certamente zelará por você em momentos de necessidade.</Entry>
 	<!--CAGE LAWN DECORATION-->
-	<Entry key="ITEM_7_13_BLURB">Um lembrete sério para todo mundo sobre do que você é capaz</Entry>
+	<Entry key="ITEM_7_13_BLURB">Um lembrete sério para todo mundo do que você é capaz</Entry>
 	<!--PUMPKIN LAWN DECORATION-->
 	<Entry key="ITEM_7_14_BLURB">Um símbolo festivo da véspera do Dia de Todos os Santos.</Entry>
 	<!--BIG SKELTONS LAWN DECORATION-->
@@ -512,13 +512,13 @@
 	<!--SMALL CLOSET A CORNER DECORATION-->
 	<Entry key="ITEM_14_24_BLURB">Uma decoração de canto versátil e compacta que pode ser usada para armazenamento ou exibição.</Entry>
 	<!--VIOLET SKULL CORNER DECORATION-->
-	<Entry key="ITEM_14_25_BLURB">Uma decoração de canto sinistra que adiciona um toque de horror cósmico à suas decorações.</Entry>
+	<Entry key="ITEM_14_25_BLURB">Uma decoração de canto sinistra que adiciona um toque de horror cósmico às suas decorações.</Entry>
 	<!--SNOW TOTEM CORNER DECORATION-->
 	<Entry key="ITEM_14_26_BLURB">Uma decoração de canto encantadora e invernal que evoca a magia da estação.</Entry>
 	<!--TELESCOPE CORNER DECORATION-->
 	<Entry key="ITEM_14_27_BLURB">Uma decoração de canto que convida você a explorar o infinito e além.</Entry>
 	<!--THANKSGIVING DINNER CORNER DECORATION-->
-	<Entry key="ITEM_14_28_BLURB">Uma decoração de canto tentadora com uma enorme ave, perfeito para alimentar qualquer convidado que você possa ter.</Entry>
+	<Entry key="ITEM_14_28_BLURB">Uma decoração de canto tentadora com uma enorme ave, perfeita para alimentar qualquer convidado que você possa ter.</Entry>
 	<!--DRINK TABLE CORNER DECORATION-->
 	<Entry key="ITEM_14_29_BLURB">Uma decoração de canto refrescante que só os melhores anfitriões podem ter.</Entry>
 	<!--WOODEN BENCH CORNER DECORATION-->
@@ -552,7 +552,7 @@
   <!--LUCKY CAT CORNER DECORATION-->
   <Entry key="ITEM_14_50_BLURB">Uma cama sedutora que inevitavelmente proporciona momentos de amor.</Entry>
   <!--LUCKY CAT CORNER DECORATION-->
-  <Entry key="ITEM_14_51_BLURB">Seus ouvidos não se arrependerão parar para ouvir por um momento.</Entry>
+  <Entry key="ITEM_14_51_BLURB">Seus ouvidos não se arrependerão de parar para ouvir por um momento.</Entry>
 
   <!--HOUSE ITEMS-->
 	<!--WITCHS COTTAGE HOUSE-->
@@ -844,8 +844,8 @@ Jogo de Cartas</Entry>
     <Entry key="ITEM_99_2_BLURB">Desbloqueie um Slot Extra de Pergaminho Abençoado (limite total de 5).</Entry>
     <Entry key="ITEM_99_4_BLURB">Desbloqueie um Slot Extra de Pergaminho Amaldiçoado (limite total de 5).</Entry>
     <Entry key="ITEM_99_6_BLURB">Dobre a quantidade de Pontos da Cidade que você recebe por 30 dias!</Entry>
-    <Entry key="ITEM_99_7_BLURB">Um Tomo permanente que aumenta suas chances de se tornar qualquer função que deseje. Esse efeito é somado com os Pergaminhos e a função pode ser alterada a qualquer momento. O Tomo do Destino ganha experiência quando Pergaminhos são consumidos e concede maiores chances conforme sobe de nível. Ganhe uma chance aumentada em 100x no nível maximo.</Entry>
-	  <Entry key="ITEM_99_7_BLURB_SHORT">Um Tomo permanente que aumenta suas chances de se tornar qualquer função que deseje.</Entry>
+    <Entry key="ITEM_99_7_BLURB">Um Tomo permanente que aumenta suas chances de se tornar qualquer função que desejar. Esse efeito é somado com os Pergaminhos e a função pode ser alterada a qualquer momento. O Tomo do Destino ganha experiência quando Pergaminhos são consumidos e concede maiores chances conforme sobe de nível. Ganhe uma chance aumentada em 100x no nível máximo.</Entry>
+	  <Entry key="ITEM_99_7_BLURB_SHORT">Um Tomo permanente que aumenta suas chances de se tornar qualquer função que desejar.</Entry>
     <Entry key="ITEM_99_8_BLURB"><![CDATA[Um Caldeirão encantado que reduz os dias necessários de uma mistura para 4. <br>Completa instantaneamente sua poção do caldeirão!]]></Entry>
     <Entry key="ITEM_99_9_BLURB"><![CDATA[Um Caldeirão místico que reduz os dias necessários de uma mistura para 2. <br>Completa instantaneamente sua poção do caldeirão!]]></Entry>
     <Entry key="ITEM_99_10_BLURB"><![CDATA[Um Caldeirão arcano que concede recompensas diariamente. <br>Converte Pergaminhos Abençoados para Pergaminhos Míticos.<br>Completa instantaneamente sua poção do caldeirão!]]></Entry>
@@ -858,10 +858,10 @@ Jogo de Cartas</Entry>
     <Entry key="ITEM_20_0">Aumento de Experiência</Entry>
     <Entry key="ITEM_20_1">Pular Evolução de Nível</Entry>
   
-    <Entry key="ITEM_20_0_1_BLURB">Aumente a quantidade experiência que seu Tomo do Destino recebe! Pelos próximos <![CDATA[<color=yellow>]]>100.000<![CDATA[</color>]]> pontos de experiência, ganhe <![CDATA[<color=green>]]>2x<![CDATA[</color>]]> mais experiência.</Entry>
-    <Entry key="ITEM_20_0_2_BLURB">Aumente a quantidade experiência que seu Tomo do Destino recebe! Pelos próximos <![CDATA[<color=yellow>]]>250.000<![CDATA[</color>]]> pontos de experiência, ganhe <![CDATA[<color=green>]]>5x<![CDATA[</color>]]> mais experiência.</Entry>
-    <Entry key="ITEM_20_0_3_BLURB">Aumente a quantidade experiência que seu Tomo do Destino recebe! Pelos próximos <![CDATA[<color=yellow>]]>500.000<![CDATA[</color>]]> pontos de experiência, ganhe <![CDATA[<color=green>]]>10x<![CDATA[</color>]]> mais experiência.</Entry>
-    <Entry key="ITEM_20_0_4_BLURB">Aumente a quantidade experiência que seu Tomo do Destino recebe! Pelos próximos <![CDATA[<color=yellow>]]>1.000.000<![CDATA[</color>]]> pontos de experiência, ganhe <![CDATA[<color=green>]]>20x<![CDATA[</color>]]> mais experiência.</Entry>
+    <Entry key="ITEM_20_0_1_BLURB">Aumente a quantidade de experiência que seu Tomo do Destino recebe! Pelos próximos <![CDATA[<color=yellow>]]>100.000<![CDATA[</color>]]> pontos de experiência, ganhe <![CDATA[<color=green>]]>2x<![CDATA[</color>]]> mais experiência.</Entry>
+    <Entry key="ITEM_20_0_2_BLURB">Aumente a quantidade de experiência que seu Tomo do Destino recebe! Pelos próximos <![CDATA[<color=yellow>]]>250.000<![CDATA[</color>]]> pontos de experiência, ganhe <![CDATA[<color=green>]]>5x<![CDATA[</color>]]> mais experiência.</Entry>
+    <Entry key="ITEM_20_0_3_BLURB">Aumente a quantidade de experiência que seu Tomo do Destino recebe! Pelos próximos <![CDATA[<color=yellow>]]>500.000<![CDATA[</color>]]> pontos de experiência, ganhe <![CDATA[<color=green>]]>10x<![CDATA[</color>]]> mais experiência.</Entry>
+    <Entry key="ITEM_20_0_4_BLURB">Aumente a quantidade de experiência que seu Tomo do Destino recebe! Pelos próximos <![CDATA[<color=yellow>]]>1.000.000<![CDATA[</color>]]> pontos de experiência, ganhe <![CDATA[<color=green>]]>20x<![CDATA[</color>]]> mais experiência.</Entry>
     <Entry key="ITEM_20_1_1_BLURB">Permite que você evolua imediatamente seu Tomo do Destino para o Nível 1, aumentando suas chances de se tornar a Função, Sub-Alinhamento ou Time de sua escolha de <![CDATA[<color=green>]]>3x<![CDATA[</color>]]> para <![CDATA[<color=green>]]>6x<![CDATA[</color>]]>.</Entry>
     <Entry key="ITEM_20_1_2_BLURB">Permite que você evolua imediatamente seu Tomo do Destino para o Nível 2, aumentando suas chances de se tornar a Função, Sub-Alinhamento ou Time de sua escolha de <![CDATA[<color=green>]]>8x<![CDATA[</color>]]> para <![CDATA[<color=green>]]>16x<![CDATA[</color>]]>.</Entry>
     <Entry key="ITEM_20_1_3_BLURB">Permite que você evolua imediatamente seu Tomo do Destino para o Nível 3, aumentando suas chances de se tornar a Função, Sub-Alinhamento ou Time de sua escolha de <![CDATA[<color=green>]]>20x<![CDATA[</color>]]> para <![CDATA[<color=green>]]>30x<![CDATA[</color>]]>.</Entry>
@@ -1810,7 +1810,7 @@ Jogo de Cartas</Entry>
     <Entry key="GUI_REGISTER_LINK">Vincule sua Conta</Entry>
     <Entry key="GUI_REGISTER_LINK_DESC">Veja seu código de vinculação e insira-o aqui.</Entry>
     <Entry key="GUI_REGISTER_LINK_CODE">Código de Vinculação</Entry>
-    <Entry key="GUI_REGISTER_LINK_CODE_DESC">Um Código de Vinculação permite que você vincule duas contas de plataformas diferentes. Inicie a Sessão de sua conta existente em sua platforma original e solicite seu Código de Vinculação nas Configurações.</Entry>
+    <Entry key="GUI_REGISTER_LINK_CODE_DESC">Um Código de Vinculação permite que você vincule duas contas de plataformas diferentes. Inicie a Sessão de sua conta existente em sua plataforma original e solicite seu Código de Vinculação nas Configurações.</Entry>
     <Entry key="GUI_REGISTER_USERNAME">Nome de Usuário:</Entry>
     <Entry key="GUI_REGISTER_USERNAME_DESC">Escolha um nome de usuário.</Entry>
     <Entry key="GUI_REGISTER_REFERRER">Indicador:</Entry>
@@ -1885,7 +1885,7 @@ Aguarde</Entry>
     <Entry key="GUI_UNKNOWN">Desconhecido</Entry>
     <Entry key="GUI_REDACTED">(Informação Omitida)</Entry>
     <Entry key="GUI_RECONNECT">Reconectar</Entry>
-    <Entry key="GUI_RECONNECTING">Reconectando, Por favor, aguarde...</Entry>
+    <Entry key="GUI_RECONNECTING">Reconectando, por favor, aguarde...</Entry>
     <Entry key="GUI_VOTE">Voto</Entry>
     <Entry key="GUI_A">um</Entry>
     <Entry key="GUI_AN">um</Entry>
@@ -1900,7 +1900,7 @@ Aguarde</Entry>
     <Entry key="GUI_ENTER_TEXT">Insira texto...</Entry>
     <Entry key="GUI_COMING_SOON">Em breve</Entry>
     <Entry key="GUI_FLUMMERY">Carambolas!</Entry>
-    <Entry key="GUI_TARNATION">Pinóia!</Entry>
+    <Entry key="GUI_TARNATION">Pinoia!</Entry>
     <Entry key="GUI_GUILTY_BUTTON">Culpado</Entry>
     <Entry key="GUI_INNOCENT_BUTTON">Inocente</Entry>
     <Entry key="GUI_ABSTAIN_BUTTON">Abster</Entry>
@@ -1926,8 +1926,8 @@ Por favor, feche Town of Salem 2, verifique sua conexão de internet e abra o jo
     <Entry key="GUI_LOGIN_STATUS_7">Não foi possível verificar o acesso de sua Conta devido a ID da Steam inválido.</Entry>
     <Entry key="GUI_LOGIN_STATUS_8">Não foi possível verificar o acesso de sua Conta devido a Token da Steam inválido.</Entry>
     <Entry key="GUI_LOGIN_STATUS_9">Tipo de login inválido.</Entry>
-    <Entry key="GUI_LOGIN_ERROR_ON_STEAM">Erro: Não foi possível recuperar um bilhete de autenticação válido. Certifique-se de ter iniciado a sessão, que internet esteja disponível e a Loja mostra que você possui Town of Salem 2.</Entry>
-    <Entry key="GUI_LOGIN_ERROR_NOT_ON_STEAM">Erro: Não foi possível realizar o acesso. Certifique-se de que a Platforma esteja rodando e você tenha iniciado Town of Salem 2 de sua Biblioteca.</Entry>
+    <Entry key="GUI_LOGIN_ERROR_ON_STEAM">Erro: Não foi possível recuperar um bilhete de autenticação válido. Certifique-se de ter iniciado a sessão, que a internet esteja disponível e a Loja mostre que você possui Town of Salem 2.</Entry>
+    <Entry key="GUI_LOGIN_ERROR_NOT_ON_STEAM">Erro: Não foi possível realizar o acesso. Certifique-se de que a plataforma esteja rodando e você tenha iniciado Town of Salem 2 de sua Biblioteca.</Entry>
   <Entry key="GUI_LOGIN_ERROR_ON_EPIC">Erro: Não foi possível recuperar um bilhete de autenticação da Epic válido. Certifique-se de estar logado na Epic, que internet esteja disponível e que a Epic mostre que você possui Town of Salem 2.</Entry>
     <Entry key="GUI_LOGIN_ERROR_STEAM_INVALID">Erro: Não foi possível recuperar um bilhete de autenticação da Steam válido. A sua conta da Steam mostra que você possui Town of Salem 2?</Entry>
     <Entry key="GUI_LOGIN_ERROR_STEAM_EXCEPTION">Erro: Não foi possível recuperar um bilhete de autenticação válido da Steam devido a uma exceção.</Entry>
@@ -2167,7 +2167,7 @@ Conquistas</Entry>
     <Entry key="GUI_QUICK_PLAY_VOICE_BUTTON">Clássico (Voz)</Entry>
     <Entry key="GUI_QUICK_PLAY_BUTTON_TOOLTIP">Junte-se à próxima partida disponível imediatamente</Entry>
     <Entry key="GUI_CREATE_BUTTON">Criar</Entry>
-    <Entry key="GUI_JOIN_RANDOM_BUTTON">Entrar Aleatóriamente</Entry>
+    <Entry key="GUI_JOIN_RANDOM_BUTTON">Entrar Aleatoriamente</Entry>
     <Entry key="GUI_CREATE_BUTTON_TOOLTIP">Crie uma nova partida personalizada</Entry>
     <Entry key="GUI_JOIN_RANDOM_CUSTOM_TOOLTIP">Entrar em uma partida personalizada aleatória</Entry>
     <Entry key="GUI_CLASSIC_MODE_BANNER">Modo Clássico</Entry>
@@ -2251,7 +2251,7 @@ Necessário ter 10 partidas jogadas.</Entry>
     <Entry key="GUI_GAME_TYPE_DESC_9_2">Prática de Ranqueada permite jogadores testarem suas habilidades com uma Lista de Funções balanceada para jogadores experientes.
 Partidas Necessárias Concluídas: <![CDATA[<color=yellow>]]>%x%/%y%<![CDATA[</color>]]></Entry>
     <Entry key="GUI_GAME_TYPE_DESC_10">A Ranqueada permite que os jogadores enfrentem outros de nível de habilidade semelhante e concede recompensas exclusivas.</Entry>
-	<Entry key="GUI_GAME_TYPE_DESC_10_OFFSEASON">Atualmente em Intertemporada. O Modo Ranqueado permite jogadores jogarem contra jogador de nível de habilidade similar e receber recompensas exclusivas.</Entry>
+	<Entry key="GUI_GAME_TYPE_DESC_10_OFFSEASON">Atualmente em Intertemporada. O Modo Ranqueado permite que jogadores joguem contra jogadores de nível de habilidade similar e recebam recompensas exclusivas.</Entry>
 	<Entry key="GUI_GAME_TYPE_DESC_10_2">O Modo Ranqueado permite jogadores jogarem contra jogador de nível de habilidade similar e receber recompensas exclusivas.
 Partidas Necessárias Concluídas: <![CDATA[<color=yellow>]]>%x%/%y%<![CDATA[</color>]]></Entry>
 	<Entry key="GUI_GAME_TYPE_DESC_10_3">A Ranqueada permite que os jogadores enfrentem outros de nível de habilidade semelhante e concede recompensas exclusivas.
@@ -2294,7 +2294,7 @@ Necessárias 10 partidas jogadas.</Entry>
     <Entry key="GUI_AN_ELDER_IS_YOU">Você é um Ancião</Entry>
     <Entry key="GUI_BECOME_ELDER">Torne-se um Ancião!</Entry>
 
-    <Entry key="GUI_BECOME_ELDER_HEADER">Se torne um Ancião da Cidade</Entry>
+    <Entry key="GUI_BECOME_ELDER_HEADER">Torne-se um Ancião da Cidade</Entry>
     <Entry key="GUI_BECOME_ELDER_BODY">Consiga um Bônus em Pontos da Cidade e guie novos jogadores ao jogar Partidas Clássicas.
 
 <![CDATA[<color=red>]]>OBSERVAÇÃO:<![CDATA[</color>]]> Anciãos da Cidade são submetidos a um padrão mais elevado.  É contra as regras ser rude com jogadores novos enquanto atuar como Ancião da Cidade e você será <![CDATA[<color=red>]]>punido<![CDATA[</color>]]> caso seja grosseiro como um Ancião da Cidade.
@@ -2826,7 +2826,7 @@ Use a Lista de Funções para adicionar quantas funções deseja na partida, e e
     <!--MISSING_TOWN_FACTION = 6, -->
     <Entry key="GUI_GAME_START_REASON_6">A lista de funções deve conter funções de Salém.</Entry>
     <!--MISSING_TRAITOR_FACTION = 7, -->
-    <Entry key="GUI_GAME_START_REASON_7">A lista de funções deve uma função do Coven.</Entry>
+    <Entry key="GUI_GAME_START_REASON_7">A lista de funções deve conter uma função do Coven.</Entry>
     <!--INVALID_BANS = 8, -->
     <Entry key="GUI_GAME_START_REASON_8">A lista de funções contém banimentos inválidos.</Entry>
     <!--TOO_MANY_COVEN = 9, -->
@@ -2877,7 +2877,7 @@ Use a Lista de Funções para adicionar quantas funções deseja na partida, e e
     <Entry key="GUI_MAXIMUM_NUMBER_OF_ROLE_ALT">Você não pode adicionar mais dessa função.</Entry>
     <Entry key="GUI_DUPLICATE_UNIQUE_ROLE">Você não pode adicionar mais de 1 dessa função única.</Entry>
     <Entry key="GUI_CANT_ADD_INVALID_ROLE">Você não pode adicionar uma função inválida.</Entry>
-    <Entry key="GUI_ALREADY_HAS_1_APOCALYPSE_ROLE">Você não pode adicionar mais de 1 ficando do Apocalipse sem utilizar o Modificador dos Quatro Cavaleiros.</Entry>
+    <Entry key="GUI_ALREADY_HAS_1_APOCALYPSE_ROLE">Você não pode adicionar mais de 1 função do Apocalipse sem utilizar o Modificador dos Quatro Cavaleiros.</Entry>
     <Entry key="GUI_ALREADY_HAS_4_APOCALYPSE_ROLE">Você não pode adicionar mais de 4 funções do Apocalipse.</Entry>
     <Entry key="GUI_CANT_BAN_MODIFIER_CARD">Você não pode banir um Cartão de Modificador.</Entry>
     <Entry key="GUI_MAXIMUM_MODIFIER_CARDS">Você não pode adicionar mais de 1 desse Cartão de Modificador.</Entry>
@@ -2950,7 +2950,7 @@ Use a Lista de Funções para adicionar quantas funções deseja na partida, e e
     <Entry key="GUI_POTION_PREMIUM_CHARACTER_DESC">O Caldeirão garantirá que você receba um Personagem não-lendário.</Entry>
     <Entry key="GUI_POTION_PREMIUM_SKIN_DESC">O Caldeirão garantirá que você receba uma Skin de Personagem não-lendária.</Entry>
     <Entry key="GUI_POTION_PREMIUM_DEATH_DESC">Concede uma animação de morte.</Entry>
-    <Entry key="GUI_POTION_PREMIUM_SPEED_DESC">Finaliza sua mistura instantâneamente e ativa a recompensa para seu Caldeirão 10 vezes!</Entry>
+    <Entry key="GUI_POTION_PREMIUM_SPEED_DESC">Finaliza sua mistura instantaneamente e ativa a recompensa para seu Caldeirão 10 vezes!</Entry>
     <Entry key="GUI_POTION_BUCKET_1">Recompensa Aleatória do Caldeirão</Entry>
     <Entry key="GUI_POTION_BUCKET_2">Recompensa de Personagem do Caldeirão</Entry>
     <Entry key="GUI_POTION_BUCKET_3">Recompensa de Skin do Caldeirão</Entry>
@@ -2962,7 +2962,7 @@ Use a Lista de Funções para adicionar quantas funções deseja na partida, e e
     <Entry key="GUI_CAULDRON_DIALOGUE_INPROGRESS_HEADER">Mistura diária em progresso!</Entry>
     <Entry key="GUI_CAULDRON_DIALOGUE_INPROGRESS_BODY">Volte amanhã para adicionar a próxima poção diária gratuita à sua %cauldronbrewtype%</Entry>
     <Entry key="GUI_CAULDRON_DIALOGUE_DAILYBREWCOMPLETE_HEADER">Mistura diária completa!</Entry>
-    <Entry key="GUI_CAULDRON_DIALOGUE_DAILYBREWCOMPLETE_BODY">Volte amanhã para iniciar uma nova mistura ou finalizar sua mistura instantâneamente ao melhorar seu Caldeirão!</Entry>
+    <Entry key="GUI_CAULDRON_DIALOGUE_DAILYBREWCOMPLETE_BODY">Volte amanhã para iniciar uma nova mistura ou finalizar sua mistura instantaneamente ao melhorar seu Caldeirão!</Entry>
     <Entry key="GUI_CAULDRON_DIALOGUE_CLAIMREWARD_HEADER">Reivindique sua recompensa!</Entry>
     <Entry key="GUI_CAULDRON_DIALOGUE_CLAIM">Reivindicar!</Entry>
     <Entry key="GUI_CAULDRON_DIALOGUE_CLAIMREWARD_BODY">Sua %cauldronbrewtype% está completa, reivindique sua recompensa!</Entry>
@@ -3016,7 +3016,7 @@ Informações</Entry>
     <Entry key="GUI_CAULDRON_REWARD_EXCLUSIVE_SATRIO_TITLE">Pet Lendário Sátrio</Entry>
 
     <Entry key="GUI_CAULDRON_REWARD_EXCLUSIVE_CHAR_TITLE">Personagem Lendário Dr. Jekyll/Sr. Hyde</Entry>
-    <Entry key="GUI_CAULDRON_REWARD_EXCLUSIVE_CHAR_DESC">Esse é dois personagens em um. Transforma-se repetidamente!</Entry>
+    <Entry key="GUI_CAULDRON_REWARD_EXCLUSIVE_CHAR_DESC">São dois personagens em um. Transforma-se repetidamente!</Entry>
     <Entry key="GUI_CAULDRON_REWARD_EXCLUSIVE_TOME_TITLE">Necronomicon do Destino</Entry>
     <Entry key="GUI_CAULDRON_REWARD_EXCLUSIVE_TOME_DESC">Aprimora o Tomo do Destino para Necronomicon do Destino e dobra a eficácia!</Entry>
     <Entry key="GUI_CAULDRON_REWARD_EXCLUSIVE_SHIMMERSCALE_TITLE">Pet Lendário Reluzescama</Entry>
@@ -3031,7 +3031,7 @@ Informações</Entry>
     <Entry key="GUI_CAULDRON_DESC_0">Caldeirões Normais demoram 7 dias para misturar.</Entry>
     <Entry key="GUI_CAULDRON_DESC_1">Caldeirões Encantados demoram 4 dias para misturar.</Entry>
     <Entry key="GUI_CAULDRON_DESC_2">Caldeirões Místicos demoram 2 dias para misturar.</Entry>
-    <Entry key="GUI_CAULDRON_DESC_3">Caldeirões Arcanos concedem recompensas diariamente. Converte Pergaminhos Encantados para Pergaminhos Míticos.</Entry>
+    <Entry key="GUI_CAULDRON_DESC_3">Caldeirões Arcanos concedem recompensas diariamente. Convertem Pergaminhos Encantados para Pergaminhos Míticos.</Entry>
   
   
   <Entry key="GUI_CAULDRON_TITLE_0">Caldeirão</Entry>
@@ -3093,7 +3093,7 @@ Max vs NPC (%npcMax%)</Entry>
     <Entry key="GUI_TOASTER_KICKED_TITLE">Expulso!</Entry>
     <Entry key="GUI_TOASTER_KICKED_CONTENT">Você foi expulso do grupo.</Entry>
     <Entry key="GUI_TOASTER_PARTY_INVITE_TITLE">Convite para Grupo</Entry>
-    <Entry key="GUI_TOASTER_PARTY_INVITE_CONTENT">%name% te convidou a um grupo.</Entry>
+    <Entry key="GUI_TOASTER_PARTY_INVITE_CONTENT">%name% te convidou para um grupo.</Entry>
     <Entry key="GUI_FRIEND_REQUEST">Enviar Pedido de Amizade para %name%?</Entry>
     <Entry key="GUI_FRIEND_REQUEST_SUCCEEDED">Seu Pedido de Amizade para %name% foi enviado com sucesso.</Entry>
     <Entry key="GUI_FRIEND_ACCEPTED_REQUEST">Você e %name% agora são amigos.</Entry>
@@ -3117,7 +3117,7 @@ Max vs NPC (%npcMax%)</Entry>
     <Entry key="GUI_FRIEND_OKAY">OK</Entry>
     <Entry key="GUI_FRIENDS_NAME">Nome do Amigo</Entry>
     <Entry key="GUI_FRIEND_FRIENDED">Amigos</Entry>
-    <Entry key="GUI_FRIEND_ERROR_ADD_FAILED">Falha ao adicionar %name% como amigo! O nome dele está escrito corretamente ou você já o enviou um pedido de amizade?</Entry>
+    <Entry key="GUI_FRIEND_ERROR_ADD_FAILED">Falha ao adicionar %name% como amigo! O nome dele está escrito corretamente ou você já lhe enviou um pedido de amizade?</Entry>
     <Entry key="GUI_FRIEND_ERROR_REMOVE_FAILED">Falha ao Remover Amigo!</Entry>
     <Entry key="GUI_FRIEND_ERROR_FRIEND_STATUS_BY_ID">Não foi possível obter o status de amigo pelo ID!</Entry>
     <Entry key="GUI_FRIEND_CHAT_OFFLINE">Você não pode conversar com um amigo offline.</Entry>
@@ -3273,19 +3273,19 @@ Você pode explorar o guia para mais informações detalhadas, ou volte ao menu 
 	
 <!--Tutorial_Intro-->
 	<Entry key="GUI_TSS_INTRO_FLAVOR1"><![CDATA[Bem-Vindo! Town of Salem 2 é um jogo de dedução social de 15 jogadores onde cada um deles recebe uma Função especial com habilidades distintas. ]]></Entry>
-    <Entry key="GUI_TSS_INTRO_FLAVOR2"><![CDATA[Durante o dia, a paranóica <Style="TownColor">Salém</style> conduz julgamentos e linchamentos contra aqueles que acredita que são malfeitores. Durante a noite, o <style="CovenColor">Coven</style> e outros perigos atacam <Style="TownColor">Salém</style> para cumprirem seus próprios objetivos.]]></Entry>
+    <Entry key="GUI_TSS_INTRO_FLAVOR2"><![CDATA[Durante o dia, a paranoica <Style="TownColor">Salém</style> conduz julgamentos e linchamentos contra aqueles que acredita que são malfeitores. Durante a noite, o <style="CovenColor">Coven</style> e outros perigos atacam <Style="TownColor">Salém</style> para cumprirem seus próprios objetivos.]]></Entry>
     <Entry key="GUI_TSS_INTRO_WHATROLE_TITLE"><![CDATA[O que é uma Função?]]></Entry>
     <Entry key="GUI_TSS_INTRO_WHATROLE_CONTENT"><![CDATA[Sua Função é seu trabalho na Cidade, e dita quais habilidades você possui, quem seus colegas de time são, e qual é sua condição de vitória.
 No começo de cada partida, cada jogador recebe uma Função da Lista de Funções da partida. 
 Os outros jogadores não saberão qual é sua função, e você também não saberá quais são as Funções deles. Isso significa que geralmente você não sabe quem é aliado ou inimigo – e é aqui onde a diversão começa. ]]></Entry>
     <Entry key="GUI_TSS_INTRO_GOALS_TITLE"><![CDATA[Metas]]></Entry>
     <Entry key="GUI_TSS_INTRO_GOALS_FACTION_LINE"><![CDATA[Sua Meta geralmente é fazer com que o time de sua Função seja o último de pé. ]]></Entry>
-    <Entry key="GUI_TSS_INTRO_GOALS_TOWN"><![CDATA[As pessoas de <Style="TownColor">Salém</style> são um grupo paranóico que busca livrar sua Cidade de malfeitores, mas não sabem que é inimigo ou aliado. Eles cumprem esse objetivo primariamente através de Votação e Julgamentos durante o dia. ]]></Entry>
-    <Entry key="GUI_TSS_INTRO_GOALS_COVEN"><![CDATA[O <style="CovenColor">Coven</style> é um pequeno grupo de feiticeiros que utiliza sua magia e artemanhas durante a noite para expurgar a Cidade de <Style="TownColor">Salemitas</style> intrometidos e todos aqueles que se oponham ao seu grupo.]]></Entry>
+    <Entry key="GUI_TSS_INTRO_GOALS_TOWN"><![CDATA[As pessoas de <Style="TownColor">Salém</style> são um grupo paranoico que busca livrar sua Cidade de malfeitores, mas não sabem quem é inimigo ou aliado. Eles cumprem esse objetivo primariamente através de Votação e Julgamentos durante o dia. ]]></Entry>
+    <Entry key="GUI_TSS_INTRO_GOALS_COVEN"><![CDATA[O <style="CovenColor">Coven</style> é um pequeno grupo de feiticeiros que utiliza sua magia e artimanhas durante a noite para expurgar a Cidade de <Style="TownColor">Salemitas</style> intrometidos e todos aqueles que se oponham ao seu grupo.]]></Entry>
     <Entry key="GUI_TSS_INTRO_GOALS_FOOTNOTE"><![CDATA[*Esteja ciente que você ainda vence junto com seu time mesmo que você tenha morrido. ]]></Entry>
     <Entry key="GUI_TSS_INTRO_GOALS_APOC"><![CDATA[O Time do <style="ApocalypseColor">Apocalipse</style> é formado por indivíduos que se tornam os Cavaleiros do Apocalipse para pôr fim à Cidade.]]></Entry>
     <Entry key="GUI_TSS_INTRO_GOALS_NK"><![CDATA[As funções de <style="NeutralColor">Neutro</style> <style="KillingAlignmentColor">Letal</style> são indivíduos solitários que, na maioria das vezes, só querem assassinar qualquer um que não tenha a mesma Função que eles. ]]></Entry>
-    <Entry key="GUI_TSS_INTRO_GOALS_EXCEPTION"><![CDATA[Há uma exceção nos times. As Funções de <style="NeutralColor">Neutro</style> <style="EvilAlignmentColor">Maligno</style> não são vinculados a nenhum time nem uns aos outros. ]]></Entry>
+    <Entry key="GUI_TSS_INTRO_GOALS_EXCEPTION"><![CDATA[Há uma exceção nos times. As Funções de <style="NeutralColor">Neutro</style> <style="EvilAlignmentColor">Maligno</style> não são vinculadas a nenhum time nem uns aos outros. ]]></Entry>
     <Entry key="GUI_TSS_INTRO_GOALS_NE"><![CDATA[As Funções de <style="NeutralColor">Neutro</style> <style="EvilAlignmentColor">Maligno</style> possuem seus próprios objetivos especiais independentes da balbúrdia dos times na Cidade, e vencem ou perdem sozinhas. ]]></Entry>
 
 	<!--Tutorial / Game Flow-->
@@ -3410,7 +3410,7 @@ Os Julgamentos de cada dia são sua principal maneira de eliminar o mal da Cidad
 <Entry key="GUI_TSS_FACTIONS_COVEN_NECRONOMICON"><![CDATA[A principal maneira do <style="CovenColor">Coven</style> de eliminar jogadores é um livro especial chamado Necronomicon. 
 <indent=1em>•</indent><Style="BP">O Necronomicon é passado de jogador para jogador de acordo com a votação diurna acessada através da Barra de Acesso.
 <indent=1em>•</indent><Style="BP">Durante a noite, o membro do <style="CovenColor">Coven</style> portando o Necronomicon pode desferir um Ataque Básico em seu alvo, e não aparentará ser Suspeito para <Style="TownColor">Xerifes</style>.]]></Entry>
-	<Entry key="GUI_TSS_FACTIONS_ROLEEX_WITCH"><![CDATA[A <style="CovenColor">Bruxa</style> pode tomar controle das ações de um jogador a cada noite, ditando quem em quem a habilidade da vítima será utilizada. ]]></Entry>
+	<Entry key="GUI_TSS_FACTIONS_ROLEEX_WITCH"><![CDATA[A <style="CovenColor">Bruxa</style> pode tomar controle das ações de um jogador a cada noite, ditando em quem a habilidade da vítima será utilizada. ]]></Entry>
 	<Entry key="GUI_TSS_FACTIONS_ROLEEX_ILLUSIONIST"><![CDATA[O <style="CovenColor">Ilusionista</style> lança um feitiço sobre outro membro do Coven a cada noite, fazendo-os aparecerem inocentes para todos que os investigarem.]]></Entry>
 	<Entry key="GUI_TSS_FACTIONS_ROLEEX_VOODOO"><![CDATA[O <style="CovenColor">Mestre do Vodu</style> passa suas noites fazendo bonecos de outros jogadores. Esses jogadores estarão Silenciados no próximo dia, incapazes de falar e participar da Votação.]]></Entry>
 	<Entry key="GUI_TSS_FACTIONS_ROLEEX_COVENTITLE"><![CDATA[Exemplos de Funções do <style="CovenColor">Coven</style>]]></Entry>
@@ -3490,7 +3490,7 @@ Essas Visitas, portanto, criam pistas e informações conhecidas por mais de um 
 <indent=1em>•</indent><Style="BP">Normalmente, apenas 1 Função do <style="ApocalypseColor">Apocalipse</style> e 1 Função de <style="CovenColor">Coven</style> <style="KillingAlignmentColor">Letal</style> pode estar em uma partida.]]></Entry>
     <Entry key="GUI_TSS_SOCIAL_ROLEDECK_TIP"><![CDATA[A Lista de Funções é uma peça vital de informação incontestável. Ao comparar a quantidade de uma Função ou Alinhamento na Lista com o que os jogadores alegam, mentirosos podem ser facilmente detectados, pois as Funções reveladas dos mortos diminuem a lista de possibilidades.]]></Entry>
     <Entry key="GUI_TSS_SOCIAL_ROLEDECK_MODBAN_LINE"><![CDATA[A Lista de Funções também pode conter Modificadores e Funções Banidas.]]></Entry>
-    <Entry key="GUI_TSS_SOCIAL_ROLEDECK_MODIFIERS"><![CDATA[Modificadores podem mudar o jogo de maneiras drásticas, desde fazer todos os jogadores anônimos, extender durações de tempo das fazes, até mudar as regras do Time do <style="ApocalypseColor">Apocalipse</style>. ]]></Entry>
+    <Entry key="GUI_TSS_SOCIAL_ROLEDECK_MODIFIERS"><![CDATA[Modificadores podem mudar o jogo de maneiras drásticas, desde tornar todos os jogadores anônimos, estender durações de tempo das fases, até mudar as regras do Time do <style="ApocalypseColor">Apocalipse</style>. ]]></Entry>
     <Entry key="GUI_TSS_SOCIAL_ROLEDECK_BANNED"><![CDATA[Funções Banidas não podem aparecer na partida de forma alguma, mesmo com entradas aleatórias.]]></Entry>
     <Entry key="GUI_TSS_SOCIAL_ROLEDECKEX_TITLE"><![CDATA[Exemplo: A Lista de Funções]]></Entry>
     <Entry key="GUI_TSS_SOCIAL_ROLEDECKEX_CONTENT"><![CDATA[Vamos fingir que dois jogadores, Francisca e Luís, ambos alegam ser <Style="TownColor">Xerife</style>. Apenas um <Style="TownColor">Xerife</style> é garantido na partida, e enquanto há uma entrada de ‘<Style="TownColor">Salém</style> <style="RandomColor">Aleatório</style>’ em nossa lista, as chances de ter sorteado um segundo <Style="TownColor">Xerife</style> não são muito altas.
@@ -3853,7 +3853,7 @@ Funções de <Style="TownColor">Salém</style> <style="InvestigativeAlignmentCol
 	<Entry key="GUI_FACTION_GOAL_4">Mate todos na cidade exceto outros Incendiários.</Entry>
 	<Entry key="GUI_FACTION_GOAL_5">Mate todos na cidade exceto outros Lobisomens.</Entry>
 	<Entry key="GUI_FACTION_GOAL_6">Mate todos na cidade exceto outras Mortalhas.</Entry>
-	<Entry key="GUI_FACTION_GOAL_7">Traga o Apocalipse a tona, mate todos na cidade.</Entry>
+	<Entry key="GUI_FACTION_GOAL_7">Traga o Apocalipse à tona, mate todos na cidade.</Entry>
 	<Entry key="GUI_FACTION_GOAL_8">Linche seu alvo por quaisquer meios necessários.</Entry>
 	<Entry key="GUI_FACTION_GOAL_9">Seja linchado por quaisquer meios necessários.</Entry>
 	<Entry key="GUI_FACTION_GOAL_10">Saqueie com sucesso todos os Secanos.</Entry>
@@ -4033,7 +4033,7 @@ Você não pode Executar um jogador na primeira noite.</Entry>
     <!--Lookout-->
     <Entry key="GUI_ROLE_ABILITY_SUMMARY_10">Observe uma pessoa durante a noite para ver quem a visita.</Entry>
     <Entry key="GUI_ROLE_ABILITY1_VERB_10">Observar</Entry>
-    <Entry key="GUI_ROLE_ABILITY1_DESC_10">Observe um jogador durante a noite para ver quem irá o visitar.</Entry>
+    <Entry key="GUI_ROLE_ABILITY1_DESC_10">Observe um jogador durante a noite para ver quem irá visitá-lo.</Entry>
     <Entry key="GUI_ROLE_ATTRIBUTES_10">Você não verá funções que possuem Visitas Astrais.</Entry>
 
     <!--Mayor-->
@@ -4135,7 +4135,7 @@ Grampos são permanentes.</Entry>
     <Entry key="GUI_ROLE_ATTRIBUTES_18">As informações que você coleta não podem ser enganadas por nenhuma função.</Entry>
 
     <!--Tavern Keeper-->
-    <Entry key="GUI_ROLE_ABILITY_SUMMARY_19">Tome um drinque comemorativo com seu alvo durante a noite, dessa forma bloqueando ele.</Entry>
+    <Entry key="GUI_ROLE_ABILITY_SUMMARY_19">Tome um drinque comemorativo com seu alvo durante a noite, dessa forma bloqueando-o.</Entry>
     <Entry key="GUI_ROLE_ABILITY1_VERB_19">Beber</Entry>
     <Entry key="GUI_ROLE_ABILITY1_DESC_19">Faça seu alvo Beber com você, prevenindo ele de usar suas habilidades naquela noite.
     
@@ -4159,7 +4159,7 @@ Caso a Armadilha seja ativada por uma Visita Prejudicial ela irá desferir um At
 
 Caso a Armadilha seja ativada por uma Visita Não-Prejudicial ela irá revelar todas as funções que visitaram.</Entry>
     <Entry key="GUI_ROLE_SPECIAL_ABILITY_VERB_21">Desmantelar</Entry>
-    <Entry key="GUI_ROLE_SPECIAL_ABILITY_DESC_21">Desmantelando sua Armadilha, você irá removê-la da casa do jogador que você colocou, e reconstruirá uma nova Armadilha.</Entry>
+    <Entry key="GUI_ROLE_SPECIAL_ABILITY_DESC_21">Desmantelando sua Armadilha, você irá removê-la da casa do jogador onde você a colocou, e reconstruirá uma nova Armadilha.</Entry>
     <Entry key="GUI_ROLE_ATTRIBUTES_21">Armadilhas demoram um dia para construir.
 
 Você só pode ter uma Armadilha de cada vez.</Entry>
@@ -4239,7 +4239,7 @@ Você também pode retreinar a si mesmo para qualquer função do Coven.</Entry>
     <Entry key="GUI_ROLE_ATTRIBUTES_26">Com o Necronomicon você pode desferir um Ataque Básico em alguém durante a noite.</Entry>
 
     <!--Dreamweaver-->
-    <Entry key="GUI_ROLE_ABILITY_SUMMARY_27">Você pode invadir os sonhos de seu alvo e tentar o induzi-lo à insônia.</Entry>
+    <Entry key="GUI_ROLE_ABILITY_SUMMARY_27">Você pode invadir os sonhos de seu alvo e tentar induzi-lo à insônia.</Entry>
     <Entry key="GUI_ROLE_ABILITY1_VERB_27">Tecer</Entry>
     <Entry key="GUI_ROLE_ABILITY1_DESC_27">Você pode Tecer um sonho de pesadelos e impedir seu alvo de descansar durante a noite.
 
@@ -4468,7 +4468,7 @@ Jogadores com Pão definharão mais devagar quando a Fome começar.</Entry>
 Caso hajam menos de 3 outros jogadores vivos, você se transformará na Fome uma vez que todos os jogadores vivos tenham Pão.</Entry>
 
     <!--Berserker-->
-    <Entry key="GUI_ROLE_ABILITY_SUMMARY_42">Você pode escolher to atacar um jogador em noites de Lua Cheia.</Entry>
+    <Entry key="GUI_ROLE_ABILITY_SUMMARY_42">Você pode escolher atacar um jogador em noites de Lua Cheia.</Entry>
     <Entry key="GUI_ROLE_ABILITY1_VERB_42">Atacar</Entry>
     <Entry key="GUI_ROLE_ABILITY1_DESC_42">Com cada assassinato seus poderes aumentam.
 (0 mortes) Você possui Ataque Básico.
@@ -4501,7 +4501,7 @@ Ao vencer, haverá um julgamento a menos por dia pelo resto da partida.
 Caso seu alvo morra de alguma maneira que não seja por linchamento, você se tornará um Bufão.</Entry>
 
     <!--Jester-->
-    <Entry key="GUI_ROLE_ABILITY_SUMMARY_45">Engane a Cidade para contra você em julgamento.</Entry>
+    <Entry key="GUI_ROLE_ABILITY_SUMMARY_45">Engane a Cidade para votar contra você em um julgamento.</Entry>
     <Entry key="GUI_ROLE_ABILITY1_VERB_45">Assombrar</Entry>
     <Entry key="GUI_ROLE_ABILITY1_DESC_45">Caso você seja linchado você assombrará um de seus votantes que o declarou Culpado ou se Abstiveram na noite seguinte, desferindo um Ataque Imparável.
 
@@ -4956,7 +4956,7 @@ Cada Modificador ou Banimento extra adicionado tem metade da probabilidade de oc
 	<Entry key="GAME_35" style="good_alert">Alguém atacou você, mas sua defesa era muito alta!</Entry>
 	<Entry key="GAME_SHORT_35" style="good_alert">Atacado mas salvo por defesa</Entry>
 	<Entry key="GAME_36" style="bad_alert">Você foi morto por um [[#24]]!</Entry><!--Vigilante-->
-	<Entry key="GAME_37" style="bad_alert">Voce foi convertido pelo [[#60]]!</Entry><!--Cultist-->
+	<Entry key="GAME_37" style="bad_alert">Você foi convertido pelo [[#60]]!</Entry><!--Cultist-->
 	<Entry key="GAME_38" style="good_alert">Alguém atacou você, mas um [[:92]] absorveu o ataque!</Entry><!--Trickster save generalized-->
 	<Entry key="GAME_SHORT_38" style="good_alert">Atacado mas salvo por [[:92]]</Entry><!--Trickster save generalized-->
 	<Entry key="GAME_39" style="bad_alert">Você atacou um visitante prejudicial de %name%, mas a defesa dele era muito alta!</Entry>
@@ -5010,7 +5010,7 @@ Cada Modificador ou Banimento extra adicionado tem metade da probabilidade de oc
 	<Entry key="GAME_SHORT_70" style="bad_alert">%name% é um %role%</Entry>
 	<Entry key="GAME_71" style="good_alert">Você não conseguiu encontrar nenhuma evidência de que %name% é um assassino.</Entry>
 	<Entry key="GAME_SHORT_71" style="good_alert">%name% não é assassino</Entry>
-	<Entry key="GAME_72" style="good_alert">Você adicionou "%role%" na sua lista de resultados de autópsia. Agora você pode encontrá-lo a noite.</Entry>
+	<Entry key="GAME_72" style="good_alert">Você adicionou "%role%" à sua lista de resultados de autópsia. Agora você pode encontrá-lo à noite.</Entry>
 	<Entry key="GAME_SHORT_72" style="good_alert">%role% na lista de autópsias</Entry>
 	<Entry key="GAME_73" style="good_alert"></Entry>
 	<Entry key="GAME_74" style="good_alert"></Entry>
@@ -5139,7 +5139,7 @@ Cada Modificador ou Banimento extra adicionado tem metade da probabilidade de oc
 	<Entry key="GAME_SHORT_154">%name% é um %role%</Entry>
 	<Entry key="GAME_155" style="identity_alert">%name% gosta de usar truques nas pessoas. Ele deve ser um %role%.</Entry><!--Trickster-->
 	<Entry key="GAME_SHORT_155">%name% é um %role%</Entry>
-	<Entry key="GAME_156" style="identity_alert">%name% é um herói de guerra paranóico. Ele deve ser um %role%.</Entry><!--Veteran-->
+	<Entry key="GAME_156" style="identity_alert">%name% é um herói de guerra paranoico. Ele deve ser um %role%.</Entry><!--Veteran-->
 	<Entry key="GAME_SHORT_156">%name% é um %role%</Entry>
 	<Entry key="GAME_157" style="identity_alert">%name% quebrará a lei para fazer justiça. Ele deve ser um %role%.</Entry><!--Vigilante-->
 	<Entry key="GAME_SHORT_157">%name% é um %role%</Entry>
@@ -5310,7 +5310,7 @@ Cada Modificador ou Banimento extra adicionado tem metade da probabilidade de oc
 	<Entry key="GAME_267" style="plain_white">O [[#27]] não lhe deixará dormir e lhe causou [[:28]]!</Entry><!--Dreamweaver--><!--Insomnia-->
 	<Entry key="GAME_SHORT_267" style="plain_white">[[:28]]</Entry><!--Dreamweaver--><!--Insomnia-->
 	<Entry key="GAME_268" style="plain_white">Um membro de Salém te salvou da [[:28]]!</Entry><!--Insomnia-->
-	<Entry key="GAME_SHORT_268" style="plain_white">[[:28]] previnida</Entry>
+	<Entry key="GAME_SHORT_268" style="plain_white">[[:28]] prevenida</Entry>
 	<Entry key="GAME_269" style="good_alert">O [[#27]] se foi! Você não está mais sofrendo de [[:28]].</Entry><!--Dreamweaver--><!--Insomnia-->
 	<Entry key="GAME_SHORT_269" style="good_alert">[[:28]] curada</Entry><!--Dreamweaver--><!--Insomnia-->
 	<Entry key="GAME_270" style="good_alert"></Entry>
@@ -5346,7 +5346,7 @@ Cada Modificador ou Banimento extra adicionado tem metade da probabilidade de oc
 	<Entry key="GAME_SHORT_292" style="bad_alert">Conseguiu [[:18]] um visitante</Entry><!--Douse-->
 	<Entry key="GAME_293" style="bad_alert">Você morreu de fome!</Entry>
 	<Entry key="GAME_294" style="bad_alert">%name2% visitou %name% enquanto você decidiu o [[:11]], e você o atacou!</Entry><!--Shroud-->
-	<Entry key="GAME_SHORT_294" style="bad_alert">Atacou %name% porquê %name2% visitou</Entry><!--Shroud-->
+	<Entry key="GAME_SHORT_294" style="bad_alert">Atacou %name% porque %name2% visitou</Entry><!--Shroud-->
 	<Entry key="GAME_295" style="good_alert">O [[#37]] tentou lhe colocar sob [[:25]], mas sua voz estava bem descansada!</Entry><!--Sielnce-->
 	<Entry key="GAME_SHORT_295" style="good_alert">Resistência ao sofrer [[:25]]</Entry><!--Silence-->
 	<Entry key="GAME_296" style="good_alert">Você está construindo sua [[:17]].</Entry><!--Trap-->
@@ -5365,7 +5365,7 @@ Cada Modificador ou Banimento extra adicionado tem metade da probabilidade de oc
 	<Entry key="GAME_306" style="system">Caso ninguém morra até amanhã, a partida terminará em um empate.</Entry>
 	<Entry key="GAME_307" style="bad_alert">Você atacou alguém visitando %name%.</Entry>
 	<Entry key="GAME_SHORT_307" style="bad_alert">Atacou alguém em %name%</Entry>
-	<Entry key="GAME_308" style="bad_alert">Não haviam jogadores válidos restantes para você assombrar.</Entry>
+	<Entry key="GAME_308" style="bad_alert">Não havia jogadores válidos restantes para você assombrar.</Entry>
 	<Entry key="GAME_309" style="bad_alert"></Entry>
 	<Entry key="GAME_310" style="bad_alert"></Entry>
 	<Entry key="GAME_311" style="bad_alert"></Entry>
@@ -5463,7 +5463,7 @@ Cada Modificador ou Banimento extra adicionado tem metade da probabilidade de oc
 	<Entry key="GAME_385" style="bad_alert">Você Envolveu %name% e ele não visitou ninguém, então você o atacou!</Entry>
 	<Entry key="GAME_SHORT_385" style="bad_alert">%name% Envolvido e atacado por não visitar</Entry>
     <Entry key="GAME_386" style="bad_alert">Você morreu por ter linchado um membro de Salém.</Entry>
-    <Entry key="GAME_387" style="good_alert">%name% se reconectou a vida.</Entry>
+    <Entry key="GAME_387" style="good_alert">%name% se reconectou à vida.</Entry>
     <Entry key="GAME_388" style="bad_alert">%name% visitou você e foi atingido por sua [[:15]]!</Entry>
 	<Entry key="GAME_SHORT_388" style="bad_alert">%name% atingido por sua [[:15]]</Entry>
     <Entry key="GAME_389" style="bad_alert">Você deve esperar até o final da primeira noite para condenar jogadores.</Entry>
@@ -5486,7 +5486,7 @@ Cada Modificador ou Banimento extra adicionado tem metade da probabilidade de oc
 	<Entry key="GAME_402" style="bad_alert">Você descobriu evidência de que %name% está cometendo [[:115]]!</Entry><!--Trespassing-->
 	<Entry key="GAME_SHORT_402" style="bad_alert">%name% [[:115]]</Entry><!--Trespassing-->
 	<Entry key="GAME_403" style="good_alert">%name% foi adicionado à sua [[:120]]!</Entry>
-	<Entry key="GAME_SHORT_403" style="good_alert">%name% adicionaado à [[:120]]</Entry>
+	<Entry key="GAME_SHORT_403" style="good_alert">%name% adicionado à [[:120]]</Entry>
 	<Entry key="GAME_404" style="good_alert">Você decidiu [[:127]] uma bala em sua arma!</Entry><!--Load-->
 	<Entry key="GAME_SHORT_404" style="good_alert">[[:127]] bala</Entry><!--Load-->
 	<Entry key="GAME_405" style="bad_alert">Você não possui balas não carregadas restantes.</Entry>
@@ -5519,7 +5519,7 @@ Cada Modificador ou Banimento extra adicionado tem metade da probabilidade de oc
 	<Entry key="GAME_420" style="good_alert">Você recebeu %number% Fichas do Bufão!</Entry>
 	<Entry key="GAME_421" style="bad_alert">Você perdeu 1 Ficha do Bufão!</Entry>
 	<Entry key="GAME_422" style="bad_alert">Você perdeu %number% Fichas do Bufão!</Entry>
-	<Entry key="GAME_423" style="good_alert">Você ganhou um 1 voto bônus!</Entry>
+	<Entry key="GAME_423" style="good_alert">Você ganhou 1 voto bônus!</Entry>
 	<Entry key="GAME_424" style="good_alert">Você ganhou %number% votos bônus!</Entry>
 	<Entry key="GAME_425" style="bad_alert">Você perdeu 1 voto bônus!</Entry>
 	<Entry key="GAME_426" style="bad_alert">Você perdeu %number% votos bônus!</Entry>
@@ -5527,7 +5527,7 @@ Cada Modificador ou Banimento extra adicionado tem metade da probabilidade de oc
 	<Entry key="GAME_428" style="bad_alert">Sua função foi exposta para a cidade!</Entry>
 	<Entry key="GAME_429" style="bad_alert">O Carrasco te puniu por desafiar o destino!</Entry>
 	<Entry key="GAME_430" style="good_alert">%name% será revivido amanhã de manhã caso ele não se desconecte!</Entry>
-	<Entry key="GAME_431" style="good_alert">Agora haverão %number% julgamentos hoje!</Entry>
+	<Entry key="GAME_431" style="good_alert">Agora haverá %number% julgamentos hoje!</Entry>
 	<Entry key="GAME_432" style="good_alert">Agora você pode ver e ouvir os mortos!</Entry>
 	<Entry key="GAME_433" style="bad_alert">Você não pode incluir nenhuma vogal em suas mensagens hoje.</Entry>
 	<Entry key="GAME_434" style="good_alert">Você ganhou um nível de [[:50]]!</Entry>
@@ -6709,7 +6709,7 @@ Gostaria de limpar suas Preferências do Jogador?</Entry>
 	<Entry key="GUI_SETTINGS_FRIEND_REFERRAL_CODE_COPIED_TEXT">Código de Convite copiado para a área de transferência.</Entry>
     <Entry key="GUI_SETTINGS_REPORT_PLAYER_DESC">Você pode denunciar um jogador que esteja causando problemas.</Entry>
     <Entry key="GUI_SETTINGS_ENABLE_PLAYER_LOG">Ativar Registro de Jogador</Entry>
-    <Entry key="GUI_SETTINGS_ENABLE_PLAYER_LOG_DESC">Caso esteja encontrando problemas, Você pode habilitar a gravação de um Registro de Jogador. AVISO: Isso afetará negativamente o desempenho do jogo! Esse registro pode ser usado pelo time de desenvolvimento a ajudar a identificar as causas principais dos problemas. Você deve marcar essa opção apenas caso solicitado pelos times de Moderação ou Desenvolvimento.</Entry>
+    <Entry key="GUI_SETTINGS_ENABLE_PLAYER_LOG_DESC">Caso esteja encontrando problemas, você pode habilitar a gravação de um Registro de Jogador. AVISO: Isso afetará negativamente o desempenho do jogo! Esse registro pode ser usado pelo time de desenvolvimento para ajudar a identificar as causas principais dos problemas. Você deve marcar essa opção apenas caso solicitado pelos times de Moderação ou Desenvolvimento.</Entry>
     <Entry key="GUI_SETTINGS_ENABLE_PLAYER_LOG_TOOLTIP">Marque esta opção para ativar a gravação do registro de jogador</Entry>
     <Entry key="GUI_SETTINGS_TWITCH_TITLE">Chat da Twitch</Entry>
     <Entry key="GUI_SETTINGS_GUILTY_INPUT_DESC">Culpado: </Entry>
@@ -7091,9 +7091,9 @@ Funções que não são membros do Time de <Style="TownColor">Salém</style> e n
 <indent=1em>•</indent><Style="BP">Todos as funções de <style="NeutralColor">Neutro</style> <style="KillingAlignmentColor">Letal</style>, todas as funções do <style="ApocalypseColor">Apocalipse</style> e o <style="JesterColor">Bufão</style>.</style>
 <indent=1em>•</indent><Style="BP">O membro do <style="CovenColor">Coven</style> com o Necronomicon.</style>
 <indent=1em>•</indent><Style="BP">Um jogador com uma Ilusão sobre ele lançada pelo <style="CovenColor">Ilusionista</style>.</style> ]]></Entry>
-<Entry key="GUI_GUIDE_IMMUNITIES_4H"><![CDATA[*Caso o modificador dos Quatro Cavaleiros estiver ativado e houver mais de um membro do <style="ApocalypseColor">Apocalipse</style> vivo, membros do <style="ApocalypseColor">Apocalipse</style> aparecerão como Suspeitos para <Style="TownColor">Xerifes</style>.]]></Entry>
+<Entry key="GUI_GUIDE_IMMUNITIES_4H"><![CDATA[*Caso o modificador dos Quatro Cavaleiros esteja ativado e haja mais de um membro do <style="ApocalypseColor">Apocalipse</style> vivo, membros do <style="ApocalypseColor">Apocalipse</style> aparecerão como Suspeitos para <Style="TownColor">Xerifes</style>.]]></Entry>
 <!--Guide Passive Additions-->
-<Entry key="GUI_GUIDE_PASSIVE_HEX"><![CDATA[Caso o <style="CovenColor">Mestre das Maldições</style> esteja vivo e todos os não-membros do <style="CovenColor">Coven</style> estiverem com uma Maldição, o <style="CovenColor">Mestre das Maldições</style> matará todos os jogadores amaldiçoados.]]></Entry>
+<Entry key="GUI_GUIDE_PASSIVE_HEX"><![CDATA[Caso o <style="CovenColor">Mestre das Maldições</style> esteja vivo e todos os não-membros do <style="CovenColor">Coven</style> estejam com uma Maldição, o <style="CovenColor">Mestre das Maldições</style> matará todos os jogadores amaldiçoados.]]></Entry>
 <Entry key="GUI_GUIDE_PASSIVE_INFECT"><![CDATA[Infecções se espalharão quando jogadores infectados visitam outros jogadores.
 
 Infecções se espalharão quando jogadores visitam um jogador infectado.]]></Entry>
@@ -7205,14 +7205,14 @@ Por favor, esteja ciente que conversas que você considera como apropriadas entr
 <Entry key="GUI_GUIDE_ATTACK_NOTE_RAMPAGE_TARGET"><![CDATA[Irrompe no Alvo]]></Entry>
 <Entry key="GUI_GUIDE_ATTACK_NOTE_NONCOVEN"><![CDATA[A todos os não-membros do Coven]]></Entry>
 <Entry key="GUI_GUIDE_ATTACK_NOTE_PASSIVE"><![CDATA[Passiva]]></Entry>
-<Entry key="GUI_GUIDE_ATTACK_NOTE_RITUALIST"><![CDATA[A (1) jogador adivinhado]]></Entry>
+<Entry key="GUI_GUIDE_ATTACK_NOTE_RITUALIST"><![CDATA[Ao (1) jogador adivinhado]]></Entry>
 <Entry key="GUI_GUIDE_ATTACK_NOTE_BERSERKER"><![CDATA[(Primeiro Assassinato) Lua Cheia apenas]]></Entry>
 <Entry key="GUI_GUIDE_ATTACK_NOTE_PESTILENCE"><![CDATA[A jogadores com 3+ cargas de Pestilência]]></Entry>
 <Entry key="GUI_GUIDE_ATTACK_NOTE_2TARGET"><![CDATA[2 Alvos por noite]]></Entry>
 <Entry key="GUI_GUIDE_ATTACK_NOTE_FAMINE"><![CDATA[A jogadores sem Pão. ]]></Entry>
 <Entry key="GUI_GUIDE_ATTACK_NOTE_DEATH"><![CDATA[A todos os não-membros do Apocalipse]]></Entry>
 <Entry key="GUI_GUIDE_ATTACK_NOTE_DOOMSAYER"><![CDATA[Aos (3) jogadores Condenados]]></Entry>
-<Entry key="GUI_GUIDE_ATTACK_NOTE_JESTER"><![CDATA[Noite após o linchamento do Bufão, a (1) alvo que votou Culpado ou Absteve.]]></Entry>
+<Entry key="GUI_GUIDE_ATTACK_NOTE_JESTER"><![CDATA[Noite após o linchamento do Bufão, ao (1) alvo que votou Culpado ou Absteve.]]></Entry>
 <Entry key="GUI_GUIDE_ATTACK_NOTE_ARSONIST"><![CDATA[A todos os Encharcados]]></Entry>
 <Entry key="GUI_GUIDE_ATTACK_NOTE_SHROUD"><![CDATA[Visita do Alvo é prejudicial]]></Entry>
 <Entry key="GUI_GUIDE_ATTACK_NOTE_WEREWOLF"><![CDATA[Auto-Irrupção ou no Alvo
@@ -7235,7 +7235,7 @@ Apenas durante Lua Cheia]]></Entry>
 <Entry key="GUI_GUIDE_DEFENSE_NOTE_ORACLE"><![CDATA[Usar Égide na função do Oráculo.]]></Entry>
 <Entry key="GUI_GUIDE_DEFENSE_NOTE_POTION"><![CDATA[Usar Poção de Barreira em si]]></Entry>
 <Entry key="GUI_GUIDE_DEFENSE_NOTE_NE"><![CDATA[Apenas as Primeiras 2 Noites]]></Entry>
-<Entry key="GUI_GUIDE_GIVE_DEFENSE_ADMIRER"><![CDATA[A si e a Obsessão.]]></Entry>
+<Entry key="GUI_GUIDE_GIVE_DEFENSE_ADMIRER"><![CDATA[A si e à Obsessão.]]></Entry>
 <Entry key="GUI_GUIDE_GIVE_DEFENSE_ORACLE"><![CDATA[A todos os jogadores com a Função Escolhida]]></Entry>
 <Entry key="GUI_GUIDE_GIVE_DEFENSE_APOC"><![CDATA[Se houver apenas 1 membro do Apocalipse vivo*]]></Entry>
 <Entry key="GUI_GUIDE_GIVE_DEFENSE_VAMPIRE"><![CDATA[Se houver apenas 1 membro dos Vampiros vivo]]></Entry>
@@ -7448,7 +7448,7 @@ Customização</Entry>
 
     <Entry key="GUI_ITEM_CATEGORY_1">PontosDaCidade</Entry>
 	<Entry key="GUI_ITEM_CATEGORY_2">Item de conta</Entry>
-	<Entry key="GUI_ITEM_CATEGORY_3">Perssonagem</Entry>
+	<Entry key="GUI_ITEM_CATEGORY_3">Personagem</Entry>
 	<Entry key="GUI_ITEM_CATEGORY_4">Skin de Personagem</Entry>
 	<Entry key="GUI_ITEM_CATEGORY_5">Pet</Entry>
 	<Entry key="GUI_ITEM_CATEGORY_6">Pacote</Entry>
@@ -7665,7 +7665,7 @@ Se a aba da Steam não aparecer, talvez seja necessário reiniciar o jogo.</Entr
     <Entry key="GUI_UTFV_UNLIMITED2_DESC">Jogue todas as partidas que desejar!  Sem limites!</Entry>
 
     <Entry key="GUI_UTFV_PERSONALIZE_TITLE">Personalize!</Entry>
-    <Entry key="GUI_UTFV_PERSONALIZE_DESC"> Ganhe acesso a Loja e às Personalizações.</Entry>
+    <Entry key="GUI_UTFV_PERSONALIZE_DESC"> Ganhe acesso à Loja e às Personalizações.</Entry>
     <Entry key="GUI_UTFV_REWARDS_TITLE">Recompensas Diárias</Entry>
     <Entry key="GUI_UTFV_REWARDS_DESC">Ganhe Recompensas Diárias do Caldeirão.  Ganhe 175 PC por semana somados a uma recompensa semanal gratuita!</Entry>
    
@@ -7787,7 +7787,7 @@ Você desbloqueou "%item%"!</Entry>
 	<Entry key="GUI_LOGIN_POPUP_DEMO_TITLE1">Monte Grupos!</Entry>
 	<Entry key="GUI_LOGIN_POPUP_DEMO_DESC1">Seus amigos podem jogar e fazer grupos com você mesmo que tenham uma conta grátis.</Entry>
 	<Entry key="GUI_LOGIN_POPUP_DEMO_TITLE2">Recompensas de Indicação de Amigos</Entry>
-	<Entry key="GUI_LOGIN_POPUP_DEMO_DESC2">Ganhe Recompensas de Indicação de Amigos uma vez que seu amigo adquire o jogo completo.</Entry>
+	<Entry key="GUI_LOGIN_POPUP_DEMO_DESC2">Ganhe Recompensas de Indicação de Amigos uma vez que seu amigo adquira o jogo completo.</Entry>
 	<Entry key="GUI_LOGIN_POPUP_DEMO_TITLE3">Ajude a Comunidade</Entry>
 	<Entry key="GUI_LOGIN_POPUP_DEMO_DESC3">Convide seus amigos para se juntarem a você e ajude a comunidade de Town of Salem a crescer!</Entry>
 
@@ -8067,11 +8067,11 @@ Você desbloqueou "%item%"!</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_112">Feiticeiro</Entry>
 	<Entry key="GUI_ACHIEVEMENT_DESC_112">Vença sua primeira partida como Mestre das Maldições</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_113">Amaldiçoado</Entry>
-	<Entry key="GUI_ACHIEVEMENT_DESC_113">Vença 5 partidas com Mestre das Maldições</Entry>
+	<Entry key="GUI_ACHIEVEMENT_DESC_113">Vença 5 partidas como Mestre das Maldições</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_114">Hocus Pocus</Entry>
-	<Entry key="GUI_ACHIEVEMENT_DESC_114">Vença 10 partidas com Mestre das Maldições</Entry>
+	<Entry key="GUI_ACHIEVEMENT_DESC_114">Vença 10 partidas como Mestre das Maldições</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_115">Abracadabra</Entry>
-	<Entry key="GUI_ACHIEVEMENT_DESC_115">Vença 25 partidas com Mestre das Maldições</Entry>
+	<Entry key="GUI_ACHIEVEMENT_DESC_115">Vença 25 partidas como Mestre das Maldições</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_116">Alucinação</Entry>
 	<Entry key="GUI_ACHIEVEMENT_DESC_116">Vença sua primeira partida como Ilusionista</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_117">Miragem</Entry>
@@ -8263,9 +8263,9 @@ Você desbloqueou "%item%"!</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_210">Icônico</Entry>
 	<Entry key="GUI_ACHIEVEMENT_DESC_210">Vença 250 partidas de Town of Salem 2</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_211">Adepto da Cidade</Entry>
-	<Entry key="GUI_ACHIEVEMENT_DESC_211">Vença com todas funções de Salém</Entry>
+	<Entry key="GUI_ACHIEVEMENT_DESC_211">Vença com todas as funções de Salém</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_212">Sábio da Magia</Entry>
-	<Entry key="GUI_ACHIEVEMENT_DESC_212">Vença com todas funções do Coven</Entry>
+	<Entry key="GUI_ACHIEVEMENT_DESC_212">Vença com todas as funções do Coven</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_213">Sábio da Neutralidade</Entry>
 	<Entry key="GUI_ACHIEVEMENT_DESC_213">Vença com todas as funções Neutras</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_214">Perito de Town of Salem</Entry>
@@ -8365,7 +8365,7 @@ Você desbloqueou "%item%"!</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_261">Cidade Paranormal</Entry>
 	<Entry key="GUI_ACHIEVEMENT_DESC_261">Veja alguém sem visitantes morrer</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_262">Liderança Burocrática</Entry>
-	<Entry key="GUI_ACHIEVEMENT_DESC_262">Revele-se como o Perfeito</Entry>
+	<Entry key="GUI_ACHIEVEMENT_DESC_262">Revele-se como o Prefeito</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_263">Balança da Justiça</Entry>
 	<Entry key="GUI_ACHIEVEMENT_DESC_263">Vote Culpado em um membro do Coven enquanto revelado</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_264">Devido Processo</Entry>
@@ -8375,7 +8375,7 @@ Você desbloqueou "%item%"!</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_266">Campeão da Cidade</Entry>
 	<Entry key="GUI_ACHIEVEMENT_DESC_266">Nomeie um jogador</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_267">Júri Tendencioso</Entry>
-	<Entry key="GUI_ACHIEVEMENT_DESC_267">Nomeie um Perfeito Revelado</Entry>
+	<Entry key="GUI_ACHIEVEMENT_DESC_267">Nomeie um Prefeito Revelado</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_268">Estratégia Arriscada</Entry>
 	<Entry key="GUI_ACHIEVEMENT_DESC_268">Nomeie um jogador duas vezes</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_269">Ditador</Entry>
@@ -8471,7 +8471,7 @@ Você desbloqueou "%item%"!</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_314">Vingança</Entry>
 	<Entry key="GUI_ACHIEVEMENT_DESC_314">Atire em alguém</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_315">Tiro Perfeito</Entry>
-	<Entry key="GUI_ACHIEVEMENT_DESC_315">Atire em três 3 pessoas que não sejam membros de Salém</Entry>
+	<Entry key="GUI_ACHIEVEMENT_DESC_315">Atire em 3 pessoas que não sejam membros de Salém</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_316">Execute o Executor</Entry>
 	<Entry key="GUI_ACHIEVEMENT_DESC_316">Atire em um Executor que tem você como alvo</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_317">Ai</Entry>
@@ -8499,7 +8499,7 @@ Você desbloqueou "%item%"!</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_328">Sono Profundo</Entry>
 	<Entry key="GUI_ACHIEVEMENT_DESC_328">Invada os Sonhos de um jogador Silenciado</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_329">Civil</Entry>
-	<Entry key="GUI_ACHIEVEMENT_DESC_329">Cause Insônia a um Perfeito não revelado</Entry>
+	<Entry key="GUI_ACHIEVEMENT_DESC_329">Cause Insônia a um Prefeito não revelado</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_330">Mestre do Engano</Entry>
 	<Entry key="GUI_ACHIEVEMENT_DESC_330">Encante 5 jogadores em uma partida</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_331">Testamento Falso</Entry>
@@ -8604,7 +8604,7 @@ Você desbloqueou "%item%"!</Entry>
 	<Entry key="GUI_ACHIEVEMENT_DESC_380">Encharque 3 visitantes em uma noite</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_381">Isso Complica as Coisas</Entry>
 	<Entry key="GUI_ACHIEVEMENT_DESC_381">Encharque a si mesmo</Entry>
-	<Entry key="GUI_ACHIEVEMENT_TITLE_382">Farta ou Fome</Entry>
+	<Entry key="GUI_ACHIEVEMENT_TITLE_382">Fartura ou Miséria</Entry>
 	<Entry key="GUI_ACHIEVEMENT_DESC_382">Torne-se a Fome, Cavaleiro do Apocalipse</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_383">Escassez Repentina</Entry>
 	<Entry key="GUI_ACHIEVEMENT_DESC_383">Torne-se a Fome na Noite 4</Entry>
@@ -8644,7 +8644,7 @@ Você desbloqueou "%item%"!</Entry>
 	<Entry key="GUI_ACHIEVEMENT_DESC_400">Assombre um Prefeito revelado</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_401">Consciência Limpa</Entry>
 	<Entry key="GUI_ACHIEVEMENT_DESC_401">Assombre alguém que não morre</Entry>
-	<Entry key="GUI_ACHIEVEMENT_TITLE_402">Inimigo a Vista</Entry>
+	<Entry key="GUI_ACHIEVEMENT_TITLE_402">Inimigo à Vista</Entry>
 	<Entry key="GUI_ACHIEVEMENT_DESC_402">Encontre um Secano</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_403">Pilhando a Todos</Entry>
 	<Entry key="GUI_ACHIEVEMENT_DESC_403">Saqueie 3 pessoas</Entry>
@@ -8754,7 +8754,7 @@ Você desbloqueou "%item%"!</Entry>
 	<Entry key="GUI_ACHIEVEMENT_DESC_455">Converta um Prefeito Revelado</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_456">Somos Uma Legião</Entry>
 	<Entry key="GUI_ACHIEVEMENT_DESC_456">Vença uma partida com todos os Vampiros vivos</Entry>
-	<Entry key="GUI_ACHIEVEMENT_TITLE_457">Trinidade Profana</Entry>
+	<Entry key="GUI_ACHIEVEMENT_TITLE_457">Trindade Profana</Entry>
 	<Entry key="GUI_ACHIEVEMENT_DESC_457">Converta 3 funções de Salém Letal em uma partida</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_458">Aparição</Entry>
 	<Entry key="GUI_ACHIEVEMENT_DESC_458">Vença sua primeira partida como Alma Amaldiçoada</Entry>
@@ -8821,7 +8821,7 @@ Você desbloqueou "%item%"!</Entry>
     <Entry key="GUI_CHAT_CHOOSE_NAME" style="system">Você deve escolher um nome antes de poder conversar.</Entry>
     <Entry key="GUI_CHAT_LINK_BLOCKED" style="error">Por favor, não envie links ou texto formatado.</Entry>
     <Entry key="GUI_CHAT_ENTER_YOUR_CHAT_MESSAGE_HERE">Insira sua mensagem aqui...</Entry>
-    <Entry key="GUI_CHAT_ENTER_YOUR_WHISPER">Insira seu sussuro...</Entry>
+    <Entry key="GUI_CHAT_ENTER_YOUR_WHISPER">Insira seu sussurro...</Entry>
     <Entry key="GUI_CHAT_BLOCKED" style="system">Você não pode conversar nesse momento.</Entry>
     <Entry key="GUI_CHAT_BLOCKED_VIP_JAIL" style="system">O %name_role9% e o prisioneiro não podem conversar à noite no modo VIP.</Entry>
     <Entry key="GUI_WHISPER_BLOCKED" style="system">Você não pode sussurrar nesse momento.</Entry>
@@ -8931,8 +8931,8 @@ Você desbloqueou "%item%"!</Entry>
     <Entry key="GUI_DO_NOT_SPAM_2" style="system">Por favor, não escreva a mesma mensagem novamente.</Entry>
     <Entry key="GUI_DO_NOT_SPAM_3" style="system">Não digite tudo em letras maiúsculas.</Entry>
     <Entry key="GUI_DO_NOT_SPAM_4" style="system">Sua mensagem era muito longa ou possuía caracteres inválidos.</Entry>
-    <Entry key="GUI_NAME_REJECTED_FOR_VULGARITY">Nome rejeitado devido à vulgaridades.</Entry>
-    <Entry key="GUI_MESSAGE_REJECTED_FOR_VULGARITY">Mensagem rejeitada devido à vulgaridades. O uso contínuo de linguagem inapropriada pode resultar em uma suspensão ou banimento permanente.</Entry>
+    <Entry key="GUI_NAME_REJECTED_FOR_VULGARITY">Nome rejeitado devido a vulgaridades.</Entry>
+    <Entry key="GUI_MESSAGE_REJECTED_FOR_VULGARITY">Mensagem rejeitada devido a vulgaridades. O uso contínuo de linguagem inapropriada pode resultar em uma suspensão ou banimento permanente.</Entry>
     <Entry key="GUI_MESSAGE_CONTINUED_VULGARITY">O uso contínuo de linguagem inapropriada pode resultar em uma suspensão ou banimento permanente.</Entry>
     <Entry key="GUI_MESSAGE_EXCEEDS">A mensagem excede o limite de 140 caracteres.</Entry>
     <Entry key="GUI_CANNOT_IGNORE_SELF">Você não pode ignorar a si mesmo. Isso seria estranho.</Entry>
@@ -8960,15 +8960,15 @@ O primeiro a rolar 0 perde.</Entry>
 
     <Entry key="GUI_SYSTEM_MESSAGE">Sistema</Entry>
     <Entry key="GUI_DISCONNECTED_FROM_GAME_SERVER">Desconectado do Servidor do Jogo.</Entry>
-    <Entry key="GUI_YOU_HAVE_BEEN_DISCONNECTED">Você foi descontado do servidor.</Entry>
+    <Entry key="GUI_YOU_HAVE_BEEN_DISCONNECTED">Você foi desconectado do servidor.</Entry>
 	
 	<Entry key="GUI_DISCONNECT_0">Você foi desconectado do servidor devido a uma razão desconhecida.</Entry>
 	<Entry key="GUI_DISCONNECT_1">Você foi desconectado por deixar a partida recentemente.</Entry>
 	<Entry key="GUI_DISCONNECT_2">Você foi expulso da partida pelo anfitrião.</Entry>
-	<Entry key="GUI_DISCONNECT_3">Você não pode entrar nessa partida porquê já foi expulso pelo anfitrião.</Entry>
+	<Entry key="GUI_DISCONNECT_3">Você não pode entrar nessa partida porque já foi expulso pelo anfitrião.</Entry>
 	<Entry key="GUI_DISCONNECT_4">Você foi desconectado devido a estar logado em múltiplos clientes.</Entry>
-	<Entry key="GUI_DISCONNECT_5">Você foi desconectado devido a partida estar cheia.</Entry>
-	<Entry key="GUI_DISCONNECT_6">Você foi desconectado porquê a partida foi destruída.</Entry>
+	<Entry key="GUI_DISCONNECT_5">Você foi desconectado porque a partida está cheia.</Entry>
+	<Entry key="GUI_DISCONNECT_6">Você foi desconectado porque a partida foi destruída.</Entry>
 	<Entry key="GUI_DISCONNECT_7">Você foi desconectado devido a uma desconexão forçada.</Entry>
 	<Entry key="GUI_DISCONNECT_8">Sua conexão foi encerrada devido à demora.</Entry>
     <Entry key="GUI_DISCONNECT_9">Essa partida já começou.</Entry>
@@ -8976,7 +8976,7 @@ O primeiro a rolar 0 perde.</Entry>
     <Entry key="GUI_DISCONNECT_12">Seus bilhetes para partidas acabaram. Volte logo!</Entry>
     <Entry key="GUI_DISCONNECT_13">Você foi desconectado devido a uma suspensão ou banimento.</Entry>
     <Entry key="GUI_DISCONNECT_14">Você deixou a partida.</Entry>
-    <Entry key="GUI_DISCONNECT_15">Você foi desconectado porquê a partida está acabando.</Entry>
+    <Entry key="GUI_DISCONNECT_15">Você foi desconectado porque a partida está acabando.</Entry>
 
 	<Entry key="GUI_CONNECT_REASON_0">Resposta inesperada recebida do servidor.</Entry>
 	<Entry key="GUI_CONNECT_REASON_1">Tipo de Jogo Inválido.</Entry>
@@ -8985,7 +8985,7 @@ O primeiro a rolar 0 perde.</Entry>
 	<Entry key="GUI_CONNECT_REASON_4">Não há servidores do jogo disponíveis.</Entry>
 	<Entry key="GUI_CONNECT_REASON_5">Não foi possível encontrar o servidor pelo nome.</Entry>
 	<Entry key="GUI_CONNECT_REASON_6">Você possui Permissões de Usuário inválidas.</Entry>
-	<Entry key="GUI_CONNECT_REASON_7">Você só pode curar Grupos ou Partidas Personalizadas.</Entry>
+	<Entry key="GUI_CONNECT_REASON_7">Você só pode criar Grupos ou Partidas Personalizadas.</Entry>
 	<Entry key="GUI_CONNECT_REASON_8">O servidor não foi capaz de criar uma partida.</Entry>
 	<Entry key="GUI_CONNECT_REASON_9">Essa partida está cheia.</Entry>
 	<Entry key="GUI_CONNECT_REASON_10">Essa partida está indisponível.</Entry>
@@ -9001,10 +9001,10 @@ O primeiro a rolar 0 perde.</Entry>
 	<Entry key="GUI_CONNECT_REASON_20">Não é possível entrar devido a restrições de multiplataforma.</Entry>
 
 	<Entry key="GUI_GENERAL_NOTIFICATION_MESSAGE_1">O login não foi processado corretamente. Por favor, feche seu cliente e faça login novamente.</Entry>
-	<Entry key="GUI_GENERAL_NOTIFICATION_MESSAGE_2">Falha ao criar uma partida porquê você já está em uma.</Entry>
-	<Entry key="GUI_GENERAL_NOTIFICATION_MESSAGE_3">Falha ao entrar em uma partida porquê você já está em uma.</Entry>
-	<Entry key="GUI_GENERAL_NOTIFICATION_MESSAGE_4">Falha ao entrar na partida porquê ela já está cheia.</Entry>
-	<Entry key="GUI_GENERAL_NOTIFICATION_MESSAGE_5">Falha ao entrar na partida porquê ela já começou.</Entry>
+	<Entry key="GUI_GENERAL_NOTIFICATION_MESSAGE_2">Falha ao criar uma partida porque você já está em uma.</Entry>
+	<Entry key="GUI_GENERAL_NOTIFICATION_MESSAGE_3">Falha ao entrar em uma partida porque você já está em uma.</Entry>
+	<Entry key="GUI_GENERAL_NOTIFICATION_MESSAGE_4">Falha ao entrar na partida porque ela já está cheia.</Entry>
+	<Entry key="GUI_GENERAL_NOTIFICATION_MESSAGE_5">Falha ao entrar na partida porque ela já começou.</Entry>
 	<Entry key="GUI_GENERAL_NOTIFICATION_MESSAGE_6">Tamanho do código de resgate inválido.</Entry>
 	<Entry key="GUI_GENERAL_NOTIFICATION_MESSAGE_7">Erro de resposta da Steam. Os servidores da Steam devem estar sofrendo problemas. Tente novamente mais tarde.</Entry>
 	<Entry key="GUI_GENERAL_NOTIFICATION_MESSAGE_8">Você não pode adicionar a si mesmo como amigo.</Entry>
@@ -9012,12 +9012,12 @@ O primeiro a rolar 0 perde.</Entry>
 	<Entry key="GUI_GENERAL_NOTIFICATION_MESSAGE_10">O usuário possui o número máximo de amigos ou de pedidos de amizades possível.</Entry>
 	<Entry key="GUI_GENERAL_NOTIFICATION_MESSAGE_11">Você já é amigo desse jogador.</Entry>
 	<Entry key="GUI_GENERAL_NOTIFICATION_MESSAGE_12">Você possui o número máximo de amigos ou de pedidos de amizades possível.</Entry>
-  <Entry key="GUI_GENERAL_NOTIFICATION_MESSAGE_13">Falha ao entrar em uma partida porquê você está na Fila de Ranqueada.</Entry>
-  <Entry key="GUI_GENERAL_NOTIFICATION_MESSAGE_14">Falha ao criar em uma partida porquê você está na Fila de Ranqueada.</Entry>
+  <Entry key="GUI_GENERAL_NOTIFICATION_MESSAGE_13">Falha ao entrar em uma partida porque você está na Fila de Ranqueada.</Entry>
+  <Entry key="GUI_GENERAL_NOTIFICATION_MESSAGE_14">Falha ao criar uma partida porque você está na Fila de Ranqueada.</Entry>
 	<Entry key="GUI_GENERAL_NOTIFICATION_MESSAGE_15">Falha ao entrar na partida devido a restrições de multiplataforma.</Entry>
 
 	<Entry key="GUI_GAME_TIMEOUT_TITLE">Você foi temporariamente bloqueado!</Entry>
-	<Entry key="GUI_GAME_TIMEOUT_0">Reposta inesperada recebida do servidor.</Entry>
+	<Entry key="GUI_GAME_TIMEOUT_0">Resposta inesperada recebida do servidor.</Entry>
 	<Entry key="GUI_GAME_TIMEOUT_1">Você deve esperar até que o bloqueio expire antes de entrar em outro lobby.</Entry>
 	<Entry key="GUI_GAME_TIMEOUT_2">Você deixou uma partida enquanto ainda estava vivo. Você deve esperar até que o bloqueio expire antes de entrar em outra partida.</Entry>
 
@@ -9037,7 +9037,7 @@ O primeiro a rolar 0 perde.</Entry>
     <Entry key="GUI_REPORT_PLAYER">Denunciar Jogador</Entry>
 	<Entry key="GUI_REPORT_REPORTS_PROCESSED">Denúncias Processadas (Últimos 30 dias): %num%</Entry>
 	<Entry key="GUI_REPORT_PLAYERS_PUNISHED">Jogadores Punidos (Últimos 30 dias): %num%</Entry>
-    <Entry key="GUI_REPORT_SUBMITTED">Sua denuncia contra %name% foi enviada.</Entry>
+    <Entry key="GUI_REPORT_SUBMITTED">Sua denúncia contra %name% foi enviada.</Entry>
     <Entry key="GUI_REPORT_ENTER_REASON">Insira o motivo para denunciar o jogador...</Entry>
     <Entry key="GUI_REPORT_PLAYER_REPORTED_ALREADY">Você já denunciou esse jogador nessa partida.</Entry>
     <Entry key="GUI_LEAVE_EARLY_ALLOWED">Deixar a partida?
@@ -9238,7 +9238,7 @@ Por favor, preencha o formulário completamente.</Entry>
     <Entry key="MOD_56">Promoção enviada ao usuário com sucesso.</Entry>
     <Entry key="MOD_57">Tomo do Destino definido com sucesso.</Entry>
     <Entry key="MOD_58">Pendência de exclusão de conta removida com sucesso.</Entry>
-    <Entry key="MOD_59">Lobby de pertida destruído com sucesso.</Entry>
+    <Entry key="MOD_59">Lobby de partida destruído com sucesso.</Entry>
     <Entry key="MOD_60">XP do Passe de Batalha definido com sucesso.</Entry>
     <Entry key="MOD_61">Relatório de utilização concluído. Os resultados foram copiados e podem ser colados em uma planilha.</Entry>
 	<Entry key="MOD_62">Modo de jogo agendado com sucesso para as datas especificadas.</Entry>
@@ -9256,10 +9256,10 @@ Por favor, preencha o formulário completamente.</Entry>
 	<Entry key="VOICE_CHAT_TYPE_3_DESC" style="chat_normal">Você pode falar e ouvir qualquer um em seu time.</Entry>
 	<Entry key="VOICE_CHAT_TYPE_4">Julgamento</Entry>
 	<Entry key="VOICE_CHAT_TYPE_4_DESC" style="chat_normal">Você só pode falar caso esteja em julgamento, você pode ouvir qualquer um em julgamento.</Entry>
-	<Entry key="VOICE_CHAT_TYPE_5">Murmuro do Julgamento</Entry>
+	<Entry key="VOICE_CHAT_TYPE_5">Murmúrio do Julgamento</Entry>
 	<Entry key="VOICE_CHAT_TYPE_5_DESC" style="chat_normal">Você pode falar e ouvir a todos. Jogadores que não estão em julgamento são mais quietos.</Entry>
 	<Entry key="VOICE_CHAT_TYPE_6">Vencedores</Entry>
-	<Entry key="VOICE_CHAT_TYPE_6_DESC" style="chat_normal">Você só pode falar caso sejaum vencedor, você pode ouvir qualquer um que seja vencedor.</Entry>
+	<Entry key="VOICE_CHAT_TYPE_6_DESC" style="chat_normal">Você só pode falar caso seja um vencedor, você pode ouvir qualquer um que seja vencedor.</Entry>
 	<Entry key="VOICE_CHAT_TYPE_7">Prisão</Entry>
 	<Entry key="VOICE_CHAT_TYPE_7_DESC" style="chat_normal">Você só pode falar caso esteja na Prisão, você não pode ouvir o Carcereiro.</Entry>
 	<!--
@@ -9318,7 +9318,7 @@ Por favor, preencha o formulário completamente.</Entry>
 	<Entry key="GUI_ROLE_LIST_SHOW_GAME_MODS">Exibir Modificadores</Entry>
     <Entry key="GUI_GRAVEYARD">Cemitério</Entry>
 	<Entry key="GUI_ABILITY_MENU">Menu de Habilidade</Entry>
-	<Entry key="GUI_UNREPORTED_DEAD">Mortes Não Relatados</Entry>
+	<Entry key="GUI_UNREPORTED_DEAD">Mortes Não Relatadas</Entry>
 	<Entry key="GUI_BAN_LIST">Funções Banidas</Entry>
 	<Entry key="GUI_GAME_MODS">Modificadores</Entry>
     <Entry key="GUI_BAN_LIST_EMPTY">Não há funções banidas.</Entry>
@@ -9427,8 +9427,8 @@ They will have revenge from beyond the grave!</Entry>
     <Entry key="GUI_GAME_NAME_HAS_DIED">%name% morreu!</Entry>
     <Entry key="GUI_XDIED_TODAY">%name% morreu hoje.</Entry>
     <Entry key="GUI_XDIED_LAST_NIGHT">%name% morreu na noite passada.</Entry>
-	  <Entry key="GUI_XROLE_TODAY">A função dele era %role%.</Entry>
-	  <Entry key="GUI_XROLE_LAST_NIGHT">A função dele era %role%.</Entry>
+	  <Entry key="GUI_XROLE_TODAY">Sua função era %role%.</Entry>
+	  <Entry key="GUI_XROLE_LAST_NIGHT">Sua função era %role%.</Entry>
     <Entry key="GUI_GAME_CONVERTED_TO_CULT">You have been converted to a Cult Member!</Entry>
 
     <Entry key="GUI_ROLE_DESC_CULT_MEMBER"> (cult member)</Entry>
@@ -9567,7 +9567,7 @@ They will have revenge from beyond the grave!</Entry>
 	<Entry key="GUI_ROLE_TARGETING_1_NOMICON_INSTEAD_SPECIAL">Em vez disso, você decidiu [[:87]] %target% quando o sol se pôr.</Entry>
 	<Entry key="GUI_ROLE_TARGETING_1_NOMICON_CANCEL_SPECIAL">Em vez disso, você decidiu não [[:87]] ninguém.</Entry>
     <!--ROLE 2 = AMNESIAC-->
-    <Entry key="GUI_ROLE_TARGETING_2">Você pensa que você é como %target%.</Entry>
+    <Entry key="GUI_ROLE_TARGETING_2">Você pensa que é como %target%.</Entry>
     <Entry key="GUI_ROLE_TARGETING_2_INSTEAD">Em vez disso, você pensa que é como %target%.</Entry>
     <Entry key="GUI_ROLE_TARGETING_2_CANCEL">Em vez disso, você se esquece novamente quem você era.</Entry>
 	<Entry key="GUI_ROLE_TARGETING_2_NOMICON">Você decidiu atacar %target% essa noite.</Entry><!--attack with necronomicon-->
@@ -9633,7 +9633,7 @@ They will have revenge from beyond the grave!</Entry>
     <Entry key="GUI_ROLE_TARGETING_9_TARGET2">Você decidiu [[:64]] %target2% essa noite.</Entry><!--Execute-->
     <Entry key="GUI_ROLE_TARGETING_9_INSTEAD_TARGET2">Em vez disso, você decide [[:64]] %target2% essa noite.</Entry><!--Execute-->
     <Entry key="GUI_ROLE_TARGETING_9_CANCEL_TARGET2">Em vez disso, você decide não [[:64]] essa noite.</Entry><!--Execute-->
-    <Entry key="GUI_ROLE_TARGETING_9_SPECIAL">Você decidiu levar %target% à [[:14]] essa noite.</Entry><!--Vou a, volto da, crase há. Obrigado Professora Edvânia-->
+    <Entry key="GUI_ROLE_TARGETING_9_SPECIAL">Você decidiu levar %target% à [[:14]] essa noite.</Entry><!--Jail-->
     <Entry key="GUI_ROLE_TARGETING_9_INSTEAD_SPECIAL">Em vez disso, você decide levar %target% à [[:14]] essa noite.</Entry><!--Jail-->
     <Entry key="GUI_ROLE_TARGETING_9_CANCEL_SPECIAL">Em vez disso, você decide não levar ninguém à [[:14]] essa noite.</Entry><!--Jail-->
 	<Entry key="GUI_ROLE_TARGETING_9_NOMICON">Você decidiu atacar %target% essa noite.</Entry>
@@ -9691,7 +9691,7 @@ They will have revenge from beyond the grave!</Entry>
     <Entry key="GUI_ROLE_TARGETING_15_INSTEAD_TARGET2">Em vez disso, você decide conduzir seu %monstertype% para %actiontype% %target2% essa noite.</Entry>
     <Entry key="GUI_ROLE_TARGETING_15_TARGET2_SELF">Você decidiu conduzir seu %monstertype% para %actiontype% você essa noite.</Entry>
     <Entry key="GUI_ROLE_TARGETING_15_INSTEAD_TARGET2_SELF">Em vez disso, você decide conduzir seu %monstertype% para %actiontype% você essa noite.</Entry>
-    <Entry key="GUI_ROLE_TARGETING_15_CANCEL_TARGET2">Em vez disso, você decide não conduzir seu %monstertype% para até ninguém essa noite.</Entry>
+    <Entry key="GUI_ROLE_TARGETING_15_CANCEL_TARGET2">Em vez disso, você decide não conduzir seu %monstertype% até ninguém essa noite.</Entry>
 	<Entry key="GUI_ROLE_TARGETING_15_NOMICON">Você decidiu atacar %target% essa noite.</Entry>
     <Entry key="GUI_ROLE_TARGETING_15_NOMICON_INSTEAD">Em vez disso, você decide atacar %target% essa noite.</Entry>
     <Entry key="GUI_ROLE_TARGETING_15_NOMICON_CANCEL">Em vez disso, você decide não atacar ninguém essa noite.</Entry>
@@ -9776,7 +9776,7 @@ They will have revenge from beyond the grave!</Entry>
 	<Entry key="GUI_ROLE_TARGETING_22_NOMICON_TARGET2">Você decidiu [[:119]] seu ataque absorvido em %target2% essa noite.</Entry>
 	<Entry key="GUI_ROLE_TARGETING_22_NOMICON_INSTEAD_TARGET2">Em vez disso, você decide [[:119]] seu ataque absorvido em %target2% essa noite.</Entry>
 	<Entry key="GUI_ROLE_TARGETING_22_NOMICON_CANCEL_TARGET2">Em vez disso, você decide não [[:119]] seu ataque absorvido essa noite.</Entry>
-	<Entry key="GUI_ROLE_TARGETING_22_NOMICON_SPECIAL">Você decidiu colcoar um [[:92]] em si mesmo essa noite.</Entry>
+	<Entry key="GUI_ROLE_TARGETING_22_NOMICON_SPECIAL">Você decidiu colocar um [[:92]] em si mesmo essa noite.</Entry>
 	<Entry key="GUI_ROLE_TARGETING_22_NOMICON_INSTEAD_SPECIAL">Em vez disso, você decide colocar um [[:92]] em si mesmo essa noite.</Entry>
 	<Entry key="GUI_ROLE_TARGETING_22_NOMICON_CANCEL_SPECIAL">Em vez disso, você decide não colocar um [[:92]] em si mesmo essa noite.</Entry>
     <!--ROLE 23 = VETERAN-->
@@ -9850,13 +9850,13 @@ They will have revenge from beyond the grave!</Entry>
     <Entry key="GUI_ROLE_TARGETING_30_CANCEL">Em vez disso, você decide não lançar uma [[:27]] essa noite.</Entry><!--Illusion-->
     <Entry key="GUI_ROLE_TARGETING_30_SPECIAL">Você decidiu invocar [[:141]]s de seus colegas de time essa noite.</Entry>
 	<Entry key="GUI_ROLE_TARGETING_30_INSTEAD_SPECIAL">Em vez disso, você decide invocar [[:141]]s de seus colegas de time essa noite.</Entry>
-	<Entry key="GUI_ROLE_TARGETING_30_CANCEL_SPECIAL">Em ver disso, você decide não invocar nenhum [[:141]] essa noite.</Entry>
+	<Entry key="GUI_ROLE_TARGETING_30_CANCEL_SPECIAL">Em vez disso, você decide não invocar nenhum [[:141]] essa noite.</Entry>
     <Entry key="GUI_ROLE_TARGETING_30_NOMICON">Você decidiu atacar %target% essa noite.</Entry>
     <Entry key="GUI_ROLE_TARGETING_30_NOMICON_INSTEAD">Em vez disso, você decide atacar %target% essa noite.</Entry>
     <Entry key="GUI_ROLE_TARGETING_30_NOMICON_CANCEL">Em vez disso, você decide não atacar ninguém essa noite.</Entry>
     <Entry key="GUI_ROLE_TARGETING_30_NOMICON_SPECIAL">Você decidiu invocar [[:141]]s de seus colegas de time essa noite.</Entry>
 	<Entry key="GUI_ROLE_TARGETING_30_NOMICON_INSTEAD_SPECIAL">Em vez disso, você decide invocar [[:141]]s de seus colegas de time essa noite.</Entry>
-	<Entry key="GUI_ROLE_TARGETING_30_NOMICON_CANCEL_SPECIAL">Em ver disso, você decide não invocar nenhum [[:141]] essa noite.</Entry>
+	<Entry key="GUI_ROLE_TARGETING_30_NOMICON_CANCEL_SPECIAL">Em vez disso, você decide não invocar nenhum [[:141]] essa noite.</Entry>
     <!--ROLE 31 = JINX-->
     <Entry key="GUI_ROLE_TARGETING_31">Você decidiu azarar um visitante de %target% essa noite.</Entry>
     <Entry key="GUI_ROLE_TARGETING_31_INSTEAD">Em vez disso, você decide azarar um visitante de %target% essa noite.</Entry>
@@ -9975,7 +9975,7 @@ They will have revenge from beyond the grave!</Entry>
     <Entry key="GUI_ROLE_TARGETING_40_TARGET2">Você decidiu [[:18]] %target2% essa noite.</Entry><!--douse-->
     <Entry key="GUI_ROLE_TARGETING_40_INSTEAD_TARGET2">Em vez disso, você decide [[:18]] %target2% essa noite.</Entry><!--douse-->
     <Entry key="GUI_ROLE_TARGETING_40_CANCEL_TARGET2">Em vez disso, você decide não [[:18]] ninguém essa noite.</Entry><!--douse-->
-    <Entry key="GUI_ROLE_TARGETING_40_SPECIAL">Você decidiu incendiar seu alvos encharcados ([[:18]]) essa noite.</Entry><!--douse-->
+    <Entry key="GUI_ROLE_TARGETING_40_SPECIAL">Você decidiu incendiar seus alvos encharcados ([[:18]]) essa noite.</Entry><!--douse-->
     <Entry key="GUI_ROLE_TARGETING_40_INSTEAD_SPECIAL">Em vez disso, você decide incendiar seus alvos encharcados ([[:18]]) essa noite.</Entry><!--douse-->
     <Entry key="GUI_ROLE_TARGETING_40_CANCEL_SPECIAL">Em vez disso, você decide não incendiar seus alvos encharcados ([[:18]]) essa noite.</Entry><!--douse-->
     <Entry key="GUI_ROLE_TARGETING_40_NOMICON">Você decidiu atacar %target% essa noite.</Entry>
@@ -9984,7 +9984,7 @@ They will have revenge from beyond the grave!</Entry>
 	<Entry key="GUI_ROLE_TARGETING_40_NOMICON_TARGET2">Você decidiu [[:18]] %target2% essa noite.</Entry><!--douse-->
     <Entry key="GUI_ROLE_TARGETING_40_NOMICON_INSTEAD_TARGET2">Em vez disso, você decide [[:18]] %target2% essa noite.</Entry><!--douse-->
     <Entry key="GUI_ROLE_TARGETING_40_NOMICON_CANCEL_TARGET2">Em vez disso, você decide não [[:18]] ninguém essa noite.</Entry><!--douse-->
-    <Entry key="GUI_ROLE_TARGETING_40_NOMICON_SPECIAL">Você decidiu incendiar seu alvos encharcados ([[:18]]) essa noite.</Entry><!--douse-->
+    <Entry key="GUI_ROLE_TARGETING_40_NOMICON_SPECIAL">Você decidiu incendiar seus alvos encharcados ([[:18]]) essa noite.</Entry><!--douse-->
     <Entry key="GUI_ROLE_TARGETING_40_NOMICON_INSTEAD_SPECIAL">Em vez disso, você decide incendiar seus alvos encharcados ([[:18]]) essa noite.</Entry><!--douse-->
     <Entry key="GUI_ROLE_TARGETING_40_NOMICON_CANCEL_SPECIAL">Em vez disso, você decide não incendiar seus alvos encharcados ([[:18]]) essa noite.</Entry><!--douse-->
     <!--ROLE 41 = BAKER/FAMINE-->
@@ -10046,10 +10046,10 @@ They will have revenge from beyond the grave!</Entry>
     <!--ROLE 46 = PIRATE-->
 	<Entry key="GUI_ROLE_TARGETING_46">Tu decidiste [[:126]] %target% nesta noite.</Entry>
 	<Entry key="GUI_ROLE_TARGETING_46_INSTEAD">Tu mudaste de idéia e foste [[:126]] %target% nesta noite.</Entry>
-	<Entry key="GUI_ROLE_TARGETING_46_CANCEL">Tu mudaste de idéia e resolves não [[:126]] alma viva nesta noite.</Entry>
+	<Entry key="GUI_ROLE_TARGETING_46_CANCEL">Tu mudaste de idéia e resolveste não [[:126]] alma viva nesta noite.</Entry>
     <Entry key="GUI_ROLE_TARGETING_46_TARGET2">Tu decidiste [[:130]] %target2% nesta noite.</Entry>
     <Entry key="GUI_ROLE_TARGETING_46_INSTEAD_TARGET2">Tu mudaste de idéia e foste [[:130]] %target2% nesta noite.</Entry>
-    <Entry key="GUI_ROLE_TARGETING_46_CANCEL_TARGET2">Tu mudaste de idéia e resolves não [[:130]] alma viva essa noite.</Entry>
+    <Entry key="GUI_ROLE_TARGETING_46_CANCEL_TARGET2">Tu mudaste de idéia e resolveste não [[:130]] alma viva nesta noite.</Entry>
     <!--ROLE 47 = PLAGUEBEARER/PESTILENCE-->
     <Entry key="GUI_ROLE_TARGETING_47">Você decidiu infectar %target% essa noite.</Entry>
     <Entry key="GUI_ROLE_TARGETING_47_INSTEAD">Em vez disso, você decide infectar %target% essa noite.</Entry>
@@ -10127,7 +10127,7 @@ They will have revenge from beyond the grave!</Entry>
 	<!--ROLE 52 = VAMPIRE-->
 	<Entry key="GUI_ROLE_TARGETING_52">Você decidiu [[:85]] %target% essa noite.</Entry>
 	<Entry key="GUI_ROLE_TARGETING_52_TARGET2">Você decidiu [[:136]] %target2% essa noite.</Entry>
-	<Entry key="GUI_ROLE_TARGETING_52_INSTEAD">Em vez disso, você decide [[:85]] %target% tonight.</Entry>
+	<Entry key="GUI_ROLE_TARGETING_52_INSTEAD">Em vez disso, você decide [[:85]] %target% essa noite.</Entry>
 	<Entry key="GUI_ROLE_TARGETING_52_INSTEAD_TARGET2">Em vez disso, você decide [[:136]] %target2% essa noite.</Entry>
 	<Entry key="GUI_ROLE_TARGETING_52_CANCEL">Em vez disso, você decide não [[:85]] ninguém essa noite.</Entry>
 	<Entry key="GUI_ROLE_TARGETING_52_CANCEL_TARGET2">Em vez disso, você decide não [[:136]] ninguém essa noite.</Entry>
@@ -10325,12 +10325,12 @@ They will have revenge from beyond the grave!</Entry>
 	<Entry key="GUI_FACTION_TARGETING_34_NOMICON_CANCEL">%name%, no lugar disso, decide não [[:73]] ou atacar ninguém essa noite.</Entry>
 	<Entry key="GUI_FACTION_TARGETING_34_NOMICON_CANCEL_TARGET2">%name%, no lugar disso, decide não colocar [[:36]] na casa de ninguém essa noite.</Entry><!--Smog-->
     <!--ROLE 35 = POTION MASTER-->
-    <Entry key="GUI_FACTION_TARGETING_35">%name% decidiu lançar uma [[:32]] em %target%.</Entry>
-    <Entry key="GUI_FACTION_TARGETING_35_ALT1">%name% decidiu revelar %target%.</Entry>
-    <Entry key="GUI_FACTION_TARGETING_35_ALT2">%name% decidiu atacar %target%.</Entry>
-    <Entry key="GUI_FACTION_TARGETING_35_INSTEAD">%name%, no lugar disso, decide lançar uma [[:32]] em %target%.</Entry>
-    <Entry key="GUI_FACTION_TARGETING_35_INSTEAD_ALT1">%name%, no lugar disso, decide revelar %target%.</Entry>
-    <Entry key="GUI_FACTION_TARGETING_35_INSTEAD_ALT2">%name%, no lugar disso, decide atacar %target%.</Entry>
+    <Entry key="GUI_FACTION_TARGETING_35">%name% decidiu lançar uma [[:32]] em %target% essa noite.</Entry>
+    <Entry key="GUI_FACTION_TARGETING_35_ALT1">%name% decidiu revelar %target% essa noite.</Entry>
+    <Entry key="GUI_FACTION_TARGETING_35_ALT2">%name% decidiu atacar %target% essa noite.</Entry>
+    <Entry key="GUI_FACTION_TARGETING_35_INSTEAD">%name%, no lugar disso, decide lançar uma [[:32]] em %target% essa noite.</Entry>
+    <Entry key="GUI_FACTION_TARGETING_35_INSTEAD_ALT1">%name%, no lugar disso, decide revelar %target% essa noite.</Entry>
+    <Entry key="GUI_FACTION_TARGETING_35_INSTEAD_ALT2">%name%, no lugar disso, decide atacar %target% essa noite.</Entry>
     <Entry key="GUI_FACTION_TARGETING_35_CANCEL">%name%, no lugar disso, decide não usar nenhuma poção essa noite.</Entry>
     <Entry key="GUI_FACTION_TARGETING_35_NOMICON">%name% decidiu lançar uma [[:32]] em %target% essa noite.</Entry>
     <Entry key="GUI_FACTION_TARGETING_35_NOMICON_ALT1">%name% decidiu revelar %target% essa noite.</Entry>
@@ -10356,7 +10356,7 @@ They will have revenge from beyond the grave!</Entry>
     <Entry key="GUI_FACTION_TARGETING_36_NOMICON_CANCEL_SPECIAL">%name%, no lugar disso, decide não realizar um [[:79]] essa noite.</Entry>
     <!--ROLE 37 = VOODOO MASTER-->
     <Entry key="GUI_FACTION_TARGETING_37">%name% decidiu usar um boneco de vodu em %target% essa noite.</Entry>
-    <Entry key="GUI_FACTION_TARGETING_37_INSTEAD">%name%, no lugar disso, decide to usar um boneco de vodu em %target% essa noite.</Entry>
+    <Entry key="GUI_FACTION_TARGETING_37_INSTEAD">%name%, no lugar disso, decide usar um boneco de vodu em %target% essa noite.</Entry>
     <Entry key="GUI_FACTION_TARGETING_37_CANCEL">%name%, no lugar disso, decide não usar um boneco de vodu essa noite.</Entry>
     <Entry key="GUI_FACTION_TARGETING_37_NOMICON">%name% decidiu usar um boneco de vodu e atacar %target% essa noite.</Entry>
     <Entry key="GUI_FACTION_TARGETING_37_NOMICON_INSTEAD">%name%, no lugar disso, decide usar um boneco de vodu e atacar %target% essa noite.</Entry>
@@ -10457,7 +10457,7 @@ They will have revenge from beyond the grave!</Entry>
 	<Entry key="GUI_FACTION_TARGETING_1_NOMICON_INSTEAD_SPECIAL">%name%, no lugar disso, decide [[:87]] %target% quando o sol se pôr.</Entry>
 	<Entry key="GUI_FACTION_TARGETING_1_NOMICON_CANCEL_SPECIAL">%name%, no lugar disso, decide não [[:87]] ninguém.</Entry>
     <!--ROLE 2 = AMNESIAC-->
-    <Entry key="GUI_FACTION_TARGETING_2">%name% pensa que você é como %target%.</Entry>
+    <Entry key="GUI_FACTION_TARGETING_2">%name% pensa que é como %target%.</Entry>
     <Entry key="GUI_FACTION_TARGETING_2_INSTEAD">%name%, no lugar disso, pensa que é como %target%.</Entry>
     <Entry key="GUI_FACTION_TARGETING_2_CANCEL">%name%, no lugar disso, se esquece novamente quem ele era.</Entry>
 	<Entry key="GUI_FACTION_TARGETING_2_NOMICON">%name% decidiu atacar %target% essa noite.</Entry><!--attack with necronomicon-->
@@ -10604,7 +10604,7 @@ They will have revenge from beyond the grave!</Entry>
     <Entry key="GUI_FACTION_TARGETING_16_INSTEAD">%name%, no lugar disso, decide [[:60]] %target% essa noite.</Entry><!--intuit-->
     <Entry key="GUI_FACTION_TARGETING_16_CANCEL">%name%, no lugar disso, decide não [[:60]] ninguém essa noite.</Entry><!--intuit-->
     <Entry key="GUI_FACTION_TARGETING_16_TARGET2">%name% decidiu [[:59]] com %target2% essa noite.</Entry><!--gaze-->
-    <Entry key="GUI_FACTION_TARGETING_16_INSTEAD_TARGET2">%name% no lugar disso, decide [[:59]] com %target2% essa noite.</Entry><!--gaze-->
+    <Entry key="GUI_FACTION_TARGETING_16_INSTEAD_TARGET2">%name%, no lugar disso, decide [[:59]] com %target2% essa noite.</Entry><!--gaze-->
     <Entry key="GUI_FACTION_TARGETING_16_CANCEL_TARGET2">%name%, no lugar disso, decide não [[:59]] com ninguém essa noite.</Entry><!--gaze-->
 	<Entry key="GUI_FACTION_TARGETING_16_NOMICON">%name% decidiu [[:60]] e atacar %target% essa noite.</Entry>
 	<!--intuit-->
@@ -10788,15 +10788,15 @@ They will have revenge from beyond the grave!</Entry>
 	<Entry key="GUI_FACTION_TARGETING_40_NOMICON_CANCEL">%name%, no lugar disso, decide não atacar ninguém essa noite.</Entry>
 	<Entry key="GUI_FACTION_TARGETING_40_NOMICON_TARGET2">%name% decidiu [[:18]] %target2% essa noite.</Entry>
 	<Entry key="GUI_FACTION_TARGETING_40_NOMICON_INSTEAD_TARGET2">%name%, no lugar disso, decide [[:18]] %target2% essa noite.</Entry>
-	<Entry key="GUI_FACTION_TARGETING_40_NOMICON_CANCEL_TARGET2">%name%, no lugar disso decide não [[:18]] ninguém essa noite.</Entry>
-	<Entry key="GUI_FACTION_TARGETING_40_NOMICON_SPECIAL">%name% decidiu incendiar seu alvos encharcados ([[:18]]) essa noite.</Entry>
-	<Entry key="GUI_FACTION_TARGETING_40_NOMICON_INSTEAD_SPECIAL">%name%, no lugar disso, decide incendiar seu alvos encharcados ([[:18]]) essa noite.</Entry>
+	<Entry key="GUI_FACTION_TARGETING_40_NOMICON_CANCEL_TARGET2">%name%, no lugar disso, decide não [[:18]] ninguém essa noite.</Entry>
+	<Entry key="GUI_FACTION_TARGETING_40_NOMICON_SPECIAL">%name% decidiu incendiar seus alvos encharcados ([[:18]]) essa noite.</Entry>
+	<Entry key="GUI_FACTION_TARGETING_40_NOMICON_INSTEAD_SPECIAL">%name%, no lugar disso, decide incendiar seus alvos encharcados ([[:18]]) essa noite.</Entry>
 	<Entry key="GUI_FACTION_TARGETING_40_NOMICON_CANCEL_SPECIAL">%name%, no lugar disso, decide não incendiar seus alvos encharcados ([[:18]]) essa noite.</Entry>
-	<Entry key="GUI_FACTION_TARGETING_40_TARGET2">%name% decidiu [[:18]] %target2% essa.</Entry>
+	<Entry key="GUI_FACTION_TARGETING_40_TARGET2">%name% decidiu [[:18]] %target2% essa noite.</Entry>
 	<Entry key="GUI_FACTION_TARGETING_40_INSTEAD_TARGET2">%name%, no lugar disso, decide [[:18]] %target2% essa noite.</Entry>
 	<Entry key="GUI_FACTION_TARGETING_40_CANCEL_TARGET2">%name%, no lugar disso, decide não [[:18]] ninguém essa noite.</Entry>
-	<Entry key="GUI_FACTION_TARGETING_40_SPECIAL">%name% decidiu incendiar seu alvos encharcados ([[:18]]) essa noite.</Entry>
-	<Entry key="GUI_FACTION_TARGETING_40_INSTEAD_SPECIAL">%name%, no lugar disso, decide incendiar seu alvos encharcados ([[:18]]) essa noite.</Entry>
+	<Entry key="GUI_FACTION_TARGETING_40_SPECIAL">%name% decidiu incendiar seus alvos encharcados ([[:18]]) essa noite.</Entry>
+	<Entry key="GUI_FACTION_TARGETING_40_INSTEAD_SPECIAL">%name%, no lugar disso, decide incendiar seus alvos encharcados ([[:18]]) essa noite.</Entry>
 	<Entry key="GUI_FACTION_TARGETING_40_CANCEL_SPECIAL">%name%, no lugar disso, decide não incendiar seus alvos encharcados ([[:18]]) essa noite.</Entry>
 
 	<!--WEREWOLF-->
@@ -10947,7 +10947,7 @@ They will have revenge from beyond the grave!</Entry>
 	<Entry key="GUI_GAME_KILLED_BY_REASON_28">Ele visitou um <![CDATA[<style="SerialKillerColor"><sprite="RoleIcons" name="Role48">]]>%name_role48%<![CDATA[</style>]]>.</Entry>
 	<Entry key="GUI_GAME_KILLED_BY_REASON_29">Ele foi linchado.</Entry>
 	<Entry key="GUI_GAME_KILLED_BY_REASON_30">Ele foi desintegrado pelo <![CDATA[<style="CovenColor"><sprite="RoleIcons" name="Role29">]]>%name_role29%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_31">A <![CDATA[<style="ApocalypseColor"><sprite="RoleIcons" name="Role253">]]>Morte<![CDATA[</style>]]> trouxe o Apocalipse, matando ele.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_31">A <![CDATA[<style="ApocalypseColor"><sprite="RoleIcons" name="Role253">]]>Morte<![CDATA[</style>]]> trouxe o Apocalipse, matando-o.</Entry>
 	<Entry key="GUI_GAME_KILLED_BY_REASON_32">Ele matou o próprio VIP.</Entry>
 	<Entry key="GUI_GAME_KILLED_BY_REASON_33">Ele foi Acusado.</Entry>
 	<Entry key="GUI_GAME_KILLED_BY_REASON_34">Ele morreu de fome.</Entry>
@@ -10989,7 +10989,7 @@ They will have revenge from beyond the grave!</Entry>
 	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_28">Ele também visitou um <![CDATA[<style="SerialKillerColor"><sprite="RoleIcons" name="Role48">]]>%name_role48%<![CDATA[</style>]]>.</Entry>
 	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_29">Ele também foi linchado.</Entry>
 	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_30">Ele também foi desintegrado pelo <![CDATA[<style="CovenColor"><sprite="RoleIcons" name="Role29">]]>%name_role29%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_31">A <![CDATA[<style="ApocalypseColor"><sprite="RoleIcons" name="Role253">]]>Morte<![CDATA[</style>]]> trouxe o Apocalipse, matando ele.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_31">A <![CDATA[<style="ApocalypseColor"><sprite="RoleIcons" name="Role253">]]>Morte<![CDATA[</style>]]> trouxe o Apocalipse, matando-o.</Entry>
 	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_32">Ele matou o próprio VIP.</Entry>
 	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_33">Ele foi Acusado.</Entry>
 	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_34">Ele também morreu de fome.</Entry>
@@ -11077,7 +11077,7 @@ They will have revenge from beyond the grave!</Entry>
     <Entry key="GUI_GAME_KILLED_BY_MENTION_28">Ele visitou um [[#48]].</Entry>
     <Entry key="GUI_GAME_KILLED_BY_MENTION_29">Ele foi linchado.</Entry>
     <Entry key="GUI_GAME_KILLED_BY_MENTION_30">Ele foi desintegrado pelo [[#29]].</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_31">A [[#253]] trouxe o Apocalipse, matando ele.</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_31">A [[#253]] trouxe o Apocalipse, matando-o.</Entry>
     <Entry key="GUI_GAME_KILLED_BY_MENTION_32">Ele matou o próprio VIP.</Entry>
     <Entry key="GUI_GAME_KILLED_BY_MENTION_33">Ele foi Acusado.</Entry>
     <Entry key="GUI_GAME_KILLED_BY_MENTION_34">Ele morreu de fome!</Entry>
@@ -11120,7 +11120,7 @@ They will have revenge from beyond the grave!</Entry>
     <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_28">Ele também visitou um [[#48]].</Entry>
     <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_29">Ele também foi linchado.</Entry>
     <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_30">Ele também foi desintegrado pelo [[#29]].</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_31">A [[#253]] também trouxe o Apocalipse, matando ele.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_31">A [[#253]] também trouxe o Apocalipse, matando-o.</Entry>
 	<Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_32">Ele também foi executado pelo carrasco por crimes contra a cidade.</Entry>
 	<Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_33">Ele também foi Acusado.</Entry>
 	<Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_34">Ele também morreu de fome!</Entry>
@@ -11135,10 +11135,10 @@ They will have revenge from beyond the grave!</Entry>
     <Entry key="GUI_GAME_KNIGHTED_INFO">O [[#12]] decidiu [[:29]] %name%!</Entry><!--knight-->
     
     <!--Leading space b/c it can go after a sentence-->
-    <Entry key="GUI_GAME_WHO_DIED_VICTIM_ROLE_UNKNOWN"> A função dele é desconhecida.</Entry>
+    <Entry key="GUI_GAME_WHO_DIED_VICTIM_ROLE_UNKNOWN"> Sua função é desconhecida.</Entry>
     <Entry key="GUI_GAME_WHO_DIED_VICTIM_ROLE_STONED"> Ele foi %role%.</Entry>
-  	<Entry key="GUI_GAME_WHO_DIED_VICTIM_ROLE_HIDDEN"> A função dele é %role%.</Entry>
-    <Entry key="GUI_GAME_WHO_DIED_VICTIM_ROLE_KNOWN"> A função dele era %role%.</Entry>
+  	<Entry key="GUI_GAME_WHO_DIED_VICTIM_ROLE_HIDDEN"> Sua função é %role%.</Entry>
+    <Entry key="GUI_GAME_WHO_DIED_VICTIM_ROLE_KNOWN"> Sua função era %role%.</Entry>
     <Entry key="GUI_GAME_WHO_DIED_VICTIM_ZONE_KNOWN"> em %zone%</Entry>
 
     <!--Both victim and killer roles are known-->
@@ -11229,7 +11229,7 @@ Portadores anteriores perdem esses poderes aprimorados.]]></Entry>
   	<Entry key="GUI_PHASE_PROSECUTION">Fase de Acusação</Entry>
     <Entry key="GUI_PHASE_DEFENSE">Fase de Defesa</Entry>
     <Entry key="GUI_PHASE_VOTING">Fase de Votação</Entry>
-    <Entry key="GUI_PHASE_VERDICT">Fase do Verdicto</Entry>
+    <Entry key="GUI_PHASE_VERDICT">Fase do Veredito</Entry>
     
     <Entry key="GUI_VOTE_WILL_BEGIN">A votação e julgamento públicos de hoje irão começar.</Entry>
     <Entry key="GUI_TOWN_PUT_THEM_ON_TRIAL" style="trial">A Cidade decidiu levar %name% a julgamento.</Entry>
@@ -11239,7 +11239,7 @@ Portadores anteriores perdem esses poderes aprimorados.]]></Entry>
     <Entry key="GUI_DO_YOU_HAVE_LAST_WORDS">%name%, você tem alguma última palavra?</Entry>
     <Entry key="GUI_GAME_VOTING_TITLE">Qual será seu voto para %name%?</Entry>
     <Entry key="GUI_GAME_VOTING_ME_TITLE">A cidade está votando sobre o destino de %name%.</Entry>
-    <Entry key="GUI_TOWN_DECIDED_TO_LYNCH_THEM" style="trial">A Cidade decidiu condenar %name% a morte por meio de uma votação de &lt;color=#FF0000&gt;%x%&lt;/color&gt; a &lt;color=#66FF66&gt;%y%&lt;/color&gt;.</Entry>
+    <Entry key="GUI_TOWN_DECIDED_TO_LYNCH_THEM" style="trial">A Cidade decidiu condenar %name% à morte por meio de uma votação de &lt;color=#FF0000&gt;%x%&lt;/color&gt; a &lt;color=#66FF66&gt;%y%&lt;/color&gt;.</Entry>
     <Entry key="GUI_TOWN_DECIDED_TO_PARDON_THEM" style="trial">A Cidade decidiu perdoar %name% por meio de uma votação de &lt;color=#66FF66&gt;%y%&lt;/color&gt; a &lt;color=#FF0000&gt;%x%&lt;/color&gt;.</Entry>
     <Entry key="GUI_LYNCH_USER_MAY_GOD_HAVE_MERCY">Que Deus tenha piedade de sua alma, %name%.</Entry>
     <Entry key="GUI_ELECTION_WILL_BEGIN">Uma eleição se iniciou!</Entry>
