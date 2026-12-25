@@ -167,7 +167,7 @@
 	<!--Pillarman / Homem do Pilar-->
 	<Entry key="ITEM_5_17_BLURB">Carregue o peso do seu time nas costas.</Entry>
 	<!--Card Dealer / Crupiê-->
-	<Entry key="ITEM_5_18_BLURB">Às vezes solta a carta, mas no fim do dia? A banca sempre fecha no verde.</Entry>
+	<Entry key="ITEM_5_18_BLURB">Às vezes solta a carta, mas no fim do dia a banca sempre fecha no verde.</Entry>
 	<!--Janitor / Faxineiro-->
 	<Entry key="ITEM_5_19_BLURB">O Faxineiro é um especialista em limpeza que trabalha para o crime organizado.</Entry>
 	<!--Clef / Clave-->
@@ -233,7 +233,7 @@
 
 5.200 PC + 400 BÔNUS</Entry>
     <Entry key="ITEM_1_1_4">10.000 Pontos da Cidade</Entry>
-    <Entry key="ITEM_1_1_4_BLURB">Um baú que brilha mais do que qualquer jóia!
+    <Entry key="ITEM_1_1_4_BLURB">Um baú que brilha mais do que qualquer joia!
 
 9.100 PC + 900 BÔNUS</Entry>
     <Entry key="ITEM_1_1_5">14.400 Pontos da Cidade</Entry>
@@ -1188,6 +1188,14 @@ Jogo de Cartas</Entry>
     <Entry key="SKIN_84">Mafioso</Entry>
     <Entry key="SKIN_85">Isabella</Entry>
     <Entry key="SKIN_86">Faxineiro</Entry>
+	<Entry key="SKIN_87">Garoto da Fazenda</Entry>
+    <Entry key="SKIN_88">Camélia</Entry>
+    <Entry key="SKIN_89">Leônidas</Entry>
+    <Entry key="SKIN_90">Ethal</Entry>
+    <Entry key="SKIN_91">Oliver</Entry>
+    <Entry key="SKIN_92">Puca</Entry>
+    <Entry key="SKIN_93">Palhoso</Entry>
+    <Entry key="SKIN_94">Haley</Entry>
 
     <!--PET SKIN NAMES-->
     <Entry key="PET_SKIN_-1">Sem Pet</Entry>
@@ -1812,19 +1820,21 @@ insira o nome da conta dele abaixo.</Entry>
     <Entry key="GUI_REGISTER_REFERRER_PLACEHOLDER">Indicador (Opcional)</Entry>
     <Entry key="GUI_REGISTER_AGREEMENT"><![CDATA[Ao criar uma conta, você concorda com nossos <link="terms_of_use"><style="RegisterAgreementColor"><u>Termos de Uso</u></style></link>, <link="eula"><style="RegisterAgreementColor"><u>EULA</u></style></link> e <link="privacy_policy"><style="RegisterAgreementColor"><u>Política de Privacidade</u></style></link>.]]></Entry>
     <Entry key="GUI_REGISTER_SUBMIT">Enviar</Entry>
-    <Entry key="GUI_REGISTER_ERROR_ON_STEAM">Erro: Não foi possível recuperar um bilhete de autenticação válido. Certifique-se de estar conectado à sua conta da loja, a internet esteja disponível e a loja mostra que você possui Town of Salem 2.</Entry>
-    <Entry key="GUI_REGISTER_ERROR_NOT_ON_STEAM">Erro: Não foi possível acessar a Plataforma. Certifique-se de que a Platforma está sendo executada.</Entry>
-    <Entry key="GUI_REGISTER_ERROR_STEAM_INVALID">Erro: Não foi possível recuperar um bilhete de autenticação válido. Sua conta mosta que você possui Town of Salem 2?</Entry>
+    <Entry key="GUI_REGISTER_ERROR_ON_STEAM">Erro: Não foi possível recuperar um bilhete de autenticação válido. Certifique-se de estar conectado à sua conta da loja, que a internet esteja disponível e que a loja mostre que você possui Town of Salem 2.</Entry>
+    <Entry key="GUI_REGISTER_ERROR_NOT_ON_STEAM">Erro: Não foi possível acessar a plataforma. Certifique-se de que a plataforma está sendo executada.</Entry>
+    <Entry key="GUI_REGISTER_ERROR_STEAM_INVALID">Erro: Não foi possível recuperar um bilhete de autenticação válido. Sua conta mostra que você possui Town of Salem 2?</Entry>
     <Entry key="GUI_REGISTER_ERROR_STEAM_EXCEPTION">Erro: Não foi possível recuperar um bilhete de autenticação válido devido a uma exceção.</Entry>
     <Entry key="GUI_REGISTER_ERROR_STEAM_TROUBLESHOOTING"><![CDATA[<size=70%>]]>
 Etapas Comuns para a Resolução:
 1. Feche Town of Salem 2
 2. Inicie a Sessão Novamente.
 3. Certifique-se de que sua conta na Plataforma mostra que você possui (não de forma emprestada) Town of Salem 2.
-4. Certifique-se de que a Platforma não está no modo offline.<![CDATA[</size>]]></Entry>
+4. Certifique-se de que a plataforma não está no modo offline.<![CDATA[</size>]]></Entry>
 
     <Entry key="GUI_REGISTER_ERROR_GPGS">Erro: Não foi possível recuperar um código de autenticação válido da Google Play Game Services.</Entry>
     <Entry key="GUI_REGISTER_ERROR_IOS">Erro: Não foi possível recuperar um código de autenticação válido da Apple Game Services.</Entry>
+
+	<Entry key="GUI_REGISTER_ERROR_LOOTLOCKER">Erro: Não foi possível iniciar a sessão. Código {0}</Entry>
 
     <Entry key="GUI_NEW_USER">Usuário Novo?</Entry>
     <Entry key="GUI_LOGIN_WITH_STEAM">Logar com Steam</Entry>
@@ -1904,7 +1914,7 @@ Aguarde</Entry>
 Tente novamente mais tarde.</Entry>
     <Entry key="GUI_LOGIN_STATUS_1">Verificando conta...</Entry>
     <Entry key="GUI_LOGIN_STATUS_4">Uma versão mais recente é necessária. Por favor, atualize. Caso a nova versão ainda não esteja disponível na loja, ela está à espera de aprovação para ser lançada.</Entry>
-    <Entry key="GUI_LOGIN_STATUS_5">Erro: Não foi possível iniciar a sessão devido a plataforma inválida. Motivos podem incluir:
+    <Entry key="GUI_LOGIN_STATUS_5">Erro: Não foi possível iniciar a sessão devido à plataforma inválida. Motivos podem incluir:
   <![CDATA[<size=70%>]]>
   1. Steam não está rodando.
   2. Steam está no modo offline.
@@ -1969,16 +1979,18 @@ Você gostaria de cancelar essa exclusão?</Entry>
 Esse nome de usuário já está em uso!
 
 Por favor, selecione outro.</Entry>
-    <Entry key="GUI_YOU_HAVE_BEEN_LOGGED_OUT">Sua sessão foi encerrada devido a inatividade.</Entry>
+    <Entry key="GUI_YOU_HAVE_BEEN_LOGGED_OUT">Sua sessão foi encerrada devido à inatividade.</Entry>
     <Entry key="GUI_SUCCESSFULLY_LOGGED_OUT">Sua sessão foi encerrada com sucesso.</Entry>
     <Entry key="GUI_RECONNECT_LOST_CONNECTION">Conexão com o servidor perdida. Tentando reconectar (Tentativa %num%).</Entry>
     <Entry key="GUI_RECONNECT_MESSAGE_0">Sucesso! A conexão com o servidor foi restabelecida.</Entry>
-    <Entry key="GUI_RECONNECT_MESSAGE_1">Erro Json! Não foi possível reestabelecer a conexão.</Entry>
+    <Entry key="GUI_RECONNECT_MESSAGE_1">Erro Json! Não foi possível restabelecer a conexão.</Entry>
     <Entry key="GUI_RECONNECT_MESSAGE_2">Erro de UUID Vazio! Não foi possível reestabelecer a conexão.</Entry>
     <Entry key="GUI_RECONNECT_MESSAGE_3">Você já está logado! Não foi possível reestabelecer a conexão com esse cliente.</Entry>
-    <Entry key="GUI_RECONNECT_MESSAGE_4">UUID Expirou ou é Inválido! Não foi possível reestabelecer a conexão.</Entry>
+    <Entry key="GUI_RECONNECT_MESSAGE_4">UUID Expirou ou é Inválido! Não foi possível restabelecer a conexão.</Entry>
     <Entry key="GUI_MAX_CONNECTIONS_ATTEMPTED">A conexão com o servidor foi perdida e as tentativas de reconexão falharam.</Entry>
     <Entry key="GUI_EPIC_MAC_PURCHASE">Desculpe! A Epic não possui suporte a compras em dispositivos Apple. Por favor, vincule sua conta à Steam ou a um dispositivo móvel para comprar seu item.</Entry>
+	<Entry key="GUI_LOGIN_DEVICE_BANNED_TITLE">Dispositivo Banido</Entry>
+	<Entry key="GUI_LOGIN_DEVICE_BANNED_DESC">Este dispositivo foi banido permanentemente.</Entry>
 
     <Entry key="GUI_HOME">Página Inicial</Entry>
     <Entry key="GUI_HOME_SOCIAL_MEDIA">Mídias Sociais</Entry>
@@ -2040,10 +2052,10 @@ Contas Gratuitas não podem acessar Ranqueadas. Para desbloquear Ranqueadas, por
 	<Entry key="GUI_HOME_PLAY_RANKED_OFF_SEASON">Ranqueada (Intertemporada)</Entry>
     <Entry key="GUI_HOME_CUSTOMIZATION">Personalização</Entry>
     <Entry key="GUI_HOME_CAULDRON">Caldeirão</Entry>
-    <Entry key="GUI_HOME_PROCESS_CAULDRON_POTION">Um Momento! Estamos preparando sua poção...</Entry>
-    <Entry key="GUI_HOME_PROCESS_CAULDRON_REWARD">Um Momento! Estamos preparando uma recompensa fantástica...</Entry>
+    <Entry key="GUI_HOME_PROCESS_CAULDRON_POTION">Um momento! Estamos preparando sua poção...</Entry>
+    <Entry key="GUI_HOME_PROCESS_CAULDRON_REWARD">Um momento! Estamos preparando uma recompensa fantástica...</Entry>
     <Entry key="GUI_HOME_SHOP">Loja</Entry>
-    <Entry key="GUI_HOME_PROCESS_SHOP_PURCHASE">Um Momento! Estamos processando sua compra...</Entry>
+    <Entry key="GUI_HOME_PROCESS_SHOP_PURCHASE">Um momento! Estamos processando sua compra...</Entry>
     <Entry key="GUI_HOME_SETTINGS">Configurações</Entry>
     <Entry key="GUI_HOME_LOGOUT">Encerrar Sessão</Entry>
 	<Entry key="GUI_HOME_EXIT">Sair</Entry>
@@ -2067,6 +2079,10 @@ Contas Gratuitas não podem acessar Ranqueadas. Para desbloquear Ranqueadas, por
 	<Entry key="GUI_HOME_RANKED_PROTECTION_READY">Proteção de Classificação Pronta!</Entry>
 	<Entry key="GUI_HOME_RANKED_PROTECTION_READY_IN">Proteção de Classificação Pronta em %amount%</Entry>
 	<Entry key="GUI_HOME_RANKED_PROTECTION_LOCKED">Finish your placement games to unlock Rank Protection!</Entry>
+
+	<Entry key="GUI_HOME_NEWS_LOADING">Buscando as últimas notícias...</Entry>
+	<Entry key="GUI_HOME_NEWS_DEFAULT_ACTION">Clique em mim!</Entry>
+	
   <Entry key="GUI_I_AGREE">EU CONCORDO</Entry>
 
   <Entry key="GUI_VIEW_INTERIOR">Ver Itens de Interior</Entry>
@@ -2102,7 +2118,7 @@ Contas Gratuitas não podem acessar Ranqueadas. Para desbloquear Ranqueadas, por
 	<Entry key="GUI_LOADINGTIP_6"><![CDATA[<b><style="UIGold">Dica:</style></b> Você pode tornar uma partida privada em pública ao clicar no interruptor no canto superior direito da placa do lobby.]]></Entry>
 	<Entry key="GUI_LOADINGTIP_7"><![CDATA[<b><style="UIGold">Dica:</style></b> Você pode ver o cartão de função de uma função ao clicar nela durante a partida.]]></Entry>
 	<Entry key="GUI_LOADINGTIP_8"><![CDATA[<b><style="UIGold">Dica:</style></b> Você pode "mencionar" um jogador no chat ao digitar "@" e o nome ou número do jogador.]]></Entry>
-	<Entry key="GUI_LOADINGTIP_9"><![CDATA[<b><style="UIGold">Dica:</style></b> Você pode "mencionar" uma função no chat chat ao digitar "#" e o nome da função. Suporte às abreviações incluso.]]></Entry>
+	<Entry key="GUI_LOADINGTIP_9"><![CDATA[<b><style="UIGold">Dica:</style></b> Você pode "mencionar" uma função no chat ao digitar "#" e o nome da função. Suporte às abreviações incluso.]]></Entry>
 	<Entry key="GUI_LOADINGTIP_10"><![CDATA[<b><style="UIGold">Dica:</style></b> Você pode clicar com o botão direito em funções e jogadores em diferentes interfaces para conseguir opções adicionais relacionadas a eles.]]></Entry>
 	<Entry key="GUI_LOADINGTIP_11"><![CDATA[<b><style="UIGold">Dica:</style></b> Você pode alterar o tamanho do texto do jogo nas configurações.]]></Entry>
 	<Entry key="GUI_LOADINGTIP_12"><![CDATA[<b><style="UIGold">Dica:</style></b> Você pode "mencionar" um termo no chat ao digitar ":" e o termo, por exemplo :bloqueio.]]></Entry>
@@ -2162,7 +2178,7 @@ Conquistas</Entry>
     <Entry key="GUI_CUSTOM_MODE_BANNER">Modo Personalizado</Entry>
 	<Entry key="GUI_PARTY_BANNER">Grupo de %name%</Entry>
 	<Entry key="GUI_PARTY_CONFIRM_TITLE">Entrar como Grupo</Entry>
-	<Entry key="GUI_PARTY_CONFIRM_CONFIRM"><![CDATA[<b>Tem certeza que deseja entrar em<br><nobr>%mode%</nobr> como grupo?</b>]]></Entry>
+	<Entry key="GUI_PARTY_CONFIRM_CONFIRM"><![CDATA[<b>Tem certeza que deseja entrar em <br><nobr>%mode%</nobr> como grupo?</b>]]></Entry>
   	<Entry key="GUI_RANKED_PRACTICE_BANNER">Modo Prática de Ranqueada</Entry>
     <Entry key="GUI_RANKED_BANNER">Modo Ranqueado</Entry>
   <Entry key="GUI_TOWN_TRAITOR_MODE_BANNER">Modo Traidor de Salém</Entry>
@@ -2225,22 +2241,22 @@ Conquistas</Entry>
 	<Entry key="GUI_GAME_TYPE_DESC_1">Clássico é o melhor modo de jogo para novos jogadores.</Entry>
 	<Entry key="GUI_GAME_TYPE_DESC_2">O Modo Personalizado permite aos jogadores criarem suas próprias listas de funções.</Entry>
 	<Entry key="GUI_GAME_TYPE_DESC_3">O Tutorial não foi implementado ainda, então reporte um bug se estiver vendo esse texto.</Entry>
-	<Entry key="GUI_GAME_TYPE_DESC_4">Quatro Cavaleiros permite as quatro funções de Neutro Apocalipse trabalharem juntas contra a Cidade.</Entry>
+	<Entry key="GUI_GAME_TYPE_DESC_4">Quatro Cavaleiros permite que as quatro funções de Neutro Apocalipse trabalhem juntas contra a Cidade.</Entry>
 	<Entry key="GUI_GAME_TYPE_DESC_5">Todos Aleatórios é um verdadeiro caos, onde qualquer coisa pode acontecer.</Entry>
-	<Entry key="GUI_GAME_TYPE_DESC_6">O Palácio do Dracula permite os Vampiros correrem soltos. Vampiros convertem funções de Salém em um deles.</Entry>
+	<Entry key="GUI_GAME_TYPE_DESC_6">O Palácio do Drácula permite que os Vampiros corram soltos. Vampiros convertem funções de Salém em um deles.</Entry>
 	<Entry key="GUI_GAME_TYPE_DESC_7">Almas Errantes é o lar das Almas Amaldiçoadas, que possuem a habilidade de trocar de funções com outra pessoa.</Entry>
 	<Entry key="GUI_GAME_TYPE_DESC_8">Crie um Grupo e convide seus amigos para jogar com você.</Entry>
-	<Entry key="GUI_GAME_TYPE_DESC_9">Prática de Ranqueada permite jogadores testarem suas habilidades com uma Lista de Funções balanceada para jogadores experientes.
+	<Entry key="GUI_GAME_TYPE_DESC_9">Prática de Ranqueada permite que os jogadores testem suas habilidades com uma Lista de Funções balanceada para jogadores experientes.
 Necessário ter 10 partidas jogadas.</Entry>
     <Entry key="GUI_GAME_TYPE_DESC_9_2">Prática de Ranqueada permite jogadores testarem suas habilidades com uma Lista de Funções balanceada para jogadores experientes.
 Partidas Necessárias Concluídas: <![CDATA[<color=yellow>]]>%x%/%y%<![CDATA[</color>]]></Entry>
-    <Entry key="GUI_GAME_TYPE_DESC_10">O Modo Ranqueado permite jogadores jogarem contra jogador de nível de habilidade similar e receber recompensas exclusivas.</Entry>
+    <Entry key="GUI_GAME_TYPE_DESC_10">A Ranqueada permite que os jogadores enfrentem outros de nível de habilidade semelhante e concede recompensas exclusivas.</Entry>
 	<Entry key="GUI_GAME_TYPE_DESC_10_OFFSEASON">Atualmente em Intertemporada. O Modo Ranqueado permite jogadores jogarem contra jogador de nível de habilidade similar e receber recompensas exclusivas.</Entry>
 	<Entry key="GUI_GAME_TYPE_DESC_10_2">O Modo Ranqueado permite jogadores jogarem contra jogador de nível de habilidade similar e receber recompensas exclusivas.
 Partidas Necessárias Concluídas: <![CDATA[<color=yellow>]]>%x%/%y%<![CDATA[</color>]]></Entry>
-	<Entry key="GUI_GAME_TYPE_DESC_10_3">O Modo Ranqueado permite jogadores jogarem contra jogador de nível de habilidade similar e receber recompensas exclusivas.
+	<Entry key="GUI_GAME_TYPE_DESC_10_3">A Ranqueada permite que os jogadores enfrentem outros de nível de habilidade semelhante e concede recompensas exclusivas.
 <![CDATA[<color=yellow>]]>Contas Gratuitas não podem jogar o Modo Ranqueado.<![CDATA[</color>]]></Entry>
-  <Entry key="GUI_GAME_TYPE_DESC_11">Traidor de Salém coloca Salém contra o Coven em um membro conspirador de Salém.</Entry>
+  <Entry key="GUI_GAME_TYPE_DESC_11">Traidor de Salém coloca Salém contra o Coven e um membro conspirador de Salém.</Entry>
   <Entry key="GUI_GAME_TYPE_DESC_12">O Modo VIP exige que Salém proteja o VIP a qualquer custo.</Entry>
   <Entry key="GUI_GAME_TYPE_DESC_13">Cidade Perfeita exige que Salém não linche nenhum outro membro de Salém.</Entry>
   <Entry key="GUI_GAME_TYPE_DESC_14">Votação Anônima oculta os votos de todos os jogadores.</Entry>
@@ -2878,6 +2894,7 @@ Use a Lista de Funções para adicionar quantas funções deseja na partida, e e
     <Entry key="GUI_CANT_OVERLAP_DUAL_BUCKETS">Você não pode ter dois lados redundantes em um Conjunto Duplo.</Entry>
     <Entry key="GUI_BOTH_SLOTS_MUST_BE_ROLE_OR_BUCKET">Você só pode adicionar uma Função ou Conjunto de Funções para um Conjunto Duplo.</Entry>
 	<Entry key="GUI_CANT_UNBAN_UNBANNED_ROLE">Você não pode desbanir uma Função que não tenha banido.</Entry>
+	<Entry key="GUI_CANT_ADD_INVALID_FACTION">Você não pode adicionar um time inválido.</Entry>
 
   	<Entry key="GUI_BUCKET_BROKEN_BY_BANS">Uma função aleatória deve possuir alvos válidos restantes.</Entry>
     <Entry key="GUI_ROLE_BREAKS_BUCKET">Uma função aleatória não iria mais ter alvos válidos.</Entry>	
@@ -3169,6 +3186,9 @@ Max vs NPC (%npcMax%)</Entry>
 
 	<Entry key="GUI_GUESS_SELECT_PLAYER">Selecionar Jogador</Entry>
 	<Entry key="GUI_GUESS_SELET_ROLE">Selecionar Função</Entry>
+	<Entry key="GUI_GUESS_SELECT_FACTION">Selecionar Time</Entry>
+	<Entry key="GUI_DEFAULT_BRACKETS">(Padrão)</Entry>
+	
 	<Entry key="GUI_COVEN_RETRAIN_DESCRIPTION">Com seu vasto conhecimento do Necronomicon você consegue usar seu potencial máximo para ensinar novas habilidades aos outros.
 		Escolha um membro do Coven e uma Função para começar.</Entry>
 	<Entry key ="GUI_BLOOD_RITUAL_DESCRIPTION">Um Ritual de Sangue exige que o Ritualista adivinhe a função de seu alvo para evocar magia antiga.
@@ -3862,6 +3882,8 @@ Funções de <Style="TownColor">Salém</style> <style="InvestigativeAlignmentCol
 	<Entry key="GUI_ROLECARDHEADER_ABILITIES"><![CDATA[<b><style="UIGold">]]>Habilidades:<![CDATA[</style></b>]]></Entry>
     <Entry key="GUI_ROLECARDHEADER_ATTRIBUTES"><![CDATA[<b><style="UIGold">]]>Atributos:<![CDATA[</style></b>]]></Entry>
     <Entry key="GUI_ROLECARDHEADER_VICTORYCONDITIONS"><![CDATA[<b><style="UIGold">]]>Condição de Vitória:<![CDATA[</style></b>]]></Entry>
+	<Entry key="GUI_ROLECARDHEADER_WINS"><![CDATA[<b><style="UIGold">Total de Vitórias:</style></b> %num%]]></Entry>
+    <Entry key="GUI_ROLECARDHEADER_ACHIEVEMENTS"><![CDATA[<b><style="UIGold">]]>Conquistas:<![CDATA[</style></b>]]></Entry>
 
     <!-- GUI/Cinematic strings -->
     <Entry key="GUI_ROLE_CONFIRM_CHOICE_ADMIRER">Are you sure you want to propose to %name%?</Entry>
@@ -3921,7 +3943,7 @@ Pode ser que não seja a primeira função de Salém listada no cemitério.</Ent
     <!--Bodyguard-->
     <Entry key="GUI_ROLE_ABILITY_SUMMARY_3">Guarde um jogador de um Ataque direto durante a noite.
 
-Fiquei em casa e proteja a si mesmo.</Entry>
+Fique em casa e proteja a si mesmo.</Entry>
     <Entry key="GUI_ROLE_ABILITY1_VERB_3">Guardar</Entry>
     <Entry key="GUI_ROLE_ABILITY1_DESC_3">Caso seu alvo seja diretamente atacado ou vítima de uma Visita Prejudicial, você e o visitante lutarão, impedindo ele de atacar seu alvo.
 
@@ -3933,7 +3955,7 @@ Você irá desferir um Ataque Poderoso em seu adversário e em si mesmo.</Entry>
     <!--Cleric-->
     <Entry key="GUI_ROLE_ABILITY_SUMMARY_4">Lance uma Barreira protetora em um jogador durante a noite.
 
-Fiquei em casa e lance uma Barreira protetora em si mesmo.</Entry>
+Fique em casa e lance uma Barreira protetora em si mesmo.</Entry>
     <Entry key="GUI_ROLE_ABILITY1_VERB_4">Barreira</Entry>
     <Entry key="GUI_ROLE_ABILITY1_DESC_4">Sua Barreira protetora concede ao jogador Defesa Poderosa e cura Veneno durante a noite.</Entry>
     <Entry key="GUI_ROLE_SPECIAL_ABILITY_VERB_4">Autobarreira</Entry>
@@ -3945,7 +3967,7 @@ Fiquei em casa e lance uma Barreira protetora em si mesmo.</Entry>
 
 Examine jogadores durante a noite para ver se ele matou algum dos jogadores que você autopsiou.</Entry>
     <Entry key="GUI_ROLE_ABILITY1_VERB_5">Examinar</Entry>
-    <Entry key="GUI_ROLE_ABILITY1_DESC_5">Examine um pessoa durante a noite para ver se ele é o assassino de um dos jogadores que você autopsiou.</Entry>
+    <Entry key="GUI_ROLE_ABILITY1_DESC_5">Examine uma pessoa durante a noite para ver se ele é o assassino de um dos jogadores que você autopsiou.</Entry>
     <Entry key="GUI_ROLE_SPECIAL_ABILITY_VERB_5">Autopsiar</Entry>
     <Entry key="GUI_ROLE_SPECIAL_ABILITY_DESC_5">Você pode Autopsiar jogadores mortos durante o dia para coletar informações sobre seus assassinos.</Entry>
     <Entry key="GUI_ROLE_ATTRIBUTES_5">Informações da Autópsia são mantidas permanentemente.
@@ -4012,7 +4034,7 @@ Você não pode Executar um jogador na primeira noite.</Entry>
     <Entry key="GUI_ROLE_ABILITY_SUMMARY_10">Observe uma pessoa durante a noite para ver quem a visita.</Entry>
     <Entry key="GUI_ROLE_ABILITY1_VERB_10">Observar</Entry>
     <Entry key="GUI_ROLE_ABILITY1_DESC_10">Observe um jogador durante a noite para ver quem irá o visitar.</Entry>
-    <Entry key="GUI_ROLE_ATTRIBUTES_10">Você não verá funções com que possuem Visitas Astrais.</Entry>
+    <Entry key="GUI_ROLE_ATTRIBUTES_10">Você não verá funções que possuem Visitas Astrais.</Entry>
 
     <!--Mayor-->
     <Entry key="GUI_ROLE_ABILITY_SUMMARY_11">Você pode se Revelar como o Prefeito da Cidade.</Entry>
@@ -4030,7 +4052,7 @@ Você não ganhará mais votos adicionais durante a Caça ao Traidor de Salém.<
     <!--Monarch-->
     <Entry key="GUI_ROLE_ABILITY_SUMMARY_12">Escolha um jogador para Nomear durante a noite.</Entry>
     <Entry key="GUI_ROLE_ABILITY2_VERB_12">Nomear</Entry>
-    <Entry key="GUI_ROLE_ABILITY2_DESC_12">Um jogador Nomeado irá ganhar um voto extra permanentemente a cada ver que for Nomeado.</Entry>
+    <Entry key="GUI_ROLE_ABILITY2_DESC_12">Um jogador Nomeado irá ganhar um voto extra permanentemente a cada vez que for Nomeado.</Entry>
     <Entry key="GUI_ROLE_ATTRIBUTES_12">Você ganha Defesa Básica enquanto um jogador Nomeado estiver vivo.</Entry>
 
     <!--Prosecutor-->
@@ -4219,11 +4241,11 @@ Você também pode retreinar a si mesmo para qualquer função do Coven.</Entry>
     <!--Dreamweaver-->
     <Entry key="GUI_ROLE_ABILITY_SUMMARY_27">Você pode invadir os sonhos de seu alvo e tentar o induzi-lo à insônia.</Entry>
     <Entry key="GUI_ROLE_ABILITY1_VERB_27">Tecer</Entry>
-    <Entry key="GUI_ROLE_ABILITY1_DESC_27">Você pode Tecer um sonho de pesadelos e impeça seu alvo de descansar durante a noite.
+    <Entry key="GUI_ROLE_ABILITY1_DESC_27">Você pode Tecer um sonho de pesadelos e impedir seu alvo de descansar durante a noite.
 
-Caso seu alvo não seja visitado por um membro de Salém na noite seguinte ele desenvolverá insônia.
+Caso seu alvo não seja visitado por um membro de Salém na noite seguinte ele desenvolverá Insônia.
 
-Jogadores com insônia não podem utilizar suas habilidades diurnas ou noturnas.
+Jogadores com Insônia não podem utilizar suas habilidades diurnas ou noturnas.
 
 Tecer Sonhos funciona apenas em membros de Salém.</Entry>
     <Entry key="GUI_ROLE_ATTRIBUTES_27">Com o Necronomicon, você também irá desferir um Ataque Básico em seu alvo.</Entry>
@@ -4233,7 +4255,7 @@ Tecer Sonhos funciona apenas em membros de Salém.</Entry>
 
 Você também pode colocar um testamento falso em seu alvo.</Entry>
     <Entry key="GUI_ROLE_ABILITY1_VERB_28">Encantamento</Entry>
-    <Entry key="GUI_ROLE_ABILITY1_DESC_28">Jogadores com Encantamento estarão incriminados, alterando resultados investigativos, fazendo que
+    <Entry key="GUI_ROLE_ABILITY1_DESC_28">Jogadores com Encantamento estarão incriminados, alterando resultados investigativos, fazendo com que
 
 Apareçam como Suspeitos para Xerifes.
 
@@ -4257,7 +4279,7 @@ Caso o jogador morra, você será capaz de visualizar seu verdadeiro testamento.
 
 Caso o Mestre das Maldições esteja vivo e todos jogadores que não sejam membros do Coven estejam amaldiçoados o Mestre das Maldições matará todos os jogadores amaldiçoados.
 
-Caso todos os jogadores não membros do Coven estejam amaldiçoados ou falte apenas um e ele seja amaldiçoado no final, O Necromante pode reanimar o Mestre das Maldições para detonar as Maldições, matando todos os jogadores amaldiçoado.</Entry>
+Caso todos os jogadores não membros do Coven estejam amaldiçoados ou falte apenas um e ele seja amaldiçoado no final, O Necromante pode reanimar o Mestre das Maldições para detonar as Maldições, matando todos os jogadores amaldiçoados.</Entry>
     <Entry key="GUI_ROLE_ATTRIBUTES_29">Os jogadores continuam amaldiçoados quando você possui o Necronomicon.
 
 Com o Necronomicon você ganha Visitas Astrais e Ataques Básicos.</Entry>
@@ -4265,11 +4287,11 @@ Com o Necronomicon você ganha Visitas Astrais e Ataques Básicos.</Entry>
     <!--Illusionist-->
     <Entry key="GUI_ROLE_ABILITY_SUMMARY_30">Você pode lançar uma Ilusão em um membro do Coven para fazê-lo aparecer como inocente por aquela noite.</Entry>
     <Entry key="GUI_ROLE_ABILITY1_VERB_30">Ilusão</Entry>
-    <Entry key="GUI_ROLE_ABILITY1_DESC_30">Seu alvo ilusionado irá aparecer como Inocente para o Xerife e Sem Crimes para o Investigador.
+    <Entry key="GUI_ROLE_ABILITY1_DESC_30">Seu alvo Ilusionado irá aparecer como Inocente para o Xerife e Sem Crimes para o Investigador.
 
 Sua Ilusão fará um Psíquico ver seu alvo como Do Bem.
 
-Videntes versão seu alvo ilusionado como um membro de Salém.
+Videntes verão seu alvo ilusionado como um membro de Salém.
 
 Lançar uma Ilusão sobre um membro do Coven é uma Visita Astral.</Entry>
 	<Entry key="GUI_ROLE_SPECIAL_ABILITY_VERB_30">Espectro</Entry>
@@ -4393,6 +4415,12 @@ Você não pode escolher a mesma pessoa duas noites seguidas.</Entry>
 Você pode ver quem visita seu alvo.
 
 Você pode entreouvir os sussurros de outros jogadores.
+</Entry>
+	<Entry key="GUI_ROLE_ABILITY_SUMMARY_38_VOICE">Você consegue saber quem seu alvo visita.
+
+Você pode ver quem visita seu alvo.
+
+Você pode ouvir jogadores a qualquer distância.
 </Entry>
     <Entry key="GUI_ROLE_ABILITY1_VERB_38">Sentido</Entry>
     <Entry key="GUI_ROLE_ABILITY1_DESC_38">Você consegue saber quem seu alvo visita e ver todos que visitam seu alvo durante a noite.</Entry>
@@ -6072,10 +6100,10 @@ Possuem <style="PowerAlignmentColor">Visitas Astrais</style>:
 	<Entry key="GUI_KEYWORD_JINX">Azarar</Entry>
     <Entry key="GUI_KEYWORD_JINX_TOOLTIP"><![CDATA[
     
-• O <style="CovenColor">%name_role31%</style> pode ficar a espreita na casa de um jogador.<br>
+• O <style="CovenColor">%name_role31%</style> pode ficar à espreita na casa de um jogador.<br>
 • O <style="CovenColor">%name_role31%</style> irá atacar um visitante aleatório de seu alvo.<br>
 • O <style="CovenColor">%name_role31%</style> não ataca outros membros do <style="CovenColor">Coven</style>.<br>
-• Todos os jogadores que visitarem o alvo do <style="CovenColor">%name_role31%</style> terão o nome do do <style="CovenColor">%name_role31%</style> revelado para eles.]]></Entry>
+• Todos os jogadores que visitarem o alvo do <style="CovenColor">%name_role31%</style> terão o nome do <style="CovenColor">%name_role31%</style> revelado para eles.]]></Entry>
 	<Entry key="GUI_KEYWORD_BLOODRITUAL">Ritual de Sangue</Entry>
     <Entry key="GUI_KEYWORD_BLOODRITUAL_TOOLTIP"><![CDATA[
 
@@ -6150,7 +6178,7 @@ Possuem <style="PowerAlignmentColor">Visitas Astrais</style>:
 	<Entry key="GUI_KEYWORD_GHOSTTOWN">Cidade Fantasma</Entry>
     <Entry key="GUI_KEYWORD_GHOSTTOWN_TOOLTIP"><![CDATA[
     
-• <style="PowerAlignmentColor">Cidade Fantasma</style> é um modificador que permite os jogadores a continuarem participando da partida mesmo estando mortos!<br>
+• <style="PowerAlignmentColor">Cidade Fantasma</style> é um modificador que permite que os jogadores a continuem participando da partida mesmo estando mortos!<br>
 • Jogadores mortos podem continuar a <style="PowerAlignmentColor">Votar</style> mesmo estando mortos com esse modificador.<br>
 • Os votos de jogadores mortos durante a fase de votação são anônimos, porém os votos do julgamento não serão quando o veredito for revelado.]]></Entry>
 	<Entry key="GUI_KEYWORD_BUILD">Construir</Entry>
@@ -6191,7 +6219,7 @@ Possuem <style="PowerAlignmentColor">Visitas Astrais</style>:
 	<Entry key="GUI_KEYWORD_SLOWMODE">Modo Lento</Entry>
     <Entry key="GUI_KEYWORD_SLOWMODE_TOOLTIP"><![CDATA[
     
-• O <style="PowerAlignmentColor">Modo Lento</style> dobra o tempo que os jogadores tem para discutir e votar!]]></Entry>
+• O <style="PowerAlignmentColor">Modo Lento</style> dobra o tempo que os jogadores têm para discutir e votar!]]></Entry>
 	<Entry key="GUI_KEYWORD_FASTMODE">Modo Rápido</Entry>
     <Entry key="GUI_KEYWORD_FASTMODE_TOOLTIP"><![CDATA[
     
@@ -6224,8 +6252,8 @@ Possuem <style="PowerAlignmentColor">Visitas Astrais</style>:
     <Entry key="GUI_KEYWORD_BLOOD_TOOLTIP"><![CDATA[
 
 • O <style="TownColor">Investigador</style> pode visitar um jogador para verificar por evidências de que foram cometidos <style="PowerAlignmentColor">Crimes</style>.<br>
-• Se um jogador cometeu <style="PowerAlignmentColor">Assassinato</style> pode significar que ele matou um jogador na noite em que foi <style="PowerAlignmentColor">Investigado</style>. Também pode significar que ele tinha um <style="PowerAlignmentColor">Encantamento</style> feito pelo <style="CovenColor">Encantador</style>, ou uma <style="ShroudColor">Moratalha</style> o <style="PowerAlignmentColor">Envolveu</style>.<br>
-• Se um a jogador não cometeu <style="PowerAlignmentColor">Asssassinato</style> pode significar que ele não matou ninguém na noite em que foi <style="PowerAlignmentColor">Investigado</style>. Entretanto, isso não significa que ele não seja um assassino. Um assassino membro do <style="CovenColor">Coven</style> pode ter uma <style="PowerAlignmentColor">Ilusão</style> sob ele, feita pelo <style="CovenColor">Ilusionista</style>.]]></Entry>
+• Se um jogador cometeu <style="PowerAlignmentColor">Assassinato</style> pode significar que ele matou um jogador na noite em que foi <style="PowerAlignmentColor">Investigado</style>. Também pode significar que ele tinha um <style="PowerAlignmentColor">Encantamento</style> feito pelo <style="CovenColor">Encantador</style>, ou uma <style="ShroudColor">Mortalha</style> o <style="PowerAlignmentColor">Envolveu</style>.<br>
+• Se um jogador não cometeu <style="PowerAlignmentColor">Assassinato</style> pode significar que ele não matou ninguém na noite em que foi <style="PowerAlignmentColor">Investigado</style>. Entretanto, isso não significa que ele não seja um assassino. Um assassino membro do <style="CovenColor">Coven</style> pode ter uma <style="PowerAlignmentColor">Ilusão</style> sobre ele, feita pelo <style="CovenColor">Ilusionista</style>.]]></Entry>
 	<Entry key="GUI_KEYWORD_CLAIM">Declaração</Entry>
     <Entry key="GUI_KEYWORD_CLAIM_TOOLTIP"><![CDATA[
 
@@ -6281,7 +6309,7 @@ Possuem <style="PowerAlignmentColor">Visitas Astrais</style>:
 	<Entry key="GUI_KEYWORD_SCROLL">Pergaminho</Entry>
     <Entry key="GUI_KEYWORD_SCROLL_TOOLTIP"><![CDATA[
     
-• <style="PowerAlignmentColor">Pergaminhos</style> são um itens consumíveis que são dados para jogadores no rastreio de experiência do jogador, ganhos através do Caldeirão, e podem ser comprados na loja.<br>
+• <style="PowerAlignmentColor">Pergaminhos</style> são itens consumíveis que são dados para jogadores no rastreio de experiência do jogador, ganhos através do Caldeirão, e podem ser comprados na loja.<br>
 • Existem 2 tipos de <style="PowerAlignmentColor">Pergaminhos</style>, Abençoados e Amaldiçoados.<br>
 • <style="PowerAlignmentColor">Pergaminhos</style> Abençoados aumentam suas chances de se tornar uma Função, Sub-Alinhamento, ou Membro de um Time em 10x.<br>
 • <style="PowerAlignmentColor">Pergaminhos</style> Amaldiçoados reduzem suas chances de se tornar uma Função em 10x.<br>
@@ -6290,7 +6318,7 @@ Possuem <style="PowerAlignmentColor">Visitas Astrais</style>:
     <Entry key="GUI_KEYWORD_SCROLL_SLOT_TOOLTIP"><![CDATA[
     
 • Slots de Pergaminhos são uma mecânica que podem ser compradas na loja e permite que você equipe mais <style="PowerAlignmentColor">Pergaminhos</style>.<br>
-• Você pode ter no máximo 5 Slot de Pergaminhos Abençoados e 5 Amaldiçoados.]]></Entry>
+• Você pode ter no máximo 5 Slots de Pergaminhos Abençoados e 5 Amaldiçoados.]]></Entry>
 	<Entry key="GUI_KEYWORD_TOME">Tomo do Destino</Entry>
     <Entry key="GUI_KEYWORD_TOME_TOOLTIP"><![CDATA[
     
@@ -6310,7 +6338,7 @@ Possuem <style="PowerAlignmentColor">Visitas Astrais</style>:
 
 • O <style="TownColor">Investigador</style> pode <style="PowerAlignmentColor">Visitar</style> um jogador para ver se ele consegue encontrar evidências de que até dois <style="PowerAlignmentColor">Crimes</style> foram cometidos.<br>
 • Há dois tipos de <style="PowerAlignmentColor">Crimes</style> que o <style="TownColor">Investigador</style> pode encontrar, <style="PowerAlignmentColor">Assassinato</style> e <style="PowerAlignmentColor">Intrusão</style>.<br>
-• <style="PowerAlignmentColor">Assassinato</style> indica que o alvo atacou outro jogar, enquanto <style="PowerAlignmentColor">Intrusão</style> indica que o alvo visitou um membro de um time opositor em algum ponto da partida.]]></Entry>
+• <style="PowerAlignmentColor">Assassinato</style> indica que o alvo atacou outro jogador, enquanto <style="PowerAlignmentColor">Intrusão</style> indica que o alvo visitou um membro de um time opositor em algum ponto da partida.]]></Entry>
     <Entry key="GUI_KEYWORD_UO">Obstáculo Desconhecido</Entry>
     <Entry key="GUI_KEYWORD_UO_TOOLTIP"><![CDATA[
     
@@ -6326,7 +6354,7 @@ Possuem <style="PowerAlignmentColor">Visitas Astrais</style>:
 • O Modificador de <style="PowerAlignmentColor">Quatro Cavaleiros</style> permite que até 4 funções do <style="ApocalypseColor">Apocalipse</style> possam spawnar na mesma partida.<br>
 • As funções do <style="ApocalypseColor">Apocalipse</style> irão começar com <style="PowerAlignmentColor">Defesa Nenhuma</style> e irão compartilhar um chat noturno.<br>
 • As funções do <style="ApocalypseColor">Apocalipse</style> irão aparecer como <style="PowerAlignmentColor">Suspeitos</style> para <style="TownColor">Xerifes</style>.<br>
-• Os Modificador é desabilitado automaticamente caso apenas uma função do <style="ApocalypseColor">Apocalipse</style> esteja viva.]]></Entry>	
+• O Modificador é desabilitado automaticamente caso apenas uma função do <style="ApocalypseColor">Apocalipse</style> esteja viva.]]></Entry>	
 	<Entry key="GUI_KEYWORD_AEGIS">Égide</Entry>
 	<Entry key="GUI_KEYWORD_AEGIS_TOOLTIP"><![CDATA[
 
@@ -6338,7 +6366,7 @@ Possuem <style="PowerAlignmentColor">Visitas Astrais</style>:
 • O <style="PirateColor">Pirata</style> deve eliminar todos os três <style="PowerAlignmentColor">Secanos</style> por quaisquer meios necessários.<br>
 • O <style="PirateColor">Pirata</style> saberá as funções de todos os <style="PowerAlignmentColor">Secanos</style>, mas não saberá suas identidades exatas.<br>
 • O <style="PirateColor">Pirata</style> pode <style="PowerAlignmentColor">Vasculhar</style> um jogador, descobrindo se ele é ou não um <style="PowerAlignmentColor">Secano</style>.<br>
-• O <style="PirateColor">Pirata</style> irá deixar a cidade em vitória caso todos os três <style="PowerAlignmentColor">Secano</style> pereçam.]]></Entry>	
+• O <style="PirateColor">Pirata</style> deixará a cidade em vitória caso todos os três <style="PowerAlignmentColor">Secanos</style> pereçam.]]></Entry>	
 	<Entry key="GUI_KEYWORD_SCOUR">Vasculhar</Entry>
 	<Entry key="GUI_KEYWORD_SCOUR_TOOLTIP"><![CDATA[
 	
@@ -6347,6 +6375,10 @@ Possuem <style="PowerAlignmentColor">Visitas Astrais</style>:
 	<Entry key="GUI_KEYWORD_LOAD_TOOLTIP"><![CDATA[
 	
 • Como o <style="TownColor">Vigilante</style>, você pode <style="PowerAlignmentColor">Carregar</style> uma bala em sua arma.]]></Entry>	
+	<Entry key="GUI_KEYWORD_CAMOFLAUGE">Camouflage</Entry>
+	<Entry key="GUI_KEYWORD_CAMOFLAUGE_TOOLTIP"><![CDATA[
+• With the camouflage attribute, you are invisible to roles that see visitors.<br>
+• This includes <style="TownColor>Lookout</style>, and <style="CovenColor">Wildling</style>.]]></Entry>
 	<Entry key="GUI_KEYWORD_CHATTERBOX">Matraca</Entry>
 	<Entry key="GUI_KEYWORD_CHATTERBOX_TOOLTIP"><![CDATA[
 
@@ -6358,7 +6390,7 @@ Possuem <style="PowerAlignmentColor">Visitas Astrais</style>:
 	<Entry key="GUI_KEYWORD_PLUNDER_TOOLTIP"><![CDATA[
 	
 • Como o <style="PirateColor">Pirata</style>, você pode <style="PowerAlignmentColor">Saquear</style> um jogador, desferindo um <style="PowerAlignmentColor">Ataque Básico</style> a ele.<br>
-• Caso você mate um a jogador que não seja um <style="PowerAlignmentColor">Secano</style>, você perderá as cargas restantes da sua habilidade.]]></Entry>
+• Caso você mate um jogador que não seja um <style="PowerAlignmentColor">Secano</style>, você perderá as cargas restantes da sua habilidade.]]></Entry>
 	<Entry key="GUI_KEYWORD_ILLUMINATED">Iluminado</Entry>
 	<Entry key="GUI_KEYWORD_ILLUMINATED_TOOLTIP"><![CDATA[
 	
@@ -6578,6 +6610,7 @@ Tem certeza que deseja abandonar a partida e retornar ao Menu Principal?</Entry>
 	<Entry key="GUI_SETTINGS_VOICE_INPUT">Outras Vozes</Entry>
 	<Entry key="GUI_SETTINGS_VOICE_OUTPUT_TOGGLE_TOOLTIP">Mude o volume de sua própria voz.</Entry>
 	<Entry key="GUI_SETTINGS_VOICE_INPUT_TOGGLE_TOOLTIP">O volume que você ouve as vozes de outras pessoas.</Entry>
+	<Entry key="GUI_SETTINGS_VOICE_PERMISSION">Ativar Voz</Entry>
     <Entry key="GUI_SETTINGS_QUEUE_LABEL">Idioma de Preferência do Chat</Entry>
     <Entry key="GUI_SETTINGS_GRAPHICS_LEVEL_LABEL">Nível dos Gráficos:</Entry>
     <Entry key="GUI_SETTINGS_UI_LANGUAGE_LABEL">Idioma da Interface</Entry>
@@ -6669,9 +6702,11 @@ Gostaria de limpar suas Preferências do Jogador?</Entry>
     <Entry key="GUI_SETTINGS_REQUEST_LINK_CODE_COPIED_TEXT">Token de Vinculação copiado para a Área de Transferência.</Entry>
   <Entry key="GUI_SETTINGS_DELETE_ACCT_TEXT">Deletar sua conta de Town of Salem 2.</Entry>
     <Entry key="GUI_SETTINGS_DELETE_ACCT_BUTTON">Deletar</Entry>
+	<Entry key="GUI_SETTINGS_CROSSPLAY">Permitir Multiplataforma</Entry>
     <Entry key="GUI_SETTINGS_BUG_TEXT">Visite nossos fóruns para relatar um bug.</Entry>
     <Entry key="GUI_SETTINGS_BUG_BUTTON">Reportar Bug</Entry>
     <Entry key="GUI_SETTINGS_FRIEND_REFERRAL_CODE_TEXT">Código de Convite</Entry>
+	<Entry key="GUI_SETTINGS_FRIEND_REFERRAL_CODE_COPIED_TEXT">Código de Convite copiado para a área de transferência.</Entry>
     <Entry key="GUI_SETTINGS_REPORT_PLAYER_DESC">Você pode denunciar um jogador que esteja causando problemas.</Entry>
     <Entry key="GUI_SETTINGS_ENABLE_PLAYER_LOG">Ativar Registro de Jogador</Entry>
     <Entry key="GUI_SETTINGS_ENABLE_PLAYER_LOG_DESC">Caso esteja encontrando problemas, Você pode habilitar a gravação de um Registro de Jogador. AVISO: Isso afetará negativamente o desempenho do jogo! Esse registro pode ser usado pelo time de desenvolvimento a ajudar a identificar as causas principais dos problemas. Você deve marcar essa opção apenas caso solicitado pelos times de Moderação ou Desenvolvimento.</Entry>
@@ -7297,7 +7332,7 @@ O Ícone exibido será o da função do jogador.
 
 Visível para todos os membros do <style="CovenColor">Coven</style>. ]]></Entry>
 <Entry key="GUI_GUIDE_STATUS_NECRO_SOURCE"><![CDATA[1 membro do <style="CovenColor">Coven</style> por Noite]]></Entry>
-<Entry key="GUI_GUIDE_STATUS_BESTOWED"><![CDATA[O jogador recebeu permanentemente Visitas Astrais, Imunidade a Bloqueio e Imunidade a Controle.
+<Entry key="GUI_GUIDE_STATUS_BESTOWED"><![CDATA[O jogador recebeu Visitas Astrais, Imunidade a Bloqueio e Imunidade a Controle permanentemente.
 
 Visível para o jogador e o <Style="TownColor">Admirador</style> que estiver Agraciando. ]]></Entry>
 <Entry key="GUI_GUIDE_STATUS_HEADER_SOURCE"><![CDATA[Fonte]]></Entry>
@@ -7523,6 +7558,8 @@ Certifique-se de inserir o código fornecido pelo criador do conteúdo.</Entry>
     <Entry key="GUI_FAILURE_PURCHASE_8">Falha na compra. Permissões de Usuário Inválidas.</Entry>
     <Entry key="GUI_FAILURE_PURCHASE_9">Falha na compra. Personagem Ausente para a Skin.</Entry>
     <Entry key="GUI_FAILURE_PURCHASE_10">Falha na compra. Essa promoção expirou.</Entry>
+	<Entry key="GUI_FAILURE_PURCHASE_11">Falha na compra.</Entry>
+    <Entry key="GUI_FAILURE_PURCHASE_12">Falha na compra.</Entry>
     
     <Entry key="GUI_STORE_FAILURE_PURCHASE_0">Falha na compra. Compra indisponível. Você desativou as compras nas configurações do seu dispositivo?</Entry>
     <Entry key="GUI_STORE_FAILURE_PURCHASE_1">Falha na compra. Compra existente pendente.</Entry>
@@ -7704,8 +7741,9 @@ de Valor</Entry>
     <Entry key="GUI_UTFV_BTN_1999">Desbloqueie por $19.99 USD</Entry>
     <Entry key="GUI_UTFV_BTN_9999">Desbloqueie por $99.99 USD</Entry>
 
-    <Entry key="GUI_TICKETS_REMAINING_X">x%count%</Entry>
-    <Entry key="GUI_NEXT_FREE_GAME">Próxima Partida Gratuita</Entry>
+    <Entry key="GUI_TICKETS_REMAINING_X">Chaves Gratuitas Para Partidas: x%count%</Entry>
+	<Entry key="GUI_BONUS_TICKETS_REMAINING_X">Chaves Bônus Para Partidas: x%count%</Entry>
+    <Entry key="GUI_NEXT_FREE_GAME">Próxima Partida Gratuita: \n%time%</Entry>
 	
     <Entry key="GUI_REFER_AFRIEND">Indique um Amigo</Entry>
     <Entry key="GUI_RAFHOW_TO">Indique 5 amigos para ganhar todas as recompensas.</Entry>
@@ -8960,8 +8998,9 @@ O primeiro a rolar 0 perde.</Entry>
   <Entry key="GUI_CONNECT_REASON_17">Usuários de Contas Gratuitas não podem entrar na Fila de Ranqueada.</Entry>
   <Entry key="GUI_CONNECT_REASON_18">Partidas de Ranqueada não foram jogadas o suficiente.</Entry>
   <Entry key="GUI_CONNECT_REASON_19">É necessário ser um Ancião da Cidade para entrar no lobby de jogadores novos.</Entry>
+	<Entry key="GUI_CONNECT_REASON_20">Não é possível entrar devido a restrições de multiplataforma.</Entry>
 
-	<Entry key="GUI_GENERAL_NOTIFICATION_MESSAGE_1">O login não foi processado corretamente. Por favor, feche o seu cliente e faça login novamente.</Entry>
+	<Entry key="GUI_GENERAL_NOTIFICATION_MESSAGE_1">O login não foi processado corretamente. Por favor, feche seu cliente e faça login novamente.</Entry>
 	<Entry key="GUI_GENERAL_NOTIFICATION_MESSAGE_2">Falha ao criar uma partida porquê você já está em uma.</Entry>
 	<Entry key="GUI_GENERAL_NOTIFICATION_MESSAGE_3">Falha ao entrar em uma partida porquê você já está em uma.</Entry>
 	<Entry key="GUI_GENERAL_NOTIFICATION_MESSAGE_4">Falha ao entrar na partida porquê ela já está cheia.</Entry>
@@ -8975,6 +9014,7 @@ O primeiro a rolar 0 perde.</Entry>
 	<Entry key="GUI_GENERAL_NOTIFICATION_MESSAGE_12">Você possui o número máximo de amigos ou de pedidos de amizades possível.</Entry>
   <Entry key="GUI_GENERAL_NOTIFICATION_MESSAGE_13">Falha ao entrar em uma partida porquê você está na Fila de Ranqueada.</Entry>
   <Entry key="GUI_GENERAL_NOTIFICATION_MESSAGE_14">Falha ao criar em uma partida porquê você está na Fila de Ranqueada.</Entry>
+	<Entry key="GUI_GENERAL_NOTIFICATION_MESSAGE_15">Falha ao entrar na partida devido a restrições de multiplataforma.</Entry>
 
 	<Entry key="GUI_GAME_TIMEOUT_TITLE">Você foi temporariamente bloqueado!</Entry>
 	<Entry key="GUI_GAME_TIMEOUT_0">Reposta inesperada recebida do servidor.</Entry>
@@ -9126,6 +9166,7 @@ Leia aqui como se tornar um usuário des-limitado:
   <Entry key="GUI_ERROR_REG_18">Falha no Cadastro. ID do jogador inválido.</Entry>
   <Entry key="GUI_ERROR_REG_19">Validando ID.</Entry>
   <Entry key="GUI_ERROR_REG_20">Código de vinculação expirado ou inválido.</Entry>
+	<Entry key="GUI_ERROR_REG_21">Registrando...</Entry>
   
     <Entry key="GUI_ERROR_REG_INVALID_INPUT">Entrada Inválida</Entry>
     <Entry key="GUI_ERROR_REG_USERNAME_EMPTY">O nome de usuário estava vazio!
@@ -9202,6 +9243,8 @@ Por favor, preencha o formulário completamente.</Entry>
     <Entry key="MOD_61">Relatório de utilização concluído. Os resultados foram copiados e podem ser colados em uma planilha.</Entry>
 	<Entry key="MOD_62">Modo de jogo agendado com sucesso para as datas especificadas.</Entry>
 	<Entry key="MOD_63">Cache do modo de jogo recarregado com sucesso.</Entry>
+	<Entry key="MOD_64">Gatilhos de login recarregados com sucesso.</Entry>
+	<Entry key="MOD_65">Tabelas de strings recarregadas com sucesso.</Entry>
 
 	<Entry key="VOICE_CHAT_TYPE_0">Nenhum</Entry>
 	<Entry key="VOICE_CHAT_TYPE_0_DESC" style="chat_normal">Você não pode falar ou ouvir ninguém.</Entry>
@@ -9648,7 +9691,18 @@ They will have revenge from beyond the grave!</Entry>
     <Entry key="GUI_ROLE_TARGETING_15_INSTEAD_TARGET2">Em vez disso, você decide conduzir seu %monstertype% para %actiontype% %target2% essa noite.</Entry>
     <Entry key="GUI_ROLE_TARGETING_15_TARGET2_SELF">Você decidiu conduzir seu %monstertype% para %actiontype% você essa noite.</Entry>
     <Entry key="GUI_ROLE_TARGETING_15_INSTEAD_TARGET2_SELF">Em vez disso, você decide conduzir seu %monstertype% para %actiontype% você essa noite.</Entry>
-    <Entry key="GUI_ROLE_TARGETING_15_CANCEL_TARGET2">Em vez disso, você decide não conduzir seu %monstertype% para %actiontype% ninguém essa noite.</Entry>
+    <Entry key="GUI_ROLE_TARGETING_15_CANCEL_TARGET2">Em vez disso, você decide não conduzir seu %monstertype% para até ninguém essa noite.</Entry>
+	<Entry key="GUI_ROLE_TARGETING_15_NOMICON">Você decidiu atacar %target% essa noite.</Entry>
+    <Entry key="GUI_ROLE_TARGETING_15_NOMICON_INSTEAD">Em vez disso, você decide atacar %target% essa noite.</Entry>
+    <Entry key="GUI_ROLE_TARGETING_15_NOMICON_CANCEL">Em vez disso, você decide não atacar ninguém essa noite.</Entry>
+    <Entry key="GUI_ROLE_TARGETING_15_NOMICON_SPECIAL">Você decidiu reerguer %target% essa noite.</Entry>
+    <Entry key="GUI_ROLE_TARGETING_15_NOMICON_INSTEAD_SPECIAL">Em vez disso, você decide reerguer %target% essa noite.</Entry>
+    <Entry key="GUI_ROLE_TARGETING_15_NOMICON_CANCEL_SPECIAL">Em vez disso, você decide não reerguer ninguém essa noite.</Entry>
+    <Entry key="GUI_ROLE_TARGETING_15_NOMICON_TARGET2">Você decidiu conduzir seu %monstertype% para %actiontype% %target2% essa noite.</Entry>
+    <Entry key="GUI_ROLE_TARGETING_15_NOMICON_INSTEAD_TARGET2">Em vez disso, você decide conduzir seu %monstertype% para %actiontype% %target2% essa noite.</Entry>
+    <Entry key="GUI_ROLE_TARGETING_15_NOMICON_TARGET2_SELF">Você decidiu conduzir seu %monstertype% para %actiontype% você essa noite.</Entry>
+    <Entry key="GUI_ROLE_TARGETING_15_NOMICON_INSTEAD_TARGET2_SELF">Em vez disso, você decide conduzir seu %monstertype% para %actiontype% você essa noite.</Entry>
+    <Entry key="GUI_ROLE_TARGETING_15_NOMICON_CANCEL_TARGET2">Em vez disso, você decide não conduzir seu %monstertype% até ninguém essa noite.</Entry>
     <!--ROLE 16 = SEER-->
     <Entry key="GUI_ROLE_TARGETING_16">Você decidiu [[:60]] %target% essa noite.</Entry><!--intuit-->
     <Entry key="GUI_ROLE_TARGETING_16_INSTEAD">Em vez disso, você decide [[:60]] %target% essa noite.</Entry><!--intuit-->
@@ -9934,9 +9988,9 @@ They will have revenge from beyond the grave!</Entry>
     <Entry key="GUI_ROLE_TARGETING_40_NOMICON_INSTEAD_SPECIAL">Em vez disso, você decide incendiar seus alvos encharcados ([[:18]]) essa noite.</Entry><!--douse-->
     <Entry key="GUI_ROLE_TARGETING_40_NOMICON_CANCEL_SPECIAL">Em vez disso, você decide não incendiar seus alvos encharcados ([[:18]]) essa noite.</Entry><!--douse-->
     <!--ROLE 41 = BAKER/FAMINE-->
-    <Entry key="GUI_ROLE_TARGETING_41">Você decidiu dar [[:35]] para %target2% essa noite.</Entry><!--Bread-->
-    <Entry key="GUI_ROLE_TARGETING_41_INSTEAD">Em vez disso, você decide dar [[:35]] para %target2% essa noite.</Entry><!--Bread-->
-    <Entry key="GUI_ROLE_TARGETING_41_CANCEL">Em vez disso, você decide não dar [[:35]] para ninguém essa noite.</Entry><!--Bread-->
+    <Entry key="GUI_ROLE_TARGETING_41_TARGET2">Você decidiu dar [[:35]] para %target2% essa noite.</Entry><!--Bread-->
+    <Entry key="GUI_ROLE_TARGETING_41_INSTEAD_TARGET2">Em vez disso, você decide dar [[:35]] para %target2% essa noite.</Entry><!--Bread-->
+    <Entry key="GUI_ROLE_TARGETING_41_CANCEL_TARGET2">Em vez disso, você decide não dar [[:35]] para ninguém essa noite.</Entry><!--Bread-->
     <Entry key="GUI_ROLE_TARGETING_41_HORSEMAN">Você decidiu levar %target% à inanição essa noite.</Entry>
     <Entry key="GUI_ROLE_TARGETING_41_HORSEMAN_INSTEAD">Em vez disso, você decide levar %target% à inanição essa noite.</Entry>
     <Entry key="GUI_ROLE_TARGETING_41_HORSEMAN_CANCEL">Em vez disso, você decide não levar ninguém à inanição essa noite.</Entry>
@@ -10526,14 +10580,25 @@ They will have revenge from beyond the grave!</Entry>
 	<Entry key="GUI_FACTION_TARGETING_14_NOMICON_INSTEAD">%name%, no lugar disso, decide atacar e ter uma [[:58]] incluindo %target% essa noite.</Entry><!--attack with necronomicon-->
 	<Entry key="GUI_FACTION_TARGETING_14_NOMICON_CANCEL">%name%, no lugar disso, decide ficar em casa essa noite.</Entry><!--attack with necronomicon-->
     <!--ROLE 15 = RETRIBUTIONIST-->
-    <Entry key="GUI_FACTION_TARGETING_15">%name% decidiu reerguer %target% essa noite.</Entry>
-    <Entry key="GUI_FACTION_TARGETING_15_INSTEAD">%name%, no lugar disso, decide reerguer %target% essa noite.</Entry>
-    <Entry key="GUI_FACTION_TARGETING_15_CANCEL">%name%, no lugar disso, decide não reerguer ninguém essa noite.</Entry>
+    <Entry key="GUI_FACTION_TARGETING_15_SPECIAL">%name% decidiu reerguer %target% essa noite.</Entry>
+    <Entry key="GUI_FACTION_TARGETING_15_INSTEAD_SPECIAL">%name%, no lugar disso, decide reerguer %target% essa noite.</Entry>
+    <Entry key="GUI_FACTION_TARGETING_15_CANCEL_SPECIAL">%name%, no lugar disso, decide não reerguer ninguém essa noite.</Entry>
     <Entry key="GUI_FACTION_TARGETING_15_TARGET2">%name% decidiu conduzir seu %monstertype% para %actiontype% %target2% essa noite.</Entry>
     <Entry key="GUI_FACTION_TARGETING_15_INSTEAD_TARGET2">%name%, no lugar disso, decide conduzir seu %monstertype% para %actiontype% %target2% essa noite.</Entry>
     <Entry key="GUI_FACTION_TARGETING_15_TARGET2_SELF">%name% decidiu conduzir seu %monstertype% para %actiontype% ele essa noite.</Entry>
     <Entry key="GUI_FACTION_TARGETING_15_INSTEAD_TARGET2_SELF">%name%, no lugar disso, decide conduzir seu %monstertype% para %actiontype% ele essa noite.</Entry>
-    <Entry key="GUI_FACTION_TARGETING_15_CANCEL_TARGET2">%name%, no lugar disso, decide não conduzir seu %monstertype% para %actiontype% ninguém essa noite.</Entry>
+    <Entry key="GUI_FACTION_TARGETING_15_CANCEL_TARGET2">%name%, no lugar disso, decide não conduzir seu %monstertype% até ninguém essa noite.</Entry>
+	<Entry key="GUI_FACTION_TARGETING_15_NOMICON">%name% decidiu atacar %target% essa noite.</Entry>
+    <Entry key="GUI_FACTION_TARGETING_15_NOMICON_INSTEAD">%name%, no lugar disso, decide atacar %target% essa noite.</Entry>
+    <Entry key="GUI_FACTION_TARGETING_15_NOMICON_CANCEL">%name%, no lugar disso, decide ficar em casa essa noite.</Entry>
+    <Entry key="GUI_FACTION_TARGETING_15_NOMICON_SPECIAL">%name% decidiu reerguer %target% essa noite.</Entry>
+    <Entry key="GUI_FACTION_TARGETING_15_NOMICON_INSTEAD_SPECIAL">%name%, no lugar disso, decide reerguer %target% essa noite.</Entry>
+    <Entry key="GUI_FACTION_TARGETING_15_NOMICON_CANCEL_SPECIAL">%name%, no lugar disso, decide não reerguer ninguém essa noite.</Entry>
+    <Entry key="GUI_FACTION_TARGETING_15_NOMICON_TARGET2">%name% decidiu conduzir seu %monstertype% para %actiontype% %target2% essa noite.</Entry>
+    <Entry key="GUI_FACTION_TARGETING_15_NOMICON_INSTEAD_TARGET2">%name%, no lugar disso, decide conduzir seu %monstertype% para %actiontype% %target2% essa noite.</Entry>
+    <Entry key="GUI_FACTION_TARGETING_15_NOMICON_TARGET2_SELF">%name% decidiu conduzir seu %monstertype% para %actiontype% ele essa noite.</Entry>
+    <Entry key="GUI_FACTION_TARGETING_15_NOMICON_INSTEAD_TARGET2_SELF">%name%, no lugar disso, decide conduzir seu %monstertype% para %actiontype% ele essa noite.</Entry>
+    <Entry key="GUI_FACTION_TARGETING_15_NOMICON_CANCEL_TARGET2">%name%, no lugar disso, decide não conduzir seu %monstertype% até ninguém essa noite.</Entry>
     <!--ROLE 16 = SEER-->
     <Entry key="GUI_FACTION_TARGETING_16">%name% decidiu [[:60]] %target% essa noite.</Entry><!--intuit-->
     <Entry key="GUI_FACTION_TARGETING_16_INSTEAD">%name%, no lugar disso, decide [[:60]] %target% essa noite.</Entry><!--intuit-->
@@ -11330,6 +11395,7 @@ Obrigado por jogar, e divirtam-se!
 
 ]]></Entry>
 	<Entry key="GUI_SONY_VIEW_PS_PROFILE">Ver Perfil</Entry>
+	<Entry key="GUI_MICROSOFT_VIEW_XBL_PROFILE">Ver Gamercard</Entry>
 	<Entry key="GUI_BLOCKED_PLAYERS_MANAGE">Gerenciar Jogadores Bloqueados</Entry>
 	<Entry key="GUI_BLOCK_PLAYER_BUTTON">Bloquear Jogador</Entry>
 	<Entry key="GUI_UNBLOCK_PLAYER_TITLE">Desbloquear Jogador</Entry>
