@@ -980,7 +980,7 @@ Jogo de Cartas</Entry>
   <Entry key="PACK_TOME_OF_FATE_SCROLL_SLOTS_BUNDLE_BLURB_SHORT">Pacote Slots de Pergaminhos do Tomo do Destino</Entry>
   <Entry key="PACK_TOME_OF_FATE_SCROLL_SLOTS_VALUE">Mais de 180% de Valor!</Entry>
 
-	<Entry key="PACK_VALENTINES_BUNDLE">Pacote de São Valentim</Entry>
+	<Entry key="PACK_VALENTINES_BUNDLE">Pacote de Dia dos Namorados</Entry>
 	<Entry key="PACK_VALENTINES_BLURB">
 		    <![CDATA[- Skin <color=#B9F484>Cupido</color> (Artemis)
 - Skin <color=#B9F484>Cavaleiro Sem Coração</color> (Cavaleiro Sem Cabeça)
@@ -1028,7 +1028,7 @@ Jogo de Cartas</Entry>
 	</Entry>
 	<Entry key="PACK_GREEK_INTERIOR_VALUE">Economize 260 PC!</Entry>
 
-	<Entry key="PACK_APRIL_FOOLS_BUNDLE">Pacote dos Tolos de Abril</Entry>
+	<Entry key="PACK_APRIL_FOOLS_BUNDLE">Pacote de Primeiro de Abril</Entry>
 	<Entry key="PACK_APRIL_FOOLS_BLURB">
 		<![CDATA[- Skin <color=#B9F484>Bufestilência</color> (Blaite)
 - Skin <color=#B9F484>Bufelina</color> (Sabrina)
@@ -7932,9 +7932,9 @@ Você desbloqueou "%item%"!</Entry>
 	<Entry key="GUI_ACHIEVEMENT_DESC_44">Vença sua primeira partida como Monarca</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_45">Realeza</Entry>
 	<Entry key="GUI_ACHIEVEMENT_DESC_45">Vença 5 partidas como Monarca</Entry>
-	<Entry key="GUI_ACHIEVEMENT_TITLE_46">Soberano</Entry>
+	<Entry key="GUI_ACHIEVEMENT_TITLE_46">Aristocrata</Entry>
 	<Entry key="GUI_ACHIEVEMENT_DESC_46">Vença 10 partidas como Monarca</Entry>
-	<Entry key="GUI_ACHIEVEMENT_TITLE_47">Aristocrata</Entry>
+	<Entry key="GUI_ACHIEVEMENT_TITLE_47">Casa de Bragança</Entry>
 	<Entry key="GUI_ACHIEVEMENT_DESC_47">Vença 25 partidas como Monarca</Entry>
 	<Entry key="GUI_ACHIEVEMENT_TITLE_48">Advogado</Entry>
 	<Entry key="GUI_ACHIEVEMENT_DESC_48">Vença sua primeira partida como Promotor</Entry>
@@ -11370,23 +11370,28 @@ Caso esteja se divertindo, por favor, considere comprar o jogo. Essa demo está 
     <Entry key="GUI_PATCH_NOTES_TITLE">Notas de Patch de Town of Salem 2</Entry>
     <Entry key="GUI_PATCH_NOTES_CONTENT">
   <![CDATA[
-<color=yellow><size=130%><b><align=center>Bem-Vindo a Town of Salem 2</align></b></size></color>
+<color=yellow><size=130%><b><align=center>Boas Vindas - Town of Salem 2</align></b></size></color>
 <align=center><b><size=110%>• • •</size></b></align>
 
-Olá, jogadores de Town of Salem 2!
+Olá, Salemita!
 
-A tradução em português do jogo continua em desenvolvimento! Embora alguns trechos ainda possam conter erros, inconsistências ou partes não traduzidas, a maior parte do conteúdo já está disponível em português.
+Seja muito bem-vindo(a) a Town of Salem 2!
 
-Devido a limitações técnicas, certos elementos do jogo ainda não podem ser localizados, como a cinemática da função do Promotor, a interface do Mestre das Poções e o Filtro de Profanidades.
+Se esta é sua primeira visita, respire fundo. Você está prestes a entrar em um jogo de dedução, investigação e blefe onde ninguém é exatamente quem parece ser.
 
-Mesmo assim, continuo trabalhando para traduzir e melhorar tudo o que for possível. O apoio e feedback da comunidade são essenciais para tornar a experiência em português cada vez melhor.
+Ao jogar, mantenha três coisas em mente:
+• Conheça sua função - Entenda seu objetivo e suas habilidades antes de agir.
+• Mantenha registros - Anotações claras tem o potencial de salvar partidas.
+• Comunique-se - Seja ativo para obter informações e possíveis pistas que possam ajudar na partida, e use argumentos objetivos quando necessário.
 
-Caso encontre problemas de tradução, textos incorretos ou queira enviar sugestões, você pode reportá-los pelo servidor oficial do Discord (em inglês) ou pelo email abaixo:
+Esperamos que você aproveite sua experiência na cidade de Salém!
+
+Caso encontre problemas de tradução, textos incorretos ou queira enviar sugestões, você pode reportá-los pelo servidor oficial do Discord (em inglês) ou pelo e-mail abaixo:
 
 • Discord Oficial: https://discord.gg/townofsalem
 • E-mail: townofsalem2.portugues@gmail.com
 
-Obrigado por jogar, e divirtam-se!
+Obrigado por jogar, e divirta-se!
 
 - Tácito Luar
 
