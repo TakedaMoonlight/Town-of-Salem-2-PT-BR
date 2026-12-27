@@ -10903,12 +10903,12 @@ They will have revenge from beyond the grave!</Entry>
     <Entry key="GUI_CHAT_LOG_UNKNOWN">desconhecido</Entry>
     <Entry key="GUI_CHAT_LOG_UNTARGETTED">sem alvo</Entry>
     
-    <Entry key="GUI_CHAT_LOG_DIED_TO_LYNCH">%name% foi condenado e executado.</Entry>
-    <Entry key="GUI_CHAT_LOG_DIED_TO_LYNCH_ME">Você foi condenado e executado.</Entry>
+    <Entry key="GUI_CHAT_LOG_DIED_TO_LYNCH">%name% foi condenado(a) e executado(a).</Entry>
+    <Entry key="GUI_CHAT_LOG_DIED_TO_LYNCH_ME">Você foi condenado(a) e executado(a).</Entry>
 
     <!--Both victim and killer roles are known-->
-    <Entry key="GUI_GAME_WHO_DIED_AND_HOW_START">%name% foi morto na noite passada.</Entry>
-    <Entry key="GUI_GAME_WHO_DIED_AND_HOW_DAYKILL_START">%name% foi morto hoje.</Entry>
+    <Entry key="GUI_GAME_WHO_DIED_AND_HOW_START">%name% foi morto(a) na noite passada.</Entry>
+    <Entry key="GUI_GAME_WHO_DIED_AND_HOW_DAYKILL_START">%name% foi morto(a) hoje.</Entry>
     
     <Entry key="GUI_THERE_WAS_NO_WILL">Não encontramos um testamento.</Entry>
     <Entry key="GUI_THERE_WAS_A_WILL">Encontramos um testamento perto do corpo.</Entry>
