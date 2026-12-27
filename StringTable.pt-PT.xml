@@ -645,7 +645,7 @@
 	<Entry key="ITEM_16_108_BLURB">Aumenta em 10x suas chances de se tornar uma função de Salém Poder!</Entry>
 	<Entry key="ITEM_16_109_BLURB">Aumenta em 10x suas chances de se tornar uma função do Coven!</Entry>
 	<Entry key="ITEM_16_110_BLURB">Aumenta em 10x suas chances de se tornar uma função de Coven Letal!</Entry>
-	<Entry key="ITEM_16_111_BLURB">Aumenta em 10x suas chances de se tornar uma função de Coven Auxiliar!</Entry>
+	<Entry key="ITEM_16_111_BLURB">Aumenta em 10x suas chances de se tornar uma função de Coven Respaldo!</Entry>
 	<Entry key="ITEM_16_112_BLURB">Aumenta em 10x suas chances de se tornar uma função de Coven Enganador!</Entry>
 	<Entry key="ITEM_16_113_BLURB">Aumenta em 10x suas chances de se tornar uma função de Coven Poder!</Entry>
 	<Entry key="ITEM_16_114_BLURB">Aumenta em 10x suas chances de se tornar uma função Neutra!</Entry>
@@ -784,7 +784,7 @@
 	<Entry key="ITEM_16_180_BLURB">Aumenta em 30x suas chances de se tornar uma função de Salém Poder!</Entry>
 	<Entry key="ITEM_16_181_BLURB">Aumenta em 30x suas chances de se tornar uma função do Coven!</Entry>
 	<Entry key="ITEM_16_182_BLURB">Aumenta em 30x suas chances de se tornar uma função de Coven Letal!</Entry>
-	<Entry key="ITEM_16_183_BLURB">Aumenta em 30x suas chances de se tornar uma função de Coven Auxiliar!</Entry>
+	<Entry key="ITEM_16_183_BLURB">Aumenta em 30x suas chances de se tornar uma função de Coven Respaldo!</Entry>
 	<Entry key="ITEM_16_184_BLURB">Aumenta em 30x suas chances de se tornar uma função de Coven Enganador!</Entry>
 	<Entry key="ITEM_16_185_BLURB">Aumenta em 30x suas chances de se tornar uma função de Coven Poder!</Entry>
 	<Entry key="ITEM_16_186_BLURB">Aumenta em 30x suas chances de se tornar uma função Neutra!</Entry>
@@ -1596,7 +1596,7 @@ Jogo de Cartas</Entry>
     <Entry key="INCREASE_SCROLL_108">1 Pergaminho Abençoado de Salém Poder</Entry>
     <Entry key="INCREASE_SCROLL_109">1 Pergaminho Abençoado do Coven</Entry>
     <Entry key="INCREASE_SCROLL_110">1 Pergaminho Abençoado de Coven Letal</Entry>
-    <Entry key="INCREASE_SCROLL_111">1 Pergaminho Abençoado de Coven Auxiliar</Entry>
+    <Entry key="INCREASE_SCROLL_111">1 Pergaminho Abençoado de Coven Respaldo</Entry>
     <Entry key="INCREASE_SCROLL_112">1 Pergaminho Abençoado de Coven Enganador</Entry>
     <Entry key="INCREASE_SCROLL_113">1 Pergaminho Abençoado de Coven Poder</Entry>
     <Entry key="INCREASE_SCROLL_114">1 Pergaminho Abençoado de Neutro</Entry>
@@ -1737,7 +1737,7 @@ Jogo de Cartas</Entry>
 	<Entry key="MYTHIC_SCROLL_180">1 Pergaminho Mítico de Salém Poder</Entry>
 	<Entry key="MYTHIC_SCROLL_181">1 Pergaminho Mítico do Coven</Entry>
 	<Entry key="MYTHIC_SCROLL_182">1 Pergaminho Mítico de Coven Letal</Entry>
-	<Entry key="MYTHIC_SCROLL_183">1 Pergaminho Mítico de Coven Auxiliar</Entry>
+	<Entry key="MYTHIC_SCROLL_183">1 Pergaminho Mítico de Coven Respaldo</Entry>
 	<Entry key="MYTHIC_SCROLL_184">1 Pergaminho Mítico de Coven Enganador</Entry>
 	<Entry key="MYTHIC_SCROLL_185">1 Pergaminho Mítico de Coven Poder</Entry>
 	<Entry key="MYTHIC_SCROLL_186">1 Pergaminho Mítico de Neutro</Entry>
@@ -2884,7 +2884,7 @@ Use a Lista de Funções para adicionar quantas funções deseja na partida, e e
     <Entry key="GUI_MAXIMUM_COVEN_ROLES">Você não pode adicionar mais de 4 funções do Coven.</Entry>
     <Entry key="GUI_MAXIMUM_TOWN_POWER_ROLES">Você não pode adicionar mais de 3 funções de Salém Poder.</Entry>
     <Entry key="GUI_MAXIMUM_COVEN_KILLING_ROLES">Você não pode adicionar mais de 1 função de Coven Letal.</Entry>
-    <Entry key="GUI_MAXIMUM_COVEN_UTILITY_ROLES">Você não pode adicionar mais de 5 funções de Coven Auxiliar.</Entry>
+    <Entry key="GUI_MAXIMUM_COVEN_UTILITY_ROLES">Você não pode adicionar mais de 5 funções de Coven Respaldo.</Entry>
     <Entry key="GUI_MAXIMUM_COVEN_DECEPTION_ROLES">Você não pode adicionar mais de 4 funções de Coven Enganador.</Entry>
     <Entry key="GUI_MAXIMUM_COVEN_POWER_ROLES">Você não pode adicionar mais de 3 funções de Coven Poder.</Entry>
     <Entry key="GUI_MAXIMUM_ANY_ROLES">Você não pode adicionar mais de 3 funções Aleatórias.</Entry>
@@ -3588,7 +3588,7 @@ Funções de <Style="TownColor">Salém</style> <style="InvestigativeAlignmentCol
     <Entry key="GUI_ROLENAME_105">Salém Poder</Entry>
     <Entry key="GUI_ROLENAME_106">Coven Aleatório</Entry>
     <Entry key="GUI_ROLENAME_107">Coven Letal</Entry>
-    <Entry key="GUI_ROLENAME_108">Coven Auxiliar</Entry>
+    <Entry key="GUI_ROLENAME_108">Coven Respaldo</Entry>
     <Entry key="GUI_ROLENAME_109">Coven Enganador</Entry>
     <Entry key="GUI_ROLENAME_110">Coven Poder</Entry>
 	<Entry key="GUI_ROLENAME_111">Neutro Aleatório</Entry>
@@ -3698,7 +3698,7 @@ Funções de <Style="TownColor">Salém</style> <style="InvestigativeAlignmentCol
     <Entry key="GUI_ROLE_SHORTNAME_105">SPOD</Entry>
     <Entry key="GUI_ROLE_SHORTNAME_106">CALE</Entry>
     <Entry key="GUI_ROLE_SHORTNAME_107">CL</Entry>
-    <Entry key="GUI_ROLE_SHORTNAME_108">CA</Entry>
+    <Entry key="GUI_ROLE_SHORTNAME_108">CR</Entry>
     <Entry key="GUI_ROLE_SHORTNAME_109">CE</Entry>
     <Entry key="GUI_ROLE_SHORTNAME_110">CPOD</Entry>
 	<Entry key="GUI_ROLE_SHORTNAME_111">NALE</Entry>
@@ -3832,7 +3832,7 @@ Funções de <Style="TownColor">Salém</style> <style="InvestigativeAlignmentCol
 	<Entry key="GUI_SUBALIGNMENTNAME_5">Investigativo</Entry>
 	<Entry key="GUI_SUBALIGNMENTNAME_6">Letal</Entry>
 	<Entry key="GUI_SUBALIGNMENTNAME_7">Enganador</Entry>
-	<Entry key="GUI_SUBALIGNMENTNAME_8">Auxiliar</Entry>
+	<Entry key="GUI_SUBALIGNMENTNAME_8">Respaldo</Entry>
 	<Entry key="GUI_SUBALIGNMENTNAME_9">Apocalipse</Entry>
 	<Entry key="GUI_SUBALIGNMENTNAME_10">Maligno</Entry>
 	<Entry key="GUI_SUBALIGNMENTNAME_11">Díspar</Entry>
@@ -6082,7 +6082,7 @@ Possuem <style="PowerAlignmentColor">Visitas Astrais</style>:
     
 • O <style="CovenColor">%name_role26%</style> é capaz de utilizar todo o potencial do <style="PowerAlignmentColor">Necronomicon</style>.<br>
 • O <style="CovenColor">%name_role26%</style> pode transformar outro membro do <style="CovenColor">Coven</style> ou a si mesmo em outra função do <style="CovenColor">Coven</style>.<br>
-• Qualquer jogador que não seja o <style="CovenColor">%name_role26%</style> só poderá ser <style="PowerAlignmentColor">Retreinado</style> para funções de <style="CovenColor">Coven</style> <style="UtilityAlignmentColor">Auxiliar</style> e <style="CovenColor">Coven</style> <style="DeceptionAlignmentColor">Enganador</style>.]]></Entry>
+• Qualquer jogador que não seja o <style="CovenColor">%name_role26%</style> só poderá ser <style="PowerAlignmentColor">Retreinado</style> para funções de <style="CovenColor">Coven</style> <style="UtilityAlignmentColor">Respaldo</style> e <style="CovenColor">Coven</style> <style="DeceptionAlignmentColor">Enganador</style>.]]></Entry>
 	<Entry key="GUI_KEYWORD_REVEAL">Revelar</Entry>
     <Entry key="GUI_KEYWORD_REVEAL_TOOLTIP"><![CDATA[
     
@@ -6941,7 +6941,7 @@ O <style="CovenColor">Coven</style> é a Minoria Informada; um pequeno grupo que
 <indent=1em>1.</indent>Funções de <Style="BP"><style="CovenColor">Coven</style> <style="PowerAlignmentColor">Poder</style> variam, mas cada uma possui a habilidade de alterar significativamente o andamento da partida de suas próprias maneiras. Apenas 1 função de <style="CovenColor">Coven</style> <style="PowerAlignmentColor">Poder</style> pode estar em uma partida por vez. </style>
 <indent=1em>2.</indent>Funções de <Style="BP"><style="CovenColor">Coven</style> <style="KillingAlignmentColor">Letal</style> possuem maneiras extras de matar os inimigos do <style="CovenColor">Coven</style>. Apenas 1 função de <style="CovenColor">Coven</style> <style="KillingAlignmentColor">Letal</style> pode estar em uma partida por vez. </style>
 <indent=1em>3.</indent>Funções de <Style="BP"><style="CovenColor">Coven</style> <style="DeceptionAlignmentColor">Enganador</style> se especializam em enganar os Investigadores de <Style="TownColor">Salém</style> e fazer seus inimigos pensarem duas vezes se as informações que possuem são confiáveis. </style>
-<indent=1em>4.</indent>Funções de <Style="BP"><style="CovenColor">Coven</style> <style="UtilityAlignmentColor">Auxiliar</style> possuem diversas habilidades úteis, como o <style="CovenColor">Necromante</style> e o <style="CovenColor">Mestre das Poções</style>. </style>]]></Entry>
+<indent=1em>4.</indent>Funções de <Style="BP"><style="CovenColor">Coven</style> <style="UtilityAlignmentColor">Respaldo</style> possuem diversas habilidades úteis, como o <style="CovenColor">Necromante</style> e o <style="CovenColor">Mestre das Poções</style>. </style>]]></Entry>
 <Entry key="GUI_GUIDE_FACTIONS_APOCALYPSE_TITLE"><![CDATA[Visão Geral do Apocalipse]]></Entry>
 <Entry key="GUI_GUIDE_FACTIONS_APOCALYPSE_CONTENT"><![CDATA[<style="GuideH1">Propriedades: </style>
 <indent=1em>Meta: Elimine todos os jogadores que não façam parte do <style="ApocalypseColor">Apocalipse</style>. </indent>
@@ -9341,7 +9341,7 @@ Por favor, preencha o formulário completamente.</Entry>
 	<Entry key="GUI_ROLE_LIST_BUCKET_RANDOM_COVEN"><![CDATA[<style="CovenColor">]]>Coven <![CDATA[</color>]]><![CDATA[<color=#1F51FF>]]>Aleatório<![CDATA[</style>]]></Entry>
 	<Entry key="GUI_ROLE_LIST_BUCKET_COMMON_COVEN"><![CDATA[<style="CovenColor">]]>Coven <![CDATA[</color>]]><![CDATA[<color=#1F51FF>]]>Comum<![CDATA[</style>]]></Entry>
 	<Entry key="GUI_ROLE_LIST_BUCKET_COVEN_KILLING"><![CDATA[<style="CovenColor">]]>Coven <![CDATA[</style>]]><![CDATA[<color=#1F51FF>]]>Letal<![CDATA[</color>]]></Entry>
-	<Entry key="GUI_ROLE_LIST_BUCKET_COVEN_UTILITY"><![CDATA[<style="CovenColor">]]>Coven <![CDATA[</style>]]><![CDATA[<color=#1F51FF>]]>Auxiliar<![CDATA[</color>]]></Entry>
+	<Entry key="GUI_ROLE_LIST_BUCKET_COVEN_UTILITY"><![CDATA[<style="CovenColor">]]>Coven <![CDATA[</style>]]><![CDATA[<color=#1F51FF>]]>Respaldo<![CDATA[</color>]]></Entry>
 	<Entry key="GUI_ROLE_LIST_BUCKET_COVEN_DECEPTION"><![CDATA[<style="CovenColor">]]>Coven <![CDATA[</style>]]><![CDATA[<color=#1F51FF>]]>Enganador<![CDATA[</color>]]></Entry>
 	<Entry key="GUI_ROLE_LIST_BUCKET_COVEN_POWER"><![CDATA[<style="CovenColor">]]>Coven <![CDATA[</style>]]><![CDATA[<color=#1F51FF>]]>Poder<![CDATA[</color>]]></Entry>
 	<Entry key="GUI_ROLE_LIST_BUCKET_RANDOM_NEUTRAL"><![CDATA[<style="NeutralColor">]]>Neutro <![CDATA[</color>]]><![CDATA[<color=#1F51FF>]]>Aleatório<![CDATA[</style>]]></Entry>
@@ -9360,7 +9360,7 @@ Por favor, preencha o formulário completamente.</Entry>
 	<Entry key="GUI_ROLE_LIST_BUCKET_RANDOM_COVEN_SHORT"><![CDATA[<style="CovenColor">]]>C<![CDATA[</color>]]><![CDATA[<color=#1F51FF>]]>Ale<![CDATA[</style>]]></Entry>
 	<Entry key="GUI_ROLE_LIST_BUCKET_COMMON_COVEN_SHORT"><![CDATA[<style="CovenColor">]]>C<![CDATA[</color>]]><![CDATA[<color=#1F51FF>]]>C<![CDATA[</style>]]></Entry>
 	<Entry key="GUI_ROLE_LIST_BUCKET_COVEN_KILLING_SHORT"><![CDATA[<style="CovenColor">]]>C<![CDATA[</style>]]><![CDATA[<color=#1F51FF>]]>L<![CDATA[</color>]]></Entry>
-	<Entry key="GUI_ROLE_LIST_BUCKET_COVEN_UTILITY_SHORT"><![CDATA[<style="CovenColor">]]>C<![CDATA[</style>]]><![CDATA[<color=#1F51FF>]]>U<![CDATA[</color>]]></Entry>
+	<Entry key="GUI_ROLE_LIST_BUCKET_COVEN_UTILITY_SHORT"><![CDATA[<style="CovenColor">]]>C<![CDATA[</style>]]><![CDATA[<color=#1F51FF>]]>R<![CDATA[</color>]]></Entry>
 	<Entry key="GUI_ROLE_LIST_BUCKET_COVEN_DECEPTION_SHORT"><![CDATA[<style="CovenColor">]]>C<![CDATA[</style>]]><![CDATA[<color=#1F51FF>]]>E<![CDATA[</color>]]></Entry>
 	<Entry key="GUI_ROLE_LIST_BUCKET_COVEN_POWER_SHORT"><![CDATA[<style="CovenColor">]]>C<![CDATA[</style>]]><![CDATA[<color=#1F51FF>]]>Pod<![CDATA[</color>]]></Entry>
 	<Entry key="GUI_ROLE_LIST_BUCKET_RANDOM_NEUTRAL_SHORT"><![CDATA[<style="NeutralColor">]]>N<![CDATA[</color>]]><![CDATA[<color=#1F51FF>]]>Ale<![CDATA[</style>]]></Entry>
