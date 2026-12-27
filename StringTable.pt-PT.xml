@@ -10916,90 +10916,90 @@ They will have revenge from beyond the grave!</Entry>
 
     <Entry key="GUI_THERE_WAS_A_DEATHNOTE">Encontramos uma Nota de Morte perto do corpo.</Entry>
     
-    <Entry key="GUI_GAME_KILLED_BY_REASON_0">Ele morreu de causas desconhecidas.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_1">Ele foi morto pelo <![CDATA[<style="CovenColor"><sprite="RoleIcons" name="Role106">]]>Coven<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_2">Ele foi executado pelo <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role9">]]>%name_role9%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_3">Ele foi baleado por um <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role24">]]>%name_role24%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_4">Ele foi incinerado por um <![CDATA[<style="ArsonistColor"><sprite="RoleIcons" name="Role40">]]>%name_role40%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_5">Ele foi esfaqueado por um <![CDATA[<style="SerialKillerColor"><sprite="RoleIcons" name="Role48">]]>%name_role48%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_6">Ele se desconectou da vida.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_7">Ele foi assombrado por um <![CDATA[<style="JesterColor"><sprite="RoleIcons" name="Role45">]]>%name_role45%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_8">Ele morreu defendendo seu alvo.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_9">Ele foi morto por um <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role3">]]>%name_role3%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_10">Ele foi baleado por um <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role23">]]>%name_role23%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_11">O carrasco o executou por crimes contra a cidade.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_12">Ele foi dilacerado por um <![CDATA[<style="WerewolfColor"><sprite="RoleIcons" name="Role51">]]>%name_role51%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_13">Ele foi baleado por um <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role7">]]>%name_role7%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_14">Ele foi mordido por um <![CDATA[<style="VampireColor"><sprite="RoleIcons" name="Role52">]]>Vampiro<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_15">Ele foi morto por um <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role6">]]>%name_role6%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_16">Ele foi morto por um <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role21">]]>%name_role21%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_17">Ele foi morto pelo <![CDATA[<style="CovenColor"><sprite="RoleIcons" name="Role31">]]>%name_role31%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_18">Ele sucumbiu à pestilência.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_19">Ele foi massacrado pelo <![CDATA[<style="ApocalypseColor"><sprite="RoleIcons" name="Role42">]]>%name_role42%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_20">Ele foi saqueado por um <![CDATA[<style="PirateColor"><sprite="RoleIcons" name="Role46">]]>%name_role46%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_21">Ele foi morto pelo <![CDATA[<style="CovenColor"><sprite="RoleIcons" name="Role36">]]>%name_role36%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_22">Ele foi destruído pela <![CDATA[<style="ApocalypseColor"><sprite="RoleIcons" name="Role251">]]>Guerra<![CDATA[</style>]]>, Cavaleiro do Apocalipse.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_23">Ele foi condenado por um <![CDATA[<style="DoomsayerColor"><sprite="RoleIcons" name="Role43">]]>%name_role43%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_24">Ele foi morto por uma <![CDATA[<style="ShroudColor"><sprite="RoleIcons" name="Role49">]]>%name_role49%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_25">Ele foi morto pelo <![CDATA[<style="CovenColor"><sprite="RoleIcons" name="Role25">]]>%name_role25%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_26">Ele foi envenenado pelo <![CDATA[<style="CovenColor"><sprite="RoleIcons" name="Role34">]]>%name_role34%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_27">Ele morreu de <![CDATA[<style="LoverColor"><sprite="RoleIcons" name="Role1">]]>coração partido<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_28">Ele visitou um <![CDATA[<style="SerialKillerColor"><sprite="RoleIcons" name="Role48">]]>%name_role48%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_29">Ele foi linchado.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_30">Ele foi desintegrado pelo <![CDATA[<style="CovenColor"><sprite="RoleIcons" name="Role29">]]>%name_role29%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_31">A <![CDATA[<style="ApocalypseColor"><sprite="RoleIcons" name="Role253">]]>Morte<![CDATA[</style>]]> trouxe o Apocalipse, matando-o.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_32">Ele matou o próprio VIP.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_33">Ele foi Acusado.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_34">Ele morreu de fome.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_35">Ele foi atormentado pelo <![CDATA[<style="ExecutionerColor"><sprite="RoleIcons" name="Role44">]]>%name_role44%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_36">Ele deixou a cidade.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_37">Ele morreu de escorbuto.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_38">Ele foi morto devido a skill issue por não counterar o <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role22">]]>%name_role22%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_39">Ele linchou um membro de Salém.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_40">Ele foi morto por uma função oculta.</Entry>
-	<Entry key="GUI_GAME_KILLED_BY_REASON_41">Ele morreu de tédio.</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_REASON_0">Ele(a) morreu de causas desconhecidas.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_1">Ele(a) foi morto(a) pelo <![CDATA[<style="CovenColor"><sprite="RoleIcons" name="Role106">]]>Coven<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_2">Ele(a) foi executado(a) pelo <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role9">]]>%name_role9%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_3">Ele(a) foi baleado(a) por um <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role24">]]>%name_role24%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_4">Ele(a) foi incinerado(a) por um <![CDATA[<style="ArsonistColor"><sprite="RoleIcons" name="Role40">]]>%name_role40%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_5">Ele(a) foi esfaqueado(a) por um <![CDATA[<style="SerialKillerColor"><sprite="RoleIcons" name="Role48">]]>%name_role48%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_6">Ele(a) se desconectou da vida.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_7">Ele(a) foi assombrado(a) por um <![CDATA[<style="JesterColor"><sprite="RoleIcons" name="Role45">]]>%name_role45%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_8">Ele(a) morreu defendendo seu alvo.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_9">Ele(a) foi morto(a) por um <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role3">]]>%name_role3%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_10">Ele(a) foi baleado(a) por um <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role23">]]>%name_role23%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_11">O carrasco o(a) executou por crimes contra a cidade.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_12">Ele(a) foi dilacerado(a) por um <![CDATA[<style="WerewolfColor"><sprite="RoleIcons" name="Role51">]]>%name_role51%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_13">Ele(a) foi baleado(a) por um <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role7">]]>%name_role7%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_14">Ele(a) foi mordido(a) por um <![CDATA[<style="VampireColor"><sprite="RoleIcons" name="Role52">]]>Vampiro<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_15">Ele(a) foi morto(a) por um <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role6">]]>%name_role6%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_16">Ele(a) foi morto(a) por um <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role21">]]>%name_role21%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_17">Ele(a) foi morto(a) pelo <![CDATA[<style="CovenColor"><sprite="RoleIcons" name="Role31">]]>%name_role31%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_18">Ele(a) sucumbiu à pestilência.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_19">Ele(a) foi massacrado(a) pelo <![CDATA[<style="ApocalypseColor"><sprite="RoleIcons" name="Role42">]]>%name_role42%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_20">Ele(a) foi saqueado(a) por um <![CDATA[<style="PirateColor"><sprite="RoleIcons" name="Role46">]]>%name_role46%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_21">Ele(a) foi morto(a) pelo <![CDATA[<style="CovenColor"><sprite="RoleIcons" name="Role36">]]>%name_role36%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_22">Ele(a) foi destruído(a) pela <![CDATA[<style="ApocalypseColor"><sprite="RoleIcons" name="Role251">]]>Guerra<![CDATA[</style>]]>, Cavaleiro do Apocalipse.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_23">Ele(a) foi condenado(a) por um <![CDATA[<style="DoomsayerColor"><sprite="RoleIcons" name="Role43">]]>%name_role43%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_24">Ele(a) foi morto(a) por uma <![CDATA[<style="ShroudColor"><sprite="RoleIcons" name="Role49">]]>%name_role49%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_25">Ele(a) foi morto(a) pelo <![CDATA[<style="CovenColor"><sprite="RoleIcons" name="Role25">]]>%name_role25%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_26">Ele(a) foi envenenado(a) pelo <![CDATA[<style="CovenColor"><sprite="RoleIcons" name="Role34">]]>%name_role34%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_27">Ele(a) morreu de <![CDATA[<style="LoverColor"><sprite="RoleIcons" name="Role1">]]>coração partido<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_28">Ele(a) visitou um <![CDATA[<style="SerialKillerColor"><sprite="RoleIcons" name="Role48">]]>%name_role48%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_29">Ele(a) foi linchado.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_30">Ele(a) foi desintegrado(a) pelo <![CDATA[<style="CovenColor"><sprite="RoleIcons" name="Role29">]]>%name_role29%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_31">A <![CDATA[<style="ApocalypseColor"><sprite="RoleIcons" name="Role253">]]>Morte<![CDATA[</style>]]> trouxe o Apocalipse, matando-o(a).</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_32">Ele(a) matou o próprio VIP.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_33">Ele(a) foi Acusado(a).</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_34">Ele(a) morreu de fome.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_35">Ele(a) foi atormentado(a) pelo <![CDATA[<style="ExecutionerColor"><sprite="RoleIcons" name="Role44">]]>%name_role44%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_36">Ele(a) deixou a cidade.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_37">Ele(a) morreu de escorbuto.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_38">Ele foi morto devido à skill issue por não counterar o <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role22">]]>%name_role22%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_39">Ele(a) linchou um membro de Salém.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_40">Ele(a) foi morto(a) por uma função oculta.</Entry>
+	<Entry key="GUI_GAME_KILLED_BY_REASON_41">Ele(a) morreu de tédio.</Entry>
 
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_1">Ele também foi morto pelo <![CDATA[<style="CovenColor"><sprite="RoleIcons" name="Role106">]]>Coven<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_2">Ele também foi executado pelo <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role9">]]>%name_role9%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_3">Ele também foi baleado por um <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role24">]]>%name_role24%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_4">Ele também foi incinerado por um <![CDATA[<style="ArsonistColor"><sprite="RoleIcons" name="Role40">]]>%name_role40%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_5">Ele também foi esfaqueado por um <![CDATA[<style="SerialKillerColor"><sprite="RoleIcons" name="Role48">]]>%name_role48%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_6">Ele também se desconectou da vida.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_7">Ele também foi assombrado por um <![CDATA[<style="JesterColor"><sprite="RoleIcons" name="Role45">]]>%name_role45%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_8">Ele também morreu defendendo seu alvo.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_9">Ele também foi morto por um <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role3">]]>%name_role3%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_10">Ele também foi baleado por um <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role23">]]>%name_role23%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_11">Ele também foi executado pelo carrasco por crimes contra a cidade.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_12">Ele também foi dilacerado por um <![CDATA[<style="WerewolfColor"><sprite="RoleIcons" name="Role51">]]>%name_role51%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_13">Ele também foi baleado por um <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role7">]]>%name_role7%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_14">Ele também foi mordido por um <![CDATA[<style="VampireColor"><sprite="RoleIcons" name="Role52">]]>Vampiro<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_15">Ele também foi morto por um <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role6">]]>%name_role6%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_16">Ele também foi morto por um <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role21">]]>%name_role21%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_17">Ele também foi morto pelo <![CDATA[<style="CovenColor"><sprite="RoleIcons" name="Role31">]]>%name_role31%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_18">Ele também sucumbiu à pestilência.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_19">Ele também foi massacrado pelo <![CDATA[<style="ApocalypseColor"><sprite="RoleIcons" name="Role42">]]>%name_role42%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_20">Ele também foi saqueado por um <![CDATA[<style="PirateColor"><sprite="RoleIcons" name="Role46">]]>%name_role46%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_21">Ele também foi morto pelo <![CDATA[<style="CovenColor"><sprite="RoleIcons" name="Role36">]]>%name_role36%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_22">Ele também foi destruído pela <![CDATA[<style="ApocalypseColor"><sprite="RoleIcons" name="Role251">]]>Guerra<![CDATA[</style>]]>, Cavaleiro do Apocalipse.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_23">Ele também foi condenado por um <![CDATA[<style="DoomsayerColor"><sprite="RoleIcons" name="Role43">]]>%name_role43%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_24">Ele também foi morto por uma <![CDATA[<style="ShroudColor"><sprite="RoleIcons" name="Role49">]]>%name_role49%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_25">Ele também foi morto pelo <![CDATA[<style="CovenColor"><sprite="RoleIcons" name="Role25">]]>%name_role25%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_26">Ele foi envenenado pelo <![CDATA[<style="CovenColor"><sprite="RoleIcons" name="Role34">]]>%name_role34%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_27">Ele também morreu de <![CDATA[<style="LoverColor"><sprite="RoleIcons" name="Role1">]]>coração partido<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_28">Ele também visitou um <![CDATA[<style="SerialKillerColor"><sprite="RoleIcons" name="Role48">]]>%name_role48%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_29">Ele também foi linchado.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_30">Ele também foi desintegrado pelo <![CDATA[<style="CovenColor"><sprite="RoleIcons" name="Role29">]]>%name_role29%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_31">A <![CDATA[<style="ApocalypseColor"><sprite="RoleIcons" name="Role253">]]>Morte<![CDATA[</style>]]> trouxe o Apocalipse, matando-o.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_32">Ele matou o próprio VIP.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_33">Ele foi Acusado.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_34">Ele também morreu de fome.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_35">Ele também foi atormentado pelo <![CDATA[<style="ExecutionerColor"><sprite="RoleIcons" name="Role44">]]>%name_role44%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_36">Ele também deixou a cidade.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_37">Ele também morreu de escorbuto.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_38">Ele foi morto devido a skill issue por não counterar o <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role22">]]>%name_role22%<![CDATA[</style>]]>.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_39">Ele também linchou um membro de Salém.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_40">Ele também foi morto por uma função oculta.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_41">Ele também morreu de tédio.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_1">Ele(a) também foi morto pelo <![CDATA[<style="CovenColor"><sprite="RoleIcons" name="Role106">]]>Coven<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_2">Ele(a) também foi executado(a) pelo <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role9">]]>%name_role9%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_3">Ele(a) também foi baleado(a) por um <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role24">]]>%name_role24%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_4">Ele(a) também foi incinerado(a) por um <![CDATA[<style="ArsonistColor"><sprite="RoleIcons" name="Role40">]]>%name_role40%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_5">Ele(a) também foi esfaqueado(a) por um <![CDATA[<style="SerialKillerColor"><sprite="RoleIcons" name="Role48">]]>%name_role48%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_6">Ele(a) também se desconectou da vida.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_7">Ele(a) também foi assombrado(a) por um <![CDATA[<style="JesterColor"><sprite="RoleIcons" name="Role45">]]>%name_role45%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_8">Ele(a) também morreu defendendo seu alvo.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_9">Ele(a) também foi morto(a) por um <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role3">]]>%name_role3%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_10">Ele(a) também foi baleado(a) por um <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role23">]]>%name_role23%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_11">Ele(a) também foi executado(a) pelo carrasco por crimes contra a cidade.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_12">Ele(a) também foi dilacerado(a) por um <![CDATA[<style="WerewolfColor"><sprite="RoleIcons" name="Role51">]]>%name_role51%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_13">Ele(a) também foi baleado(a) por um <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role7">]]>%name_role7%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_14">Ele(a) também foi mordido(a) por um <![CDATA[<style="VampireColor"><sprite="RoleIcons" name="Role52">]]>Vampiro<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_15">Ele(a) também foi morto(a) por um <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role6">]]>%name_role6%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_16">Ele(a) também foi morto(a) por um <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role21">]]>%name_role21%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_17">Ele(a) também foi morto(a) pelo <![CDATA[<style="CovenColor"><sprite="RoleIcons" name="Role31">]]>%name_role31%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_18">Ele(a) também sucumbiu à pestilência.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_19">Ele(a) também foi massacrado(a) pelo <![CDATA[<style="ApocalypseColor"><sprite="RoleIcons" name="Role42">]]>%name_role42%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_20">Ele(a) também foi saqueado(a) por um <![CDATA[<style="PirateColor"><sprite="RoleIcons" name="Role46">]]>%name_role46%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_21">Ele(a) também foi morto(a) pelo <![CDATA[<style="CovenColor"><sprite="RoleIcons" name="Role36">]]>%name_role36%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_22">Ele(a) também foi destruído(a) pela <![CDATA[<style="ApocalypseColor"><sprite="RoleIcons" name="Role251">]]>Guerra<![CDATA[</style>]]>, Cavaleiro do Apocalipse.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_23">Ele(a) também foi condenado(a) por um <![CDATA[<style="DoomsayerColor"><sprite="RoleIcons" name="Role43">]]>%name_role43%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_24">Ele(a) também foi morto(a) por uma <![CDATA[<style="ShroudColor"><sprite="RoleIcons" name="Role49">]]>%name_role49%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_25">Ele(a) também foi morto(a) pelo <![CDATA[<style="CovenColor"><sprite="RoleIcons" name="Role25">]]>%name_role25%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_26">Ele(a) foi envenenado(a) pelo <![CDATA[<style="CovenColor"><sprite="RoleIcons" name="Role34">]]>%name_role34%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_27">Ele(a) também morreu de <![CDATA[<style="LoverColor"><sprite="RoleIcons" name="Role1">]]>coração partido<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_28">Ele(a) também visitou um <![CDATA[<style="SerialKillerColor"><sprite="RoleIcons" name="Role48">]]>%name_role48%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_29">Ele(a) também foi linchado(a).</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_30">Ele(a) também foi desintegrado(a) pelo <![CDATA[<style="CovenColor"><sprite="RoleIcons" name="Role29">]]>%name_role29%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_31">A <![CDATA[<style="ApocalypseColor"><sprite="RoleIcons" name="Role253">]]>Morte<![CDATA[</style>]]> trouxe o Apocalipse, matando-o(a).</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_32">Ele(a) matou o próprio VIP.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_33">Ele(a) foi Acusado(a).</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_34">Ele(a) também morreu de fome.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_35">Ele(a) também foi atormentado(a) pelo <![CDATA[<style="ExecutionerColor"><sprite="RoleIcons" name="Role44">]]>%name_role44%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_36">Ele(a) também deixou a cidade.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_37">Ele(a) também morreu de escorbuto.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_38">Ele(a) foi morto devido a skill issue por não counterar o <![CDATA[<style="TownColor"><sprite="RoleIcons" name="Role22">]]>%name_role22%<![CDATA[</style>]]>.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_39">Ele(a) também linchou um membro de Salém.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_40">Ele(a) também foi morto(a) por uma função oculta.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_REASON_41">Ele(a) também morreu de tédio.</Entry>
 
 	<Entry key="GUI_GAME_KILLED_BY_REASON_ROLE_0">Desconhecido</Entry>
     <Entry key="GUI_GAME_KILLED_BY_REASON_ROLE_1"><![CDATA[<style="CovenColor">]]>Coven<![CDATA[</style>]]></Entry>
@@ -11044,93 +11044,93 @@ They will have revenge from beyond the grave!</Entry>
   	<Entry key="GUI_GAME_KILLED_BY_REASON_ROLE_40">Função Oculta</Entry>
   	<Entry key="GUI_GAME_KILLED_BY_REASON_ROLE_41">Tédio</Entry>
     
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_X_WAYS">Ele também morreu de %x% formas adicionais.</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_X_WAYS">Ele(a) também morreu de %x% formas adicionais.</Entry>
 
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_0">Ele morreu de causas desconhecidas.</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_1">Ele foi morto pelo <![CDATA[<style="CovenColor">]]>Coven<![CDATA[</style>]]>.</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_2">Ele foi executado pelo [[#9]].</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_3">Ele foi baleado por um [[#24]].</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_4">Ele foi incendiado por um [[#40]].</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_5">Ele foi esfaqueado por um [[#48]].</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_6">Ele se desconectou da vida.</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_7">Ele foi assombrado por um [[#45]].</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_8">Ele morreu enquanto defendia seu alvo.</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_9">Ele foi morto por um [[#3]].</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_10">Ele foi baleado por um [[#23]].</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_11">Por crimes contra a cidade, o carrasco o executou.</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_12">Ele foi dilacerado por um [[#51]].</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_13">Ele foi baleado por um [[#7]].</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_14">Ele foi mordido por um [[#52]].</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_15">Ele foi morto por um [[#6]].</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_16">Ele foi morto por um [[#21]].</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_17">Ele foi morto pelo [[#31]].</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_18">Ele sucumbiu a uma pestilência.</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_19">Ele foi massacrado pelo [[#42]].</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_20">Ele foi saqueado por um [[#46]].</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_21">Ele foi morto pelo [[#36]].</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_22">Ele foi destruído pela [[#251]], Cavaleiro do Apocalipse.</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_23">Ele foi condenado por um [[#43]].</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_24">Ele foi morto por uma [[#49]].</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_25">Ele foi morto pelo [[#25]].</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_26">Ele foi envenenado pelo [[#34]].</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_27">Ele morreu de <![CDATA[<style="LoverColor">]]>coração partido<![CDATA[</style>]]>.</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_28">Ele visitou um [[#48]].</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_29">Ele foi linchado.</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_30">Ele foi desintegrado pelo [[#29]].</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_31">A [[#253]] trouxe o Apocalipse, matando-o.</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_32">Ele matou o próprio VIP.</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_33">Ele foi Acusado.</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_34">Ele morreu de fome!</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_35">Ele foi atormentado pelo [[#44]].</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_36">Ele deixou a cidade.</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_37">Ele morreu de escorbuto.</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_0">Ele(a) morreu de causas desconhecidas.</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_1">Ele(a) foi morto(a) pelo <![CDATA[<style="CovenColor">]]>Coven<![CDATA[</style>]]>.</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_2">Ele(a) foi executado(a) pelo [[#9]].</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_3">Ele(a) foi baleado(a) por um [[#24]].</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_4">Ele(a) foi incendiado(a) por um [[#40]].</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_5">Ele(a) foi esfaqueado(a) por um [[#48]].</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_6">Ele(a) se desconectou da vida.</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_7">Ele(a) foi assombrado(a) por um [[#45]].</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_8">Ele(a) morreu enquanto defendia seu alvo.</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_9">Ele(a) foi morto(a) por um [[#3]].</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_10">Ele(a) foi baleado(a) por um [[#23]].</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_11">Por crimes contra a cidade, o carrasco o(a) executou.</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_12">Ele(a) foi dilacerado(a) por um [[#51]].</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_13">Ele(a) foi baleado(a) por um [[#7]].</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_14">Ele(a) foi mordido(a) por um [[#52]].</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_15">Ele(a) foi morto(a) por um [[#6]].</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_16">Ele(a) foi morto(a) por um [[#21]].</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_17">Ele(a) foi morto(a) pelo [[#31]].</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_18">Ele(a) sucumbiu a uma pestilência.</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_19">Ele(a) foi massacrado(a) pelo [[#42]].</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_20">Ele(a) foi saqueado(a) por um [[#46]].</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_21">Ele(a) foi morto(a) pelo [[#36]].</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_22">Ele(a) foi destruído(a) pela [[#251]], Cavaleiro do Apocalipse.</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_23">Ele(a) foi condenado(a) por um [[#43]].</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_24">Ele(a) foi morto(a) por uma [[#49]].</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_25">Ele(a) foi morto(a) pelo [[#25]].</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_26">Ele(a) foi envenenado(a) pelo [[#34]].</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_27">Ele(a) morreu de <![CDATA[<style="LoverColor">]]>coração partido<![CDATA[</style>]]>.</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_28">Ele(a) visitou um [[#48]].</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_29">Ele(a) foi linchado(a).</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_30">Ele(a) foi desintegrado(a) pelo [[#29]].</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_31">A [[#253]] trouxe o Apocalipse, matando-o(a).</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_32">Ele(a) matou o próprio VIP.</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_33">Ele(a) foi Acusado(a).</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_34">Ele(a) morreu de fome!</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_35">Ele(a) foi atormentado(a) pelo [[#44]].</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_36">Ele(a) deixou a cidade.</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_37">Ele(a) morreu de escorbuto.</Entry>
     <Entry key="GUI_GAME_KILLED_BY_MENTION_38">Ele foi morto pelo [[#22]], muita skill issue da parte dele por não counterar.</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_39">Ele linchou um membro de Salém.</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_40">Ele foi morto por uma função oculta.</Entry>
-    <Entry key="GUI_GAME_KILLED_BY_MENTION_41">Ele morreu de tédio.</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_39">Ele(a) linchou um membro de Salém.</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_40">Ele(a) foi morto(a) por uma função oculta.</Entry>
+    <Entry key="GUI_GAME_KILLED_BY_MENTION_41">Ele(a) morreu de tédio.</Entry>
     
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_0">Ele também morreu de causas desconhecidas.</Entry>
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_1">Ele também foi morto pelo <![CDATA[<style="CovenColor">]]>Coven<![CDATA[</style>]]>.</Entry>
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_2">Ele também foi executado pelo [[#9]].</Entry>
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_3">Ele também foi baleado por um [[#24]].</Entry>
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_4">Ele também foi incendiado por um [[#40]].</Entry>
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_5">Ele também foi esfaqueado por um [[#48]].</Entry>
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_6">Ele também se desconectou da vida.</Entry>
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_7">Ele também foi assombrado por um [[#45]].</Entry>
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_8">Ele também morreu defendendo seu alvo.</Entry>
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_9">Ele também foi morto por um [[#3]].</Entry>
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_10">Ele também foi baleado por um [[#23]].</Entry>
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_11">Ele também foi executado pelo carrasco por crimes contra a cidade.</Entry>
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_12">Ele também foi dilacerado por um [[#51]].</Entry>
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_13">Ele também foi baleado por um [[#7]].</Entry>
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_14">Ele também foi mordido por um [[#52]].</Entry>
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_15">Ele também foi morto por um [[#6]].</Entry>
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_16">Ele também foi morto por um [[#21]].</Entry>
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_17">Ele também foi morto pelo [[#31]].</Entry>
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_18">Ele também sucumbiu a uma pestilência.</Entry>
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_19">Ele também foi massacrado pelo [[#42]].</Entry>
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_20">Ele também foi saqueado por um [[#46]].</Entry>
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_21">Ele também foi morto pelo [[#36]].</Entry>
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_22">Ele também foi destruído pela [[#251]], Cavaleiro do Apocalipse.</Entry>
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_23">Ele também foi condenado por um [[#43]].</Entry>
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_24">Ele também foi morto por uma [[#49]].</Entry>
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_25">Ele também foi morto pelo [[#25]].</Entry>
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_26">Ele também foi envenenado pelo [[#34]].</Entry>
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_27">Ele também morreu de <![CDATA[<style="LoverColor">]]>coração partido<![CDATA[</style>]]>.</Entry>
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_28">Ele também visitou um [[#48]].</Entry>
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_29">Ele também foi linchado.</Entry>
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_30">Ele também foi desintegrado pelo [[#29]].</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_31">A [[#253]] também trouxe o Apocalipse, matando-o.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_32">Ele também foi executado pelo carrasco por crimes contra a cidade.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_33">Ele também foi Acusado.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_34">Ele também morreu de fome!</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_35">Ele também foi atormentado pelo [[#44]].</Entry>
-    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_36">Ele também deixou a cidade.</Entry>
-	<Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_37">Ele também morreu de escorbuto!</Entry>
-  	<Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_38">Ele também foi morto por um [[#22]].</Entry>
-  	<Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_39">Ele também linchou um membro de Salém.</Entry>
-  	<Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_40">Ele também foi morto por uma função oculta.</Entry>
-  	<Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_41">Ele também morreu de tédio.</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_0">Ele(a) também morreu de causas desconhecidas.</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_1">Ele(a) também foi morto(a) pelo <![CDATA[<style="CovenColor">]]>Coven<![CDATA[</style>]]>.</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_2">Ele(a) também foi executado(a) pelo [[#9]].</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_3">Ele(a) também foi baleado(a) por um [[#24]].</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_4">Ele(a) também foi incendiado(a) por um [[#40]].</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_5">Ele(a) também foi esfaqueado(a) por um [[#48]].</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_6">Ele(a) também se desconectou da vida.</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_7">Ele(a) também foi assombrado(a) por um [[#45]].</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_8">Ele(a) também morreu defendendo seu alvo.</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_9">Ele(a) também foi morto(a) por um [[#3]].</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_10">Ele(a) também foi baleado(a) por um [[#23]].</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_11">Ele(a) também foi executado(a) pelo carrasco por crimes contra a cidade.</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_12">Ele(a) também foi dilacerado(a) por um [[#51]].</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_13">Ele(a) também foi baleado(a) por um [[#7]].</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_14">Ele(a) também foi mordido(a) por um [[#52]].</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_15">Ele(a) também foi morto(a) por um [[#6]].</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_16">Ele(a) também foi morto(a) por um [[#21]].</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_17">Ele(a) também foi morto(a) pelo [[#31]].</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_18">Ele(a) também sucumbiu a uma pestilência.</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_19">Ele(a) também foi massacrado(a) pelo [[#42]].</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_20">Ele(a) também foi saqueado(a) por um [[#46]].</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_21">Ele(a) também foi morto(a) pelo [[#36]].</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_22">Ele(a) também foi destruído(a) pela [[#251]], Cavaleiro do Apocalipse.</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_23">Ele(a) também foi condenado(a) por um [[#43]].</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_24">Ele(a) também foi morto(a) por uma [[#49]].</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_25">Ele(a) também foi morto(a) pelo [[#25]].</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_26">Ele(a) também foi envenenado(a) pelo [[#34]].</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_27">Ele(a) também morreu de <![CDATA[<style="LoverColor">]]>coração partido<![CDATA[</style>]]>.</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_28">Ele(a) também visitou um [[#48]].</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_29">Ele(a) também foi linchado(a).</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_30">Ele(a) também foi desintegrado(a) pelo [[#29]].</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_31">A [[#253]] também trouxe o Apocalipse, matando-o(a).</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_32">Ele(a) também foi executado pelo carrasco por crimes contra a cidade.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_33">Ele(a) também foi Acusado(a).</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_34">Ele(a) também morreu de fome!</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_35">Ele(a) também foi atormentado(a) pelo [[#44]].</Entry>
+    <Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_36">Ele(a) também deixou a cidade.</Entry>
+	<Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_37">Ele(a) também morreu de escorbuto!</Entry>
+  	<Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_38">Ele(a) também foi morto(a) por um [[#22]].</Entry>
+  	<Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_39">Ele(a) também linchou um membro de Salém.</Entry>
+  	<Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_40">Ele(a) também foi morto(a) por uma função oculta.</Entry>
+  	<Entry key="GUI_GAME_ALSO_KILLED_BY_MENTION_41">Ele(a) também morreu de tédio.</Entry>
 
     <Entry key="GUI_GAME_KNIGHTED_INFO">O [[#12]] decidiu [[:29]] %name%!</Entry><!--knight-->
     
